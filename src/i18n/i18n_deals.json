@@ -15316,5 +15316,373 @@
             "zh": "27个经过验证的报价",
             "it": "27 offerte verificate"
         }
+    },
+    "Voice AI": {
+        "description": {
+            "en": "Voice AI Inc provides a platform for voice-based artificial intelligence solutions, allowing businesses to integrate voice recognition and processing functionalities into their applications.",
+            "uk": "Voice AI Inc надає платформу для рішень штучного інтелекту на основі голосу, дозволяючи підприємствам інтегрувати функції розпізнавання і обробки голосу у свої додатки.",
+            "ja": "Voice AI Incは、音声ベースの人工知能ソリューションのプラットフォームを提供し、企業がアプリケーションに音声認識と処理機能を統合できるようにします。",
+            "es": "Voice AI Inc proporciona una plataforma para soluciones de inteligencia artificial basadas en voz, permitiendo a las empresas integrar funcionalidades de reconocimiento y procesamiento de voz en sus aplicaciones.",
+            "pt": "A Voice AI Inc oferece uma plataforma para soluções de inteligência artificial baseadas em voz, permitindo que as empresas integrem funcionalidades de reconhecimento e processamento de voz em suas aplicações.",
+            "fr": "Voice AI Inc fournit une plateforme pour des solutions d'intelligence artificielle basées sur la voix, permettant aux entreprises d'intégrer des fonctionnalités de reconnaissance et de traitement vocal dans leurs applications.",
+            "de": "Voice AI Inc bietet eine Plattform für sprachbasierte künstliche Intelligenzlösungen, die es Unternehmen ermöglicht, Sprachregistrierungs- und Verarbeitungsfunktionen in ihre Anwendungen zu integrieren.",
+            "zh": "Voice AI Inc提供一个基于语音的人工智能解决方案平台，允许企业将语音识别和处理功能集成到他们的应用程序中。",
+            "it": "Voice AI Inc fornisce una piattaforma per soluzioni di intelligenza artificiale basate sulla voce, consentendo alle aziende di integrare funzionalità di riconoscimento e elaborazione vocale nelle loro applicazioni."
+        },
+        "features": {
+            "en": "Voice AI enables developers to build applications that understand and respond to natural language voice commands.",
+            "uk": "Voice AI дозволяє розробникам створювати додатки, які розуміють та відповідають на голосові команди природною мовою.",
+            "ja": "Voice AIは、開発者が自然言語の音声コマンドを理解し応答するアプリケーションを構築できるようにします。",
+            "es": "Voice AI permite a los desarrolladores crear aplicaciones que entienden y responden a comandos de voz en lenguaje natural.",
+            "pt": "Voice AI permite que os desenvolvedores criem aplicações que entendem e respondem a comandos de voz em linguagem natural.",
+            "fr": "Voice AI permet aux développeurs de créer des applications qui comprennent et répondent aux commandes vocales en langage naturel.",
+            "de": "Voice AI ermöglicht es Entwicklern, Anwendungen zu erstellen, die natürliche Sprachbefehle verstehen und darauf reagieren.",
+            "zh": "Voice AI使开发人员能够构建理解和响应自然语言语音命令的应用程序。",
+            "it": "Voice AI consente agli sviluppatori di costruire applicazioni che comprendono e rispondono a comandi vocali in linguaggio naturale."
+        },
+        "discount": {
+            "en": "N/A",
+            "uk": "Н/Д",
+            "ja": "該当なし",
+            "es": "N/D",
+            "pt": "N/D",
+            "fr": "N/A",
+            "de": "k.A.",
+            "zh": "不适用",
+            "it": "N/D"
+        },
+        "pricing": {
+            "en": "N/A",
+            "uk": "Н/Д",
+            "ja": "該当なし",
+            "es": "N/D",
+            "pt": "N/D",
+            "fr": "N/A",
+            "de": "k.A.",
+            "zh": "不适用",
+            "it": "N/D"
+        }
+    },
+    "Shutterstock AI": {
+        "description": {
+            "en": "Shutterstock AI provides tools for generating images that do not yet exist using advanced AI technology, making it a resource for both creative professionals and businesses.",
+            "uk": "Shutterstock ШІ надає інструменти для генерації зображень, яких ще не існує, використовуючи передову технологію ШІ, що робить його ресурсом як для творчих професіоналів, так і для бізнесу.",
+            "ja": "Shutterstock AIは、高度なAI技術を使用してまだ存在しない画像を生成するためのツールを提供しており、クリエイティブな専門家と企業の両方にとってのリソースとなっています。",
+            "es": "Shutterstock IA proporciona herramientas para generar imágenes que aún no existen utilizando tecnología avanzada de IA, lo que lo convierte en un recurso tanto para profesionales creativos como para empresas.",
+            "pt": "Shutterstock IA oferece ferramentas para gerar imagens que ainda não existem, utilizando tecnologia avançada de IA, tornando-se um recurso tanto para profissionais criativos quanto para empresas.",
+            "fr": "Shutterstock IA fournit des outils pour générer des images qui n'existent pas encore en utilisant une technologie AI avancée, en faisant une ressource pour les professionnels créatifs et les entreprises.",
+            "de": "Shutterstock KI bietet Werkzeuge zur Generierung von Bildern, die noch nicht existieren, unter Verwendung fortschrittlicher KI-Technologie, was es zu einer Ressource sowohl für kreative Fachleute als auch für Unternehmen macht.",
+            "zh": "Shutterstock AI 提供工具，可使用先进的 AI 技术生成尚不存在的图像，使其成为创意专业人士和企业的资源。",
+            "it": "Shutterstock AI fornisce strumenti per generare immagini che non esistono ancora utilizzando tecnologie avanzate di intelligenza artificiale, rendendolo una risorsa sia per professionisti creativi che per aziende."
+        },
+        "features": {
+            "en": "AI image generation based on text input.",
+            "uk": "Генерація зображень за допомогою ШІ на основі текстового вводу.",
+            "ja": "テキスト入力に基づくAI画像生成。",
+            "es": "Generación de imágenes AI basada en la entrada de texto.",
+            "pt": "Geração de imagem por IA com base na entrada de texto.",
+            "fr": "Génération d'images par IA basée sur l'entrée de texte.",
+            "de": "KI-Bilderzeugung basierend auf Texteingaben.",
+            "zh": "基于文本输入的AI图像生成。",
+            "it": "Generazione di immagini AI basata su input di testo."
+        },
+        "discount": {
+            "en": "N/A",
+            "uk": "Н/Д",
+            "ja": "該当なし",
+            "es": "N/D",
+            "pt": "N/A",
+            "fr": "N/A",
+            "de": "N/A",
+            "zh": "无",
+            "it": "N/D"
+        },
+        "pricing": {
+            "en": "N/A",
+            "uk": "Н/Д",
+            "ja": "該当なし",
+            "es": "N/D",
+            "pt": "N/A",
+            "fr": "N/A",
+            "de": "N/A",
+            "zh": "无",
+            "it": "N/D"
+        }
+    },
+    "SE Ranking": {
+        "description": {
+            "en": "SE Ranking is a comprehensive SEO tool that provides functionalities for rank tracking, site audits, keyword research, and backlink management, along with features that include content creation aided by AI.",
+            "uk": "SE Ranking - це вичерпний інструмент SEO, який забезпечує функціонал для відстеження позицій, аудиту сайтів, дослідження ключових слів та управління зворотними посиланнями, а також має функції створення контенту з використанням ШІ.",
+            "ja": "SE Rankingは、ランキング追跡、サイト監査、キーワードリサーチ、バックリンク管理の機能を提供する包括的なSEOツールで、AIによるコンテンツ作成機能も含まれています。",
+            "es": "SE Ranking es una herramienta SEO integral que proporciona funcionalidades para el seguimiento de posiciones, auditorías de sitios, investigación de palabras clave y gestión de backlinks, junto con características que incluyen la creación de contenido asistida por IA.",
+            "pt": "SE Ranking é uma ferramenta de SEO abrangente que fornece funcionalidades para rastreamento de classificações, auditorias de site, pesquisa de palavras-chave e gerenciamento de backlinks, juntamente com recursos que incluem criação de conteúdo auxiliada por ШІ.",
+            "fr": "SE Ranking est un outil SEO complet qui offre des fonctionnalités de suivi de position, d'audit de site, de recherche de mots-clés et de gestion de backlinks, ainsi que des fonctionnalités incluant la création de contenu assistée par ШІ.",
+            "de": "SE Ranking ist ein umfassendes SEO-Tool, das Funktionen für das Ranking-Tracking, Site-Audits, Keyword-Recherche und Backlink-Management bietet, sowie Funktionen, die die Erstellung von Inhalten mit Hilfe von ШІ umfassen.",
+            "zh": "SE Ranking 是一款综合性的SEO工具，提供排名跟踪、网站审计、关键字研究和反向链接管理等功能，以及包含由ШІ辅助的内容创作功能。",
+            "it": "SE Ranking è uno strumento SEO completo che offre funzionalità per il monitoraggio delle posizioni, audit dei siti, ricerca di parole chiave e gestione dei backlink, insieme a caratteristiche che includono la creazione di contenuti assistita da ШІ."
+        },
+        "features": {
+            "en": "Rank tracking, site audit, keyword research, backlinks, content editor with AI writing",
+            "uk": "Відстеження позицій, аудит сайту, дослідження ключових слів, зворотні посилання, редактор контенту з веденням ШІ",
+            "ja": "ランキング追跡、サイト監査、キーワードリサーチ、バックリンク、AIライティングによるコンテンツエディタ",
+            "es": "Seguimiento de posiciones, auditoría del sitio, investigación de palabras clave, backlinks, editor de contenido con escritura asistida por IA",
+            "pt": "Rastreamento de classificação, auditoria de site, pesquisa de palavras-chave, backlinks, editor de conteúdo com redação assistida por ШІ",
+            "fr": "Suivi de position, audit de site, recherche de mots-clés, backlinks, éditeur de contenu avec rédaction assistée par ШІ",
+            "de": "Rank-Verfolgung, Site-Audit, Keyword-Recherche, Backlinks, Inhaltseditor mit ШІ-Schreibfunktionen",
+            "zh": "排名跟踪、网站审计、关键词研究、反向链接、AI写作内容编辑器",
+            "it": "Monitoraggio delle posizioni, audit del sito, ricerca di parole chiave, backlink, editor di contenuti con scrittura assistita da ШІ"
+        },
+        "discount": {
+            "en": "N/A",
+            "uk": "Немає",
+            "ja": "該当なし",
+            "es": "N/A",
+            "pt": "N/A",
+            "fr": "N/A",
+            "de": "N/A",
+            "zh": "不适用",
+            "it": "N/A"
+        },
+        "pricing": {
+            "en": "Lower price than the big suites",
+            "uk": "Ціна нижча, ніж у великих пакетів",
+            "ja": "大手スイートよりも低価格",
+            "es": "Precio más bajo que los grandes paquetes",
+            "pt": "Preço inferior ao dos grandes pacotes",
+            "fr": "Prix inférieur à celui des grands suites",
+            "de": "Niedrigerer Preis als bei den großen Suiten",
+            "zh": "价格低于大型套件",
+            "it": "Prezzo inferiore rispetto ai grandi pacchetti"
+        }
+    },
+    "Semrush": {
+        "description": {
+            "en": "Semrush is an all-in-one SEO platform designed to support complete SEO management, featuring tools for keyword research, competitor analysis, and site audits.",
+            "uk": "Semrush – це універсальна SEO платформа, розроблена для підтримки повного управління SEO, яка включає інструменти для дослідження ключових слів, аналізу конкурентів та аудитів сайтів.",
+            "ja": "Semrushは、キーワードリサーチ、競合分析、サイト監査のためのツールを備えた、完全なSEO管理をサポートするために設計されたオールインワンプラットフォームです。",
+            "es": "Semrush es una plataforma de SEO todo en uno diseñada para apoyar la gestión completa del SEO, con herramientas para la investigación de palabras clave, análisis de competidores y auditorías de sitios.",
+            "pt": "Semrush é uma plataforma de SEO tudo-em-um projetada para apoiar a gestão completa de SEO, com ferramentas para pesquisa de palavras-chave, análise de concorrentes e auditorias de sites.",
+            "fr": "Semrush est une plateforme SEO tout-en-un conçue pour soutenir une gestion complète du SEO, avec des outils pour la recherche de mots-clés, l'analyse des concurrents et les audits de sites.",
+            "de": "Semrush ist eine All-in-One-SEO-Plattform, die zur Unterstützung des vollständigen SEO-Managements entwickelt wurde und Tools für die Keyword-Recherche, die Wettbewerbsanalyse und Site-Audits bietet.",
+            "zh": "Semrush是一款全能的SEO平台，旨在支持完整的SEO管理，具备关键词研究、竞争对手分析和网站审核的工具。",
+            "it": "Semrush è una piattaforma SEO all-in-one progettata per supportare la gestione SEO completa, con strumenti per la ricerca di parole chiave, l'analisi della concorrenza e le audit dei siti."
+        },
+        "features": {
+            "en": "All-in-one platform for complete SEO management",
+            "uk": "Універсальна платформа для повного управління SEO",
+            "ja": "完全なSEO管理のためのオールインワンプラットフォーム",
+            "es": "Plataforma todo en uno para una gestión completa del SEO",
+            "pt": "Plataforma tudo-em-um para gestão completa de SEO",
+            "fr": "Plateforme tout-en-un pour une gestion complète du SEO",
+            "de": "All-in-One-Plattform für vollständiges SEO-Management",
+            "zh": "用于完整SEO管理的全能平台",
+            "it": "Piattaforma all-in-one per una gestione completa del SEO"
+        },
+        "discount": {
+            "en": "N/A",
+            "uk": "Н/Д",
+            "ja": "該当なし",
+            "es": "N/D",
+            "pt": "N/A",
+            "fr": "N/A",
+            "de": "N/A",
+            "zh": "无",
+            "it": "N/D"
+        },
+        "pricing": {
+            "en": "N/A",
+            "uk": "Н/Д",
+            "ja": "該当なし",
+            "es": "N/D",
+            "pt": "N/A",
+            "fr": "N/A",
+            "de": "N/A",
+            "zh": "无",
+            "it": "N/D"
+        }
+    },
+    "Subscribr AI": {
+        "description": {
+            "en": "Subscribr AI is an AI tool that helps users create engaging and optimized content, with special promotions for new subscribers to save on costs.",
+            "uk": "Subscribr ШІ - це інструмент ШІ, який допомагає користувачам створювати привабливий та оптимізований контент, з особливими акціями для нових підписників, щоб зекономити кошти.",
+            "ja": "Subscribr AIは、ユーザーが魅力的で最適化されたコンテンツを作成するのを支援するAIツールで、新規購読者向けにコストを節約する特別なプロモーションがあります。",
+            "es": "Subscribr AI es una herramienta de IA que ayuda a los usuarios a crear contenido atractivo y optimizado, con promociones especiales para nuevos suscriptores para ahorrar en costos.",
+            "pt": "Subscribr AI é uma ferramenta de IA que ajuda os usuários a criar conteúdo atraente e otimizado, com promoções especiais para novos assinantes para economizar custos.",
+            "fr": "Subscribr AI est un outil d'IA qui aide les utilisateurs à créer un contenu engageant et optimisé, avec des promotions spéciales pour les nouveaux abonnés afin d'économiser sur les coûts.",
+            "de": "Subscribr AI ist ein KI-Tool, das Benutzern hilft, ansprechenden und optimierten Inhalt zu erstellen, mit speziellen Aktionen für neue Abonnenten, um Kosten zu sparen.",
+            "zh": "Subscribr AI是一个帮助用户创建吸引人和优化内容的AI工具，针对新订阅者提供特别促销，以帮助节省成本。",
+            "it": "Subscribr AI è uno strumento di IA che aiuta gli utenti a creare contenuti coinvolgenti e ottimizzati, con promozioni speciali per i nuovi abbonati per risparmiare sui costi."
+        },
+        "features": {
+            "en": "Offers promotional discounts on subscriptions.",
+            "uk": "Пропонує акційні знижки на підписки.",
+            "ja": "購読に対してプロモーショナル割引を提供します。",
+            "es": "Ofrece descuentos promocionales en suscripciones.",
+            "pt": "Oferece descontos promocionais em assinaturas.",
+            "fr": "Offre des remises promotionnelles sur les abonnements.",
+            "de": "Bietet Werbe-Rabatte auf Abonnements an.",
+            "zh": "提供订阅的促销折扣。",
+            "it": "Offre sconti promozionali sugli abbonamenti."
+        },
+        "discount": {
+            "en": "10%",
+            "uk": "10%",
+            "ja": "10%",
+            "es": "10%",
+            "pt": "10%",
+            "fr": "10%",
+            "de": "10%",
+            "zh": "10%",
+            "it": "10%"
+        },
+        "pricing": {
+            "en": "Promo code available for 2026.",
+            "uk": "Промокод доступний до 2026 року.",
+            "ja": "2026年まで利用可能なプロモコード。",
+            "es": "Código promocional disponible hasta 2026.",
+            "pt": "Código promocional disponível até 2026.",
+            "fr": "Code promo disponible jusqu'en 2026.",
+            "de": "Aktionscode bis 2026 verfügbar.",
+            "zh": "2026年可用的促销代码。",
+            "it": "Codice promozionale disponibile fino al 2026."
+        }
+    },
+    "Creatify": {
+        "description": {
+            "en": "Creatify offers a suite of AI-driven tools designed to assist users in generating creative content efficiently and effectively.",
+            "uk": "Creatify пропонує набір інструментів, що використовують ШІ і розроблені для допомоги користувачам у ефективному та результативному створенні креативного контенту.",
+            "ja": "Creatifyは、ユーザーが効率的かつ効果的にクリエイティブコンテンツを生成するのを支援するために設計されたAI駆動のツールのスイートを提供します。",
+            "es": "Creatify ofrece un conjunto de herramientas impulsadas por IA diseñadas para ayudar a los usuarios a generar contenido creativo de manera eficiente y efectiva.",
+            "pt": "Creatify oferece um conjunto de ferramentas movidas por IA projetadas para ajudar os usuários a gerar conteúdo criativo de forma eficiente e eficaz.",
+            "fr": "Creatify propose un ensemble d'outils alimentés par l'IA conçus pour aider les utilisateurs à générer du contenu créatif de manière efficace et efficiente.",
+            "de": "Creatify bietet eine Sammlung von KI-gesteuerten Tools, die darauf ausgelegt sind, Benutzern bei der effizienten und effektiven Erstellung kreativer Inhalte zu helfen.",
+            "zh": "Creatify 提供一套基于人工智能的工具，旨在帮助用户有效、高效地生成创意内容。",
+            "it": "Creatify offre un insieme di strumenti alimentati da IA progettati per assistere gli utenti nella generazione di contenuti creativi in modo efficiente ed efficace."
+        },
+        "features": {
+            "en": "AI-powered creative tools for content generation.",
+            "uk": "Інструменти для створення креативного контенту на базі ШІ.",
+            "ja": "コンテンツ生成のためのAI駆動のクリエイティブツール。",
+            "es": "Herramientas creativas impulsadas por IA para la generación de contenido.",
+            "pt": "Ferramentas criativas movidas por IA para geração de conteúdo.",
+            "fr": "Outils créatifs alimentés par l'IA pour la génération de contenu.",
+            "de": "KI-gesteuerte kreative Tools zur Inhaltsgenerierung.",
+            "zh": "用于内容生成的人工智能驱动的创意工具。",
+            "it": "Strumenti creativi alimentati da IA per la generazione di contenuti."
+        },
+        "discount": {
+            "en": "30%",
+            "uk": "30%",
+            "ja": "30%",
+            "es": "30%",
+            "pt": "30%",
+            "fr": "30%",
+            "de": "30%",
+            "zh": "30%",
+            "it": "30%"
+        },
+        "pricing": {
+            "en": "Annual plans",
+            "uk": "Річні плани",
+            "ja": "年間プラン",
+            "es": "Planes anuales",
+            "pt": "Planos anuais",
+            "fr": "Plans annuels",
+            "de": "Jahrespläne",
+            "zh": "年度计划",
+            "it": "Piani annuali"
+        }
+    },
+    "Supercut": {
+        "description": {
+            "en": "Supercut provides advanced video editing solutions utilizing artificial intelligence to simplify the editing process and enhance video quality.",
+            "uk": "Supercut пропонує розширені рішення для відеомонтажу, використовуючи штучний інтелект для спрощення процесу монтажу та поліпшення якості відео.",
+            "ja": "Supercutは、高度なビデオ編集ソリューションを提供し、人工知能を利用して編集プロセスを簡素化し、ビデオの品質を向上させます。",
+            "es": "Supercut ofrece soluciones avanzadas de edición de video utilizando inteligencia artificial para simplificar el proceso de edición y mejorar la calidad del video.",
+            "pt": "Supercut fornece soluções avançadas de edição de vídeo utilizando inteligência artificial para simplificar o processo de edição e melhorar a qualidade do vídeo.",
+            "fr": "Supercut fournit des solutions avancées de montage vidéo utilisant l'intelligence artificielle pour simplifier le processus de montage et améliorer la qualité des vidéos.",
+            "de": "Supercut bietet fortschrittliche Videobearbeitungslösungen, die künstliche Intelligenz nutzen, um den Bearbeitungsprozess zu vereinfachen und die Videoqualität zu verbessern.",
+            "zh": "Supercut提供先进的视频编辑解决方案，利用人工智能简化编辑过程并提高视频质量。",
+            "it": "Supercut offre soluzioni avanzate di editing video utilizzando intelligenza artificiale per semplificare il processo di montaggio e migliorare la qualità video."
+        },
+        "features": {
+            "en": "Video editing and production tools leveraging AI technology.",
+            "uk": "Інструменти для редагування та виробництва відео, які використовують технологію ШІ.",
+            "ja": "AI技術を活用したビデオ編集および制作ツール。",
+            "es": "Herramientas de edición y producción de video que aprovechan la tecnología de IA.",
+            "pt": "Ferramentas de edição e produção de vídeo que utilizam tecnologia de IA.",
+            "fr": "Outils de montage et de production vidéo tirant parti de la technologie IA.",
+            "de": "Werkzeuge zur Videobearbeitung und -produktion, die KI-Technologie nutzen.",
+            "zh": "利用人工智能技术的视频编辑和制作工具。",
+            "it": "Strumenti di editing e produzione video che sfruttano la tecnologia dell'IA."
+        },
+        "discount": {
+            "en": "10%",
+            "uk": "10%",
+            "ja": "10%",
+            "es": "10%",
+            "pt": "10%",
+            "fr": "10%",
+            "de": "10%",
+            "zh": "10%",
+            "it": "10%"
+        },
+        "pricing": {
+            "en": "First year subscription",
+            "uk": "Передплата на перший рік",
+            "ja": "初年度のサブスクリプション",
+            "es": "Suscripción del primer año",
+            "pt": "Assinatura do primeiro ano",
+            "fr": "Abonnement de la première année",
+            "de": "Erstjahr-Abonnement",
+            "zh": "第一年订阅",
+            "it": "Abbonamento del primo anno"
+        }
+    },
+    "Go Plan": {
+        "description": {
+            "en": "Go Plan is an AI coding tool that offers various money-saving options, including discounts and free tiers for developers. It provides a referral program that gives credit to both existing and new users.",
+            "uk": "Go Plan - це інструмент кодування з ШІ, який пропонує різні варіанти економії, включаючи знижки та безкоштовні тарифи для розробників. Він надає програму рекомендацій, яка надає кредит як існуючим, так і новим користувачам.",
+            "ja": "Go Planは、開発者向けの割引や無料プランを含むさまざまな節約オプションを提供するAIコーディングツールです。既存のユーザーと新しいユーザーの両方にクレジットを提供する紹介プログラムを提供しています。",
+            "es": "Go Plan es una herramienta de codificación de IA que ofrece diversas opciones de ahorro, incluyendo descuentos y niveles gratuitos para desarrolladores. Proporciona un programa de referidos que otorga créditos tanto a usuarios existentes como a nuevos.",
+            "pt": "Go Plan é uma ferramenta de codificação de IA que oferece várias opções de economia, incluindo descontos e níveis gratuitos para desenvolvedores. Ele oferece um programa de referência que dá crédito tanto a usuários existentes quanto a novos.",
+            "fr": "Go Plan est un outil de codage basé sur l'IA qui propose diverses options d'économie, y compris des remises et des niveaux gratuits pour les développeurs. Il propose un programme de parrainage qui donne des crédits aux utilisateurs existants et nouveaux.",
+            "de": "Go Plan ist ein KI-Codierungswerkzeug, das verschiedene Geldsparoptionen bietet, einschließlich Rabatte und kostenlose Tarife für Entwickler. Es bietet ein Empfehlungsprogramm, das sowohl bestehenden als auch neuen Nutzern Kredite gewährt.",
+            "zh": "Go Plan是一款AI编码工具，提供多种节省费用的选项，包括为开发人员提供折扣和免费层。它提供了一项推荐计划，为现有用户和新用户提供信用。",
+            "it": "Go Plan è uno strumento di codifica AI che offre varie opzioni di risparmio, inclusi sconti e piani gratuiti per sviluppatori. Fornisce un programma di riferimento che dà credito sia agli utenti esistenti che a quelli nuovi."
+        },
+        "features": {
+            "en": "Referral credits and discounts on AI coding tools.",
+            "uk": "Кредити за рекомендації та знижки на інструменти кодування з ШІ.",
+            "ja": "紹介クレジットとAIコーディングツールの割引。",
+            "es": "Créditos de referencia y descuentos en herramientas de codificación de IA.",
+            "pt": "Créditos de referência e descontos em ferramentas de codificação de IA.",
+            "fr": "Crédits de parrainage et réductions sur les outils de codage basés sur l'IA.",
+            "de": "Empfehlungsgutschriften und Rabatte auf KI-Codierungswerkzeuge.",
+            "zh": "推荐信用和AI编码工具的折扣。",
+            "it": "Crediti di referenza e sconti su strumenti di codifica AI."
+        },
+        "discount": {
+            "en": "50% off first month",
+            "uk": "50% знижки на перший місяць",
+            "ja": "初月50％オフ",
+            "es": "50% de descuento en el primer mes",
+            "pt": "50% de desconto no primeiro mês",
+            "fr": "50% de réduction sur le premier mois",
+            "de": "50 % Rabatt im ersten Monat",
+            "zh": "首月五折优惠",
+            "it": "50% di sconto sul primo mese"
+        },
+        "pricing": {
+            "en": "$10/mo (first month $5)",
+            "uk": "$10/місяць (перший місяць $5)",
+            "ja": "$10/月（初月$5）",
+            "es": "$10/mes (primer mes $5)",
+            "pt": "$10/mês (primeiro mês $5)",
+            "fr": "$10/mois (premier mois $5)",
+            "de": "$10/Monat (erster Monat $5)",
+            "zh": "$10/月（首月$5）",
+            "it": "$10/mese (primo mese $5)"
+        }
     }
 }

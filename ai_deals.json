@@ -4,7 +4,7 @@
         "tool_url": "https://www.midjourney.com",
         "code": "20% OFF",
         "discount_amount": "20%",
-        "pricing_info": "Available for selected plans",
+        "pricing_info": "Paid plans start at $10/month (Basic), scaling to $30/month (Standard), $60/month (Pro), and $120/month (Mega).",
         "key_features": "Pro Image Generation, High Res",
         "description": "The world's leading AI image generation tool.",
         "last_verified": "2026-05-05",
@@ -13,9 +13,9 @@
     {
         "tool_name": "ElevenLabs",
         "tool_url": "https://elevenlabs.io",
-        "code": "ELEVEN10",
-        "discount_amount": "50%",
-        "pricing_info": "First month for $11 with discount, two free months on annual plans.",
+        "code": "hackathon",
+        "discount_amount": "50% OFF",
+        "pricing_info": "Two free months on all annual plans.",
         "key_features": "Realistic Voice Cloning, Text-to-Speech",
         "description": "The most realistic AI voice generator available.",
         "last_verified": "2026-05-05",
@@ -26,7 +26,7 @@
         "tool_url": "https://www.heygen.com",
         "code": "22% Off - 2026",
         "discount_amount": "22%",
-        "pricing_info": "Offer applicable on annual plans.",
+        "pricing_info": "Discount on annual plans",
         "key_features": "AI Avatars, Video Translation",
         "description": "Create professional AI videos with digital avatars.",
         "last_verified": "2026-05-05",
@@ -81,7 +81,7 @@
         "tool_url": "https://www.synthesia.io",
         "code": "SYNTH123",
         "discount_amount": "30% OFF",
-        "pricing_info": "Subscription Discount",
+        "pricing_info": "Starter for $9, then $19 per month; Pro starts at $49, then $89 per month.",
         "key_features": "AI-generated videos, multilingual support, user-friendly interface, customizable avatars",
         "description": "Synthesia is a leading platform for creating AI-generated videos. It allows users to produce high-quality video content with synthetic actors speaking in various languages without needing a camera crew. The platform is widely used for corporate training, marketing, and educational purposes.",
         "category": "Video AI"
@@ -820,8 +820,8 @@
         "tool_name": "Perplexity AI",
         "tool_url": "https://perplexity.ai",
         "code": "3MonthsFree",
-        "discount_amount": "50% OFF",
-        "pricing_info": "FREE 1-YEAR PRO PLAN",
+        "discount_amount": "16%",
+        "pricing_info": "Annual Pro plan",
         "key_features": "AI-powered search, real-time answers, integrated sources",
         "description": "Perplexity AI is an advanced search engine that utilizes artificial intelligence to provide users with instant answers to their queries. It integrates various sources to compile concise and informative responses, aiming to improve the search experience by minimizing irrelevant information.",
         "category": "Search AI"
@@ -1486,7 +1486,7 @@
         "tool_url": "https://ailawyerpro.envirogadget.com/",
         "code": "N/A",
         "discount_amount": "20%",
-        "pricing_info": "7 active promo codes available for March 2026.",
+        "pricing_info": "$9.99",
         "key_features": "Verified discount codes to maximize benefits.",
         "description": "AI Lawyer offers artificial intelligence solutions that assist legal professionals in case analysis, document generation, and workflow automation.",
         "category": "Legal AI"
@@ -2145,8 +2145,8 @@
         "tool_name": "Lalal.AI",
         "tool_url": "https://www.barakatalan.com/top-ai-tools-it-services-coupons",
         "code": "N/A",
-        "discount_amount": "N/A",
-        "pricing_info": "$9.99 Per Month",
+        "discount_amount": "15% OFF",
+        "pricing_info": "Lite Monthly Plan Starting At $9.99 Per Month",
         "key_features": "Lite Monthly Plan",
         "description": "Lalal.AI is a music separation tool that utilizes machine learning to split vocal and instrumental tracks from songs.",
         "category": "Music AI"
@@ -2396,7 +2396,7 @@
         "tool_url": "https://tryitonai.startupworld.com",
         "code": "DEAL VERIFIED",
         "discount_amount": "15%",
-        "pricing_info": "Receive 15% off your initial order.",
+        "pricing_info": "Expires Nov 26, 2026",
         "key_features": "Create high-quality portraits, customize styles.",
         "description": "Try It On AI provides a professional AI Headshot Pro plan that helps users create personalized high-quality portraits for personal or business use.",
         "category": "Image AI"
@@ -3320,5 +3320,85 @@
         "key_features": "Comprehensive tool offerings including writing and language processing.",
         "description": "Simplified provides AI-based tools and features for writing, language processing, and more, designed to streamline and enhance content creation.",
         "category": "Writing AI"
+    },
+    {
+        "tool_name": "Voice AI",
+        "tool_url": "https://tavily.com/knowledge/company/ah8tRIHgZ8DB",
+        "code": "N/A",
+        "discount_amount": "N/A",
+        "pricing_info": "N/A",
+        "key_features": "Voice AI enables developers to build applications that understand and respond to natural language voice commands.",
+        "description": "Voice AI Inc provides a platform for voice-based artificial intelligence solutions, allowing businesses to integrate voice recognition and processing functionalities into their applications.",
+        "category": "Voice AI"
+    },
+    {
+        "tool_name": "Shutterstock AI",
+        "tool_url": "https://www.youtube.com/watch?v=pm7DK0-RUfU",
+        "code": "N/A",
+        "discount_amount": "N/A",
+        "pricing_info": "N/A",
+        "key_features": "AI image generation based on text input.",
+        "description": "Shutterstock AI provides tools for generating images that do not yet exist using advanced AI technology, making it a resource for both creative professionals and businesses.",
+        "category": "Image AI"
+    },
+    {
+        "tool_name": "SE Ranking",
+        "tool_url": "https://www.get-ryze.ai/blog/15-best-ai-seo-tools-compared-for-2026",
+        "code": "N/A",
+        "discount_amount": "N/A",
+        "pricing_info": "Lower price than the big suites",
+        "key_features": "Rank tracking, site audit, keyword research, backlinks, content editor with AI writing",
+        "description": "SE Ranking is a comprehensive SEO tool that provides functionalities for rank tracking, site audits, keyword research, and backlink management, along with features that include content creation aided by AI.",
+        "category": "SEO AI"
+    },
+    {
+        "tool_name": "Semrush",
+        "tool_url": "https://webinsightsdaily.com/best-ai-seo-tools-2026",
+        "code": "N/A",
+        "discount_amount": "N/A",
+        "pricing_info": "N/A",
+        "key_features": "All-in-one platform for complete SEO management",
+        "description": "Semrush is an all-in-one SEO platform designed to support complete SEO management, featuring tools for keyword research, competitor analysis, and site audits.",
+        "category": "SEO AI"
+    },
+    {
+        "tool_name": "Subscribr AI",
+        "tool_url": "https://www.youtube.com/watch?v=jCJ_9FgGVBY",
+        "code": "10% OFF",
+        "discount_amount": "10%",
+        "pricing_info": "Promo code available for 2026.",
+        "key_features": "Offers promotional discounts on subscriptions.",
+        "description": "Subscribr AI is an AI tool that helps users create engaging and optimized content, with special promotions for new subscribers to save on costs.",
+        "category": "Writing AI"
+    },
+    {
+        "tool_name": "Creatify",
+        "tool_url": "https://aitoolsdirectory.com/deals",
+        "code": "N/A",
+        "discount_amount": "30%",
+        "pricing_info": "Annual plans",
+        "key_features": "AI-powered creative tools for content generation.",
+        "description": "Creatify offers a suite of AI-driven tools designed to assist users in generating creative content efficiently and effectively.",
+        "category": "Marketing AI"
+    },
+    {
+        "tool_name": "Supercut",
+        "tool_url": "https://aitoolsdirectory.com/deals",
+        "code": "KEITH10OFF",
+        "discount_amount": "10%",
+        "pricing_info": "First year subscription",
+        "key_features": "Video editing and production tools leveraging AI technology.",
+        "description": "Supercut provides advanced video editing solutions utilizing artificial intelligence to simplify the editing process and enhance video quality.",
+        "category": "Marketing AI"
+    },
+    {
+        "tool_name": "Go Plan",
+        "tool_url": "https://github.com/codertesla/ai-coding-deals",
+        "code": "N/A",
+        "discount_amount": "50% off first month",
+        "pricing_info": "$10/mo (first month $5)",
+        "key_features": "Referral credits and discounts on AI coding tools.",
+        "description": "Go Plan is an AI coding tool that offers various money-saving options, including discounts and free tiers for developers. It provides a referral program that gives credit to both existing and new users.",
+        "category": "Coding AI"
     }
 ]
