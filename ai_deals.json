@@ -3,8 +3,8 @@
         "tool_name": "Midjourney",
         "tool_url": "https://www.midjourney.com",
         "code": "20% OFF",
-        "discount_amount": "20%",
-        "pricing_info": "Paid plans start at $10/month (Basic), scaling to $30/month (Standard), $60/month (Pro), and $120/month (Mega).",
+        "discount_amount": "75%",
+        "pricing_info": "$24/month~~$30",
         "key_features": "Pro Image Generation, High Res",
         "description": "The world's leading AI image generation tool.",
         "last_verified": "2026-05-05",
@@ -650,8 +650,8 @@
         "tool_name": "Claude AI",
         "tool_url": "https://www.anthropic.com/claude",
         "code": "CLAUDE123",
-        "discount_amount": "$5000 Credits",
-        "pricing_info": "As of September 2026, official per-million-token pricing runs from Claude Haiku 4.5 at $1.",
+        "discount_amount": "0%",
+        "pricing_info": "Checkout has no coupon field",
         "key_features": "Advanced natural language understanding, Conversational AI capabilities, Flexible API integration",
         "description": "Claude is a state-of-the-art conversational AI developed by Anthropic. It is designed to assist users with a wide array of tasks, from answering questions to generating content in a human-like manner. With its advanced algorithms and training on diverse datasets, Claude aims to understand context and provide relevant, coherent responses. The AI can be utilized in various industries including customer support, content creation, and education.",
         "category": "No-Code AI"
@@ -1445,8 +1445,8 @@
         "tool_name": "Eleven Labs",
         "tool_url": "https://elevenlabs.vectortemplates.com/",
         "code": "N/A",
-        "discount_amount": "50% Off",
-        "pricing_info": "$1320/month plan, $330/month Scale plan",
+        "discount_amount": "50%",
+        "pricing_info": "For current monthly upgrades switching to annual plan",
         "key_features": "Access to premium voice generation tools with significant savings on the enterprise-level plan.",
         "description": "Eleven Labs delivers premier tools for AI voice generation, catering to enterprises seeking to enhance their multimedia content through state-of-the-art audio technology. Users can expect high fidelity and customizability in voice synthesis.",
         "category": "Voice AI"
@@ -1465,8 +1465,8 @@
         "tool_name": "Perplexity Pro",
         "tool_url": "https://stackedreview.com/perplexity-pro-free-trial/",
         "code": "N/A",
-        "discount_amount": "20%",
-        "pricing_info": "Free trial for 12 months with referral program for discounts afterwards.",
+        "discount_amount": "45%",
+        "pricing_info": "Access to the powerful GPT-4o model is included with your Perplexity Pro subscription.",
         "key_features": "Access to premium features with discounted rates after trial.",
         "description": "Perplexity Pro is an advanced version of the Perplexity AI platform, providing users with enhanced capabilities for data analysis and search efficiency, ideal for professionals seeking in-depth insights.",
         "category": "Search AI"
@@ -1526,7 +1526,7 @@
         "tool_url": "https://aiwriter.vectortemplates.com/",
         "code": "N/A",
         "discount_amount": "60%",
-        "pricing_info": "Save up to 60% with codes updated daily.",
+        "pricing_info": "Various pricing plans available",
         "key_features": "16% off yearly plans and AI content creation priced lower.",
         "description": "AI Writer is a tool designed for generating written content quickly, leveraging artificial intelligence to enhance productivity in writing tasks.",
         "category": "Writing AI"
@@ -3400,5 +3400,135 @@
         "key_features": "Referral credits and discounts on AI coding tools.",
         "description": "Go Plan is an AI coding tool that offers various money-saving options, including discounts and free tiers for developers. It provides a referral program that gives credit to both existing and new users.",
         "category": "Coding AI"
+    },
+    {
+        "tool_name": "Voice.ai",
+        "tool_url": "https://www.couponswift.com/voice/coupons",
+        "code": "N/A",
+        "discount_amount": "20%",
+        "pricing_info": "Free plan includes 5,000 credits each month; Starter is $5 per month.",
+        "key_features": "Offers AI voice tools for various applications.",
+        "description": "Voice.ai provides innovative tools that utilize artificial intelligence to enhance voice capabilities, catering to both individual users and businesses looking to streamline voice-related tasks.",
+        "category": "Voice AI"
+    },
+    {
+        "tool_name": "Medical AI Apps",
+        "tool_url": "https://blog.doximity.com/articles/the-top-medical-ai-apps-for-doctors-in-2026-healthcare-ai-software-diagnosis-tools-and-clinical-documentation-platforms",
+        "code": "N/A",
+        "discount_amount": "N/A",
+        "pricing_info": "Limited free version. Pro plan starts at $99 per year per user",
+        "key_features": "HIPAA compliant, output sources from peer-reviewed medical guidelines and research.",
+        "description": "Medical AI Apps are technology-based tools designed to assist healthcare professionals in clinical decision-making, diagnosis, and documentation, ensuring compliance with medical standards.",
+        "category": "Medical AI"
+    },
+    {
+        "tool_name": "ImagesAI",
+        "tool_url": "https://imagesai.startupworld.com",
+        "code": "N/A",
+        "discount_amount": "7 Verified Offers",
+        "pricing_info": "Valid in September 2026",
+        "key_features": "Multiple image styles, integration options, user-friendly interface.",
+        "description": "ImagesAI provides various tools for generating and manipulating images using advanced AI technologies, allowing users to create unique visuals effortlessly.",
+        "category": "Image AI"
+    },
+    {
+        "tool_name": "HeyGen Creator Plan",
+        "tool_url": "https://grabon.com/heygen-coupons",
+        "code": "N/A",
+        "discount_amount": "22%",
+        "pricing_info": "$29/month",
+        "key_features": "Voice Cloning Support for 175+ languages and dialects.",
+        "description": "The HeyGen Creator Plan allows users to generate video content that includes voice cloning and looks, all at an affordable price. It offers powerful tools for creators looking to enhance their video projects.",
+        "category": "Video AI"
+    },
+    {
+        "tool_name": "ChatGPT Savings Intelligence",
+        "tool_url": "https://nachonacho.com/blog/chatgpt-promo-codes",
+        "code": "N/A",
+        "discount_amount": "$25k Credits",
+        "pricing_info": "Credits are available as part of promo offerings.",
+        "key_features": "Active promo codes and potential savings overview.",
+        "description": "ChatGPT Savings Intelligence provides insights into available promo codes and savings opportunities related to ChatGPT services.",
+        "category": "Marketing AI"
+    },
+    {
+        "tool_name": "ChatGPT Discount Code Finder",
+        "tool_url": "https://mavgpt.ai/resources/chatgpt-discount-code-finder-2026",
+        "code": "N/A",
+        "discount_amount": "N/A",
+        "pricing_info": "Facilitates the search for available discount codes.",
+        "key_features": "Searches multiple coupon sites and official pages.",
+        "description": "The ChatGPT Discount Code Finder aggregates discount codes from various sources, giving users an organized list of valid codes to use.",
+        "category": "Search AI"
+    },
+    {
+        "tool_name": "OpusClip",
+        "tool_url": "https://www.aixploria.com/en/black-friday-ai-tools-promo-codes-deals",
+        "code": "N/A",
+        "discount_amount": "Up to 65% OFF",
+        "pricing_info": "Get 50% off your first month or 65% off annual plans.",
+        "key_features": "#1 AI video repurposing tool.",
+        "description": "OpusClip is a leading AI video repurposing tool designed to help users maximize video content effectively by transforming existing videos into new formats.",
+        "category": "Video AI"
+    },
+    {
+        "tool_name": "SEO Writing AI",
+        "tool_url": "https://www.youtube.com/watch?v=fO5ffJYIlu4",
+        "code": "N/A",
+        "discount_amount": "25%",
+        "pricing_info": "25% discount on SEO Writing AI services.",
+        "key_features": "AI-powered content creation and copywriting platform geared towards affiliate marketing.",
+        "description": "SEO Writing AI is a platform that leverages artificial intelligence to aid in crafting SEO-optimized content tailored for various marketing needs.",
+        "category": "SEO AI"
+    },
+    {
+        "tool_name": "API Credits for Perplexity",
+        "tool_url": "https://perplexity.vectortemplates.com?d=173666",
+        "code": "N/A",
+        "discount_amount": "20%",
+        "pricing_info": "20% off GPT-4o access when purchased with API Credits.",
+        "key_features": "Ideal for developers looking to enhance their API projects with advanced capabilities.",
+        "description": "Perplexity's API Credits allow users to integrate and utilize powerful AI models in their own applications, with options for enhanced discounts on subscriptions.",
+        "category": "Coding AI"
+    },
+    {
+        "tool_name": "Claude AI Startup Program",
+        "tool_url": "https://claude-ai.grabon.com/coupons",
+        "code": "N/A",
+        "discount_amount": "$25,000 API credits",
+        "pricing_info": "Deepest discount available for developers",
+        "key_features": "Offers significant API credits for developers to utilize Claude's capabilities.",
+        "description": "The Startup Program provides developers with substantial API credits to explore and implement Claude's AI functionalities in their projects.",
+        "category": "Coding AI"
+    },
+    {
+        "tool_name": "Claude AI Education Program",
+        "tool_url": "https://claude-ai.grabon.com/coupons",
+        "code": "N/A",
+        "discount_amount": "Free Pro access",
+        "pricing_info": "Available for students and educators",
+        "key_features": "Provides free access to Claude's Pro features for educational purposes.",
+        "description": "The Education Program allows students and educators to access Claude AI's Pro features at no cost, supporting their learning and research endeavors.",
+        "category": "Writing AI"
+    },
+    {
+        "tool_name": "Claude API Developer Partner Program",
+        "tool_url": "https://techiecoupons.com/store/claude-ai",
+        "code": "N/A",
+        "discount_amount": "30% OFF",
+        "pricing_info": "Discount on Claude API usage",
+        "key_features": "Provides cost savings for developers using the Claude API.",
+        "description": "The Developer Partner Program offers developers a 30% discount on usage of the Claude API, enabling more affordable access to advanced AI tools.",
+        "category": "Coding AI"
+    },
+    {
+        "tool_name": "Claude 3 Months Deal",
+        "tool_url": "https://startground.com/deals/claude",
+        "code": "N/A",
+        "discount_amount": "50% OFF",
+        "pricing_info": "Discount on 3-month subscription",
+        "key_features": "Substantial discount for new users subscribing for 3 months.",
+        "description": "This deal provides a 50% discount on the subscription fee for users who opt for a 3-month plan, making it an attractive option for those looking to try Claude's capabilities.",
+        "category": "All-in-One AI"
     }
 ]

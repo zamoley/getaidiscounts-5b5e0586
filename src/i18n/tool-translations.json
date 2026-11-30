@@ -1,5 +1,5 @@
 {
-  "Paid plans start at $10/month (Basic), scaling to $30/month (Standard), $60/month (Pro), and $120/month (Mega).": {
+  "$24/month~~$30": {
     "en": "Starts at $10/mo",
     "uk": "Від $10/міс",
     "ja": "月額10ドルから",
@@ -10,7 +10,7 @@
     "zh": "起价$10/月",
     "it": "Da $10/mese"
   },
-  "20%": {
+  "75%": {
     "en": "20% OFF",
     "uk": "ЗНИЖКА 20%",
     "ja": "20%オフ",
@@ -637,6 +637,17 @@
     "zh": "89 美元/月起",
     "it": "A partire da $89/mese"
   },
+  "20%": {
+    "en": "33% OFF",
+    "uk": "ЗНИЖКА 33%",
+    "ja": "33% オフ",
+    "es": "33% DTO",
+    "pt": "33% DTO",
+    "fr": "33% DE RABAIS",
+    "de": "33% RABATT",
+    "zh": "33% 折扣",
+    "it": "33% DI SCONTO"
+  },
   "$14.99/mo": {
     "en": "$14.99/mo",
     "uk": "$14.99/міс",
@@ -1000,7 +1011,7 @@
     "zh": "免费访问",
     "it": "Accesso gratuito"
   },
-  "As of September 2026, official per-million-token pricing runs from Claude Haiku 4.5 at $1.": {
+  "Checkout has no coupon field": {
     "en": "Free Tier Available",
     "uk": "Доступний безкоштовний рівень",
     "ja": "無料枠あり",
@@ -1010,6 +1021,17 @@
     "de": "Kostenlose Stufe verfügbar",
     "zh": "提供免费档位",
     "it": "Livello gratuito disponibile"
+  },
+  "0%": {
+    "en": "AI Assistant",
+    "uk": "ШІ-асистент",
+    "ja": "AIアシスタント",
+    "es": "Asistente de IA",
+    "pt": "Assistente de IA",
+    "fr": "Assistant IA",
+    "de": "KI-Assistent",
+    "zh": "AI 助手",
+    "it": "Assistente IA"
   },
   "$20/month": {
     "en": "$20/month",
@@ -1990,7 +2012,7 @@
     "zh": "用于AI工具和应用程序的优惠券。",
     "it": "Coupon per strumenti e app di IA."
   },
-  "$1320/month plan, $330/month Scale plan": {
+  "For current monthly upgrades switching to annual plan": {
     "en": "$1320/month plan available.",
     "uk": "Доступний план за $1320 на місяць.",
     "ja": "月額$1320のプランが利用可能です。",
@@ -2000,17 +2022,6 @@
     "de": "Plan verfügbar für 1320 $/Monat.",
     "zh": "每月$1320的计划可用。",
     "it": "Piano disponibile a $1320/mese."
-  },
-  "50% Off": {
-    "en": "50%",
-    "uk": "50%",
-    "ja": "50%",
-    "es": "50%",
-    "pt": "50%",
-    "fr": "50%",
-    "de": "50%",
-    "zh": "50%",
-    "it": "50%"
   },
   "Active promo for OpenAI for Startups": {
     "en": "Plus Plan Starts at $20/Month, Pro Plan $25/Month",
@@ -2034,7 +2045,7 @@
     "zh": "不适用",
     "it": "N/D"
   },
-  "Free trial for 12 months with referral program for discounts afterwards.": {
+  "Access to the powerful GPT-4o model is included with your Perplexity Pro subscription.": {
     "en": "Get a free trial for 12 months followed by a discount on annual plans.",
     "uk": "Отримайте безкоштовний пробний доступ на 12 місяців, а потім - знижку на річні плани.",
     "ja": "12ヶ月間の無料トライアルを取得し、その後、年間プランに割引が適用されます。",
@@ -2044,6 +2055,17 @@
     "de": "Erhalten Sie eine 12-monatige kostenlose Testversion, gefolgt von einem Rabatt auf Jahrespläne.",
     "zh": "获得12个月的免费试用，然后在年度计划上享受折扣。",
     "it": "Ottieni una prova gratuita di 12 mesi seguita da uno sconto sui piani annuali."
+  },
+  "45%": {
+    "en": "17%",
+    "uk": "17%",
+    "ja": "17%",
+    "es": "17%",
+    "pt": "17%",
+    "fr": "17%",
+    "de": "17%",
+    "zh": "17%",
+    "it": "17%"
   },
   "Lower costs on all Writer AI subscription plans.": {
     "en": "14 active coupons and deals listed for May 2026.",
@@ -2100,7 +2122,7 @@
     "zh": "浏览2026年5月的验证优惠券代码。",
     "it": "Sfoglia i codici coupon verificati per maggio 2026."
   },
-  "Save up to 60% with codes updated daily.": {
+  "Various pricing plans available": {
     "en": "N/A",
     "uk": "Н/Д",
     "ja": "該当なし",
@@ -2176,17 +2198,6 @@
     "de": "Durchschnittliche Ersparnisse von 43%",
     "zh": "平均节省43%",
     "it": "Risparmi medi del 43%"
-  },
-  "45%": {
-    "en": "60% off",
-    "uk": "Знижка 60%",
-    "ja": "60%オフ",
-    "es": "60% de descuento",
-    "pt": "60% de desconto",
-    "fr": "60% de réduction",
-    "de": "60% Rabatt",
-    "zh": "六折优惠",
-    "it": "60% di sconto"
   },
   "Various pricing options available": {
     "en": "Various pricing options available",
@@ -2319,6 +2330,17 @@
     "de": "Der Rabatt gilt für die Funktion KI-Bilderzeuger.",
     "zh": "折扣适用于AI图像生成器功能。",
     "it": "Lo sconto si applica alla funzione di generazione di immagini con IA."
+  },
+  "50% Off": {
+    "en": "10%",
+    "uk": "10%",
+    "ja": "10%",
+    "es": "10%",
+    "pt": "10%",
+    "fr": "10%",
+    "de": "10%",
+    "zh": "10%",
+    "it": "10%"
   },
   "$24 Per Month": {
     "en": "Enterprise Plan Deal",
@@ -4178,6 +4200,182 @@
     "de": "50 % Rabatt im ersten Monat",
     "zh": "首月五折优惠",
     "it": "50% di sconto sul primo mese"
+  },
+  "Free plan includes 5,000 credits each month; Starter is $5 per month.": {
+    "en": "Free plan includes 5,000 credits each month; Starter is $5 per month.",
+    "uk": "Безкоштовний план включає 5000 кредитів щомісяця; Початковий план - 5 доларів на місяць.",
+    "ja": "無料プランには毎月5,000クレジットが含まれています。スタートプランは月$5です。",
+    "es": "El plan gratuito incluye 5,000 créditos cada mes; el plan inicial cuesta $5 al mes.",
+    "pt": "O plano gratuito inclui 5.000 créditos por mês; o plano iniciante custa $5 por mês.",
+    "fr": "Le plan gratuit inclut 5 000 crédits chaque mois ; le plan de démarrage coûte 5 $ par mois.",
+    "de": "Der kostenlose Plan umfasst jeden Monat 5.000 Credits; der Starter-Plan kostet 5 $ pro Monat.",
+    "zh": "免费计划每月包括5000个积分；入门计划为每月5美元。",
+    "it": "Il piano gratuito include 5.000 crediti al mese; il piano Starter costa 5 $ al mese."
+  },
+  "Limited free version. Pro plan starts at $99 per year per user": {
+    "en": "Limited free version. Pro plan starts at $99 per year per user.",
+    "uk": "Обмежена безкоштовна версія. Професійний план починається з 99 доларів на рік за користувача.",
+    "ja": "制限付きの無料版。プロプランはユーザー1人あたり年99ドルから始まります。",
+    "es": "Versión gratuita limitada. El plan profesional comienza en $99 por año por usuario.",
+    "pt": "Versão gratuita limitada. O plano Pro começa em $99 por ano por usuário.",
+    "fr": "Version gratuite limitée. Le plan Pro commence à 99 $ par an et par utilisateur.",
+    "de": "Eingeschränkte kostenlose Version. Der Pro-Plan beginnt bei 99 $ pro Jahr und Benutzer.",
+    "zh": "有限免费版。专业计划起价为每用户每年99美元。",
+    "it": "Versione gratuita limitata. Il piano Pro parte da $99 all'anno per utente."
+  },
+  "Valid in September 2026": {
+    "en": "Valid in September 2026",
+    "uk": "Дійсно у вересні 2026 року",
+    "ja": "2026年9月に有効",
+    "es": "Válido en septiembre de 2026",
+    "pt": "Válido em setembro de 2026",
+    "fr": "Valide en septembre 2026",
+    "de": "Gültig im September 2026",
+    "zh": "有效期至2026年9月",
+    "it": "Valido a settembre 2026"
+  },
+  "7 Verified Offers": {
+    "en": "7 Verified Offers",
+    "uk": "7 перевірених пропозицій",
+    "ja": "7つの確認済みオファー",
+    "es": "7 ofertas verificadas",
+    "pt": "7 ofertas verificadas",
+    "fr": "7 offres vérifiées",
+    "de": "7 geprüfte Angebote",
+    "zh": "7个经过验证的优惠",
+    "it": "7 offerte verificate"
+  },
+  "Credits are available as part of promo offerings.": {
+    "en": "Credits are available as part of promo offerings.",
+    "uk": "Кредити доступні в рамках акційних пропозицій.",
+    "ja": "クレジットはプロモーションオファーの一部として利用可能です。",
+    "es": "Los créditos están disponibles como parte de las ofertas promocionales.",
+    "pt": "Os créditos estão disponíveis como parte das ofertas promocionais.",
+    "fr": "Les crédits sont disponibles dans le cadre des offres promotionnelles.",
+    "de": "Credits sind im Rahmen von Promo-Angeboten verfügbar.",
+    "zh": "积分作为促销优惠的一部分提供。",
+    "it": "I crediti sono disponibili come parte delle offerte promozionali."
+  },
+  "Facilitates the search for available discount codes.": {
+    "en": "Facilitates the search for available discount codes.",
+    "uk": "Сприяє пошуку доступних кодів знижок.",
+    "ja": "利用可能なディスカウントコードの検索を容易にします。",
+    "es": "Facilita la búsqueda de códigos de descuento disponibles.",
+    "pt": "Facilita a busca de códigos de desconto disponíveis.",
+    "fr": "Facilite la recherche de codes de réduction disponibles.",
+    "de": "Erleichtert die Suche nach verfügbaren Rabattcodes.",
+    "zh": "便于查找可用的折扣代码。",
+    "it": "Facilita la ricerca di codici sconto disponibili."
+  },
+  "Get 50% off your first month or 65% off annual plans.": {
+    "en": "Get 50% off your first month or 65% off annual plans.",
+    "uk": "Отримайте 50% знижки на свій перший місяць або 65% знижки на річні плани.",
+    "ja": "初月は50%オフ、年額プランは65%オフを手に入れましょう。",
+    "es": "Consigue un 50% de descuento en tu primer mes o un 65% de descuento en planes anuales.",
+    "pt": "Obtenha 50% de desconto no seu primeiro mês ou 65% de desconto em planos anuais.",
+    "fr": "Obtenez 50 % de réduction sur votre premier mois ou 65 % de réduction sur les forfaits annuels.",
+    "de": "Sichern Sie sich 50% Rabatt im ersten Monat oder 65% Rabatt auf Jahrespläne.",
+    "zh": "首次购买享受50%折扣或年度计划享受65%折扣。",
+    "it": "Ottieni il 50% di sconto sul tuo primo mese o il 65% di sconto sui piani annuali."
+  },
+  "Up to 65% OFF": {
+    "en": "Up to 65% OFF",
+    "uk": "Знижка до 65%",
+    "ja": "最大65%オフ",
+    "es": "Hasta un 65% de descuento",
+    "pt": "Até 65% de desconto",
+    "fr": "Jusqu'à 65% de réduction",
+    "de": "Bis zu 65% Rabatt",
+    "zh": "最高可享65%折扣",
+    "it": "Fino al 65% di sconto"
+  },
+  "25% discount on SEO Writing AI services.": {
+    "en": "25% discount on SEO Writing AI services.",
+    "uk": "25% знижка на послуги SEO Writing AI.",
+    "ja": "SEO Writing AIサービスの25%割引。",
+    "es": "25% de descuento en los servicios de SEO Writing AI.",
+    "pt": "25% de desconto nos serviços do SEO Writing AI.",
+    "fr": "25% de réduction sur les services d'SEO Writing AI.",
+    "de": "25% Rabatt auf die Dienstleistungen von SEO Writing AI.",
+    "zh": "SEO Writing AI服务享受25%的折扣。",
+    "it": "25% di sconto sui servizi di SEO Writing AI."
+  },
+  "20% off GPT-4o access when purchased with API Credits.": {
+    "en": "20% off GPT-4o access when purchased with API Credits.",
+    "uk": "Знижка 20% на доступ до GPT-4o під час придбання з API-кредитами.",
+    "ja": "APIクレジットで購入した場合、GPT-4oアクセスが20%オフになります。",
+    "es": "20% de descuento en el acceso a GPT-4o cuando se compra con créditos API.",
+    "pt": "20% de desconto no acesso ao GPT-4o quando adquirido com Créditos de API.",
+    "fr": "20 % de réduction sur l'accès à GPT-4o lorsque acheté avec des crédits API.",
+    "de": "20 % Rabatt auf den Zugriff auf GPT-4o, wenn es mit API-Credits gekauft wird.",
+    "zh": "购买API积分可享受20%优惠，获取GPT-4o访问权限。",
+    "it": "20% di sconto sull'accesso a GPT-4o quando acquistato con crediti API."
+  },
+  "Deepest discount available for developers": {
+    "en": "Deepest discount available for developers",
+    "uk": "Найглибша знижка, доступна для розробників",
+    "ja": "開発者向けに利用可能な最も深い割引",
+    "es": "El mayor descuento disponible para los desarrolladores",
+    "pt": "O maior desconto disponível para os desenvolvedores",
+    "fr": "La plus grande remise disponible pour les développeurs",
+    "de": "Der tiefste Rabatt, der für Entwickler verfügbar ist",
+    "zh": "为开发者提供的最大折扣",
+    "it": "Il massimo sconto disponibile per gli sviluppatori"
+  },
+  "$25,000 API credits": {
+    "en": "$25,000 API credits",
+    "uk": "$25,000 кредитів API",
+    "ja": "$25,000のAPIクレジット",
+    "es": "$25,000 en créditos API",
+    "pt": "$25.000 em créditos de API",
+    "fr": "$25,000 en crédits API",
+    "de": "$25.000 API-Gutschriften",
+    "zh": "$25,000的API积分",
+    "it": "$25.000 in crediti API"
+  },
+  "Available for students and educators": {
+    "en": "Available for students and educators",
+    "uk": "Доступно для студентів та викладачів",
+    "ja": "学生と教育者向けに利用可能",
+    "es": "Disponible para estudiantes y educadores",
+    "pt": "Disponível para estudantes e educadores",
+    "fr": "Disponible pour les étudiants et les éducateurs",
+    "de": "Verfügbar für Studenten und Educatoren",
+    "zh": "适用于学生和教育者",
+    "it": "Disponibile per studenti ed educatori"
+  },
+  "Free Pro access": {
+    "en": "Free Pro access",
+    "uk": "Безкоштовний доступ до Pro",
+    "ja": "無料のProアクセス",
+    "es": "Acceso Pro gratuito",
+    "pt": "Acesso Pro gratuito",
+    "fr": "Accès Pro gratuit",
+    "de": "Kostenloser Pro-Zugang",
+    "zh": "免费Pro访问",
+    "it": "Accesso Pro gratuito"
+  },
+  "Discount on Claude API usage": {
+    "en": "Discount on Claude API usage",
+    "uk": "Знижка на використання API Claude",
+    "ja": "Claude APIの使用に対する割引",
+    "es": "Descuento en el uso de la API de Claude",
+    "pt": "Desconto no uso da API do Claude",
+    "fr": "Réduction sur l'utilisation de l'API Claude",
+    "de": "Rabatt auf die Nutzung der Claude-API",
+    "zh": "Claude API使用的折扣",
+    "it": "Sconto sull'utilizzo dell'API di Claude"
+  },
+  "Discount on 3-month subscription": {
+    "en": "Discount on 3-month subscription",
+    "uk": "Знижка на 3-місячну підписку",
+    "ja": "3か月間のサブスクリプションの割引",
+    "es": "Descuento en la suscripción de 3 meses",
+    "pt": "Desconto na assinatura de 3 meses",
+    "fr": "Remise sur l'abonnement de 3 mois",
+    "de": "Rabatt auf das 3-Monats-Abonnement",
+    "zh": "三个月订阅的折扣",
+    "it": "Sconto sull'abbonamento di 3 mesi"
   },
   "Midjourney": {
     "en": {
@@ -23273,6 +23471,734 @@
       "features": "Crediti di referenza e sconti su strumenti di codifica AI.",
       "badge": "50% di sconto sul primo mese",
       "pricing": "$10/mese (primo mese $5)"
+    }
+  },
+  "Voice.ai": {
+    "en": {
+      "description": "Voice.ai provides innovative tools that utilize artificial intelligence to enhance voice capabilities, catering to both individual users and businesses looking to streamline voice-related tasks.",
+      "features": "Offers AI voice tools for various applications.",
+      "badge": "20%",
+      "pricing": "Free plan includes 5,000 credits each month; Starter is $5 per month."
+    },
+    "uk": {
+      "description": "Voice.ai пропонує інноваційні інструменти, які використовують штучний інтелект для покращення голосових можливостей, задовольняючи потреби як окремих користувачів, так і бізнесу, який прагне оптимізувати голосові завдання.",
+      "features": "Пропонує інструменти голосу на базі ШІ для різних застосувань.",
+      "badge": "20%",
+      "pricing": "Безкоштовний план включає 5000 кредитів щомісяця; Початковий план - 5 доларів на місяць."
+    },
+    "ja": {
+      "description": "Voice.aiは、人工知能を活用して音声機能を強化する革新的なツールを提供し、個人ユーザーと音声関連タスクを効率化しようとする企業の両方に対応しています。",
+      "features": "様々なアプリケーション向けのAI音声ツールを提供しています。",
+      "badge": "20%",
+      "pricing": "無料プランには毎月5,000クレジットが含まれています。スタートプランは月$5です。"
+    },
+    "es": {
+      "description": "Voice.ai proporciona herramientas innovadoras que utilizan inteligencia artificial para mejorar las capacidades de voz, atendiendo tanto a usuarios individuales como a empresas que buscan optimizar tareas relacionadas con la voz.",
+      "features": "Ofrece herramientas de voz de IA para diversas aplicaciones.",
+      "badge": "20%",
+      "pricing": "El plan gratuito incluye 5,000 créditos cada mes; el plan inicial cuesta $5 al mes."
+    },
+    "pt": {
+      "description": "Voice.ai fornece ferramentas inovadoras que utilizam inteligência artificial para aprimorar as capacidades vocais, atendendo tanto a usuários individuais quanto a empresas que buscam otimizar tarefas relacionadas à voz.",
+      "features": "Oferece ferramentas de voz de IA para várias aplicações.",
+      "badge": "20%",
+      "pricing": "O plano gratuito inclui 5.000 créditos por mês; o plano iniciante custa $5 por mês."
+    },
+    "fr": {
+      "description": "Voice.ai fournit des outils innovants qui utilisent l'intelligence artificielle pour améliorer les capacités vocales, s'adressant à la fois aux utilisateurs individuels et aux entreprises cherchant à simplifier les tâches liées à la voix.",
+      "features": "Propose des outils vocaux basés sur l'IA pour diverses applications.",
+      "badge": "20%",
+      "pricing": "Le plan gratuit inclut 5 000 crédits chaque mois ; le plan de démarrage coûte 5 $ par mois."
+    },
+    "de": {
+      "description": "Voice.ai bietet innovative Werkzeuge, die künstliche Intelligenz nutzen, um Sprachfähigkeiten zu verbessern, und richtet sich sowohl an einzelne Nutzer als auch an Unternehmen, die Sprachaufgaben optimieren möchten.",
+      "features": "Bietet KI-Voice-Tools für verschiedene Anwendungen.",
+      "badge": "20%",
+      "pricing": "Der kostenlose Plan umfasst jeden Monat 5.000 Credits; der Starter-Plan kostet 5 $ pro Monat."
+    },
+    "zh": {
+      "description": "Voice.ai提供创新工具，利用人工智能增强语音能力，满足个人用户和希望简化语音相关任务的企业的需求。",
+      "features": "提供适用于各种应用的人工智能语音工具。",
+      "badge": "20%",
+      "pricing": "免费计划每月包括5000个积分；入门计划为每月5美元。"
+    },
+    "it": {
+      "description": "Voice.ai fornisce strumenti innovativi che utilizzano l'intelligenza artificiale per migliorare le capacità vocali, rivolgendosi sia a utenti individuali che a aziende che desiderano semplificare le attività legate alla voce.",
+      "features": "Offre strumenti vocali AI per varie applicazioni.",
+      "badge": "20%",
+      "pricing": "Il piano gratuito include 5.000 crediti al mese; il piano Starter costa 5 $ al mese."
+    }
+  },
+  "Medical AI Apps": {
+    "en": {
+      "description": "Medical AI Apps are technology-based tools designed to assist healthcare professionals in clinical decision-making, diagnosis, and documentation, ensuring compliance with medical standards.",
+      "features": "HIPAA compliant, output sources from peer-reviewed medical guidelines and research.",
+      "badge": "N/A",
+      "pricing": "Limited free version. Pro plan starts at $99 per year per user."
+    },
+    "uk": {
+      "description": "Медичні ШІ додатки – це технологічні інструменти, розроблені для допомоги медичним працівникам у клінічному прийнятті рішень, діагностиці та документації, що забезпечує відповідність медичним стандартам.",
+      "features": "Відповідає стандартам HIPAA, джерела виходу - з рецензованих медичних настанов та досліджень.",
+      "badge": "Н/Д",
+      "pricing": "Обмежена безкоштовна версія. Професійний план починається з 99 доларів на рік за користувача."
+    },
+    "ja": {
+      "description": "医療用AIアプリは、医療専門家が臨床判断、診断、および文書作成を支援するために設計されたテクノロジーベースのツールであり、医療基準への準拠を保証します。",
+      "features": "HIPAAに準拠しており、ピアレビューされた医療ガイドラインや研究からの出力ソースがあります。",
+      "badge": "該当なし",
+      "pricing": "制限付きの無料版。プロプランはユーザー1人あたり年99ドルから始まります。"
+    },
+    "es": {
+      "description": "Las aplicaciones médicas de IA son herramientas basadas en tecnología diseñadas para ayudar a los profesionales de la salud en la toma de decisiones clínicas, el diagnóstico y la documentación, asegurando el cumplimiento de los estándares médicos.",
+      "features": "Cumplimiento de HIPAA, fuentes de salida de guías médicas revisadas por pares e investigaciones.",
+      "badge": "N/D",
+      "pricing": "Versión gratuita limitada. El plan profesional comienza en $99 por año por usuario."
+    },
+    "pt": {
+      "description": "Os aplicativos médicos de IA são ferramentas baseadas em tecnologia projetadas para ajudar os profissionais de saúde na tomada de decisões clínicas, diagnóstico e documentação, garantindo a conformidade com os padrões médicos.",
+      "features": "Conformidade com HIPAA, fontes de saída de diretrizes médicas revisadas por especialistas e pesquisas.",
+      "badge": "N/D",
+      "pricing": "Versão gratuita limitada. O plano Pro começa em $99 por ano por usuário."
+    },
+    "fr": {
+      "description": "Les applications médicales basées sur l'IA sont des outils technologiques conçus pour aider les professionnels de la santé dans la prise de décision clinique, le diagnostic et la documentation, tout en garantissant le respect des normes médicales.",
+      "features": "Conforme à loi HIPAA, sources de sortie provenant de directives médicales revues par des pairs et de recherches.",
+      "badge": "N/A",
+      "pricing": "Version gratuite limitée. Le plan Pro commence à 99 $ par an et par utilisateur."
+    },
+    "de": {
+      "description": "Medizinische KI-Apps sind technologiebasierte Tools, die Gesundheitsfachkräften bei der klinischen Entscheidungsfindung, Diagnose und Dokumentation helfen und die Einhaltung medizinischer Standards gewährleisten.",
+      "features": "HIPAA-konform, Ausgabeverzeichnisse aus peer-reviewten medizinischen Richtlinien und Forschung.",
+      "badge": "k.A.",
+      "pricing": "Eingeschränkte kostenlose Version. Der Pro-Plan beginnt bei 99 $ pro Jahr und Benutzer."
+    },
+    "zh": {
+      "description": "医疗AI应用是旨在帮助医疗专业人员进行临床决策、诊断和文档记录的技术工具，确保遵循医疗标准。",
+      "features": "符合HIPAA标准，输出源来自同行评审的医疗指南和研究。",
+      "badge": "不适用",
+      "pricing": "有限免费版。专业计划起价为每用户每年99美元。"
+    },
+    "it": {
+      "description": "Le app mediche di IA sono strumenti basati sulla tecnologia progettati per assistere i professionisti sanitari nella presa di decisioni cliniche, diagnosi e documentazione, garantendo la conformità agli standard medici.",
+      "features": "Conformità HIPAA, fonti di output da linee guida mediche rivalutate da esperti e ricerche.",
+      "badge": "N/D",
+      "pricing": "Versione gratuita limitata. Il piano Pro parte da $99 all'anno per utente."
+    }
+  },
+  "ImagesAI": {
+    "en": {
+      "description": "ImagesAI provides various tools for generating and manipulating images using advanced AI technologies, allowing users to create unique visuals effortlessly.",
+      "features": "Multiple image styles, integration options, user-friendly interface.",
+      "badge": "7 Verified Offers",
+      "pricing": "Valid in September 2026"
+    },
+    "uk": {
+      "description": "ImagesAI надає різноманітні інструменти для генерації та маніпуляції зображеннями за допомогою розвинених технологій ШІ, дозволяючи користувачам легко створювати унікальні візуальні ефекти.",
+      "features": "Кілька стилів зображень, можливості інтеграції, зручний інтерфейс.",
+      "badge": "7 перевірених пропозицій",
+      "pricing": "Дійсно у вересні 2026 року"
+    },
+    "ja": {
+      "description": "ImagesAIは、高度なAI技術を使用して画像を生成および操作するためのさまざまなツールを提供し、ユーザーが独自の視覚を容易に作成できるようにします。",
+      "features": "複数の画像スタイル、統合オプション、ユーザーフレンドリーなインターフェース。",
+      "badge": "7つの確認済みオファー",
+      "pricing": "2026年9月に有効"
+    },
+    "es": {
+      "description": "ImagesAI proporciona varias herramientas para generar y manipular imágenes utilizando tecnologías avanzadas de IA, lo que permite a los usuarios crear visuales únicos sin esfuerzo.",
+      "features": "Múltiples estilos de imagen, opciones de integración, interfaz amigable.",
+      "badge": "7 ofertas verificadas",
+      "pricing": "Válido en septiembre de 2026"
+    },
+    "pt": {
+      "description": "ImagesAI oferece várias ferramentas para gerar e manipular imagens usando tecnologias avançadas de IA, permitindo que os usuários criem visuais exclusivos sem esforço.",
+      "features": "Múltiplos estilos de imagem, opções de integração, interface amigável.",
+      "badge": "7 ofertas verificadas",
+      "pricing": "Válido em setembro de 2026"
+    },
+    "fr": {
+      "description": "ImagesAI propose divers outils pour générer et manipuler des images en utilisant des technologies avancées d'IA, permettant aux utilisateurs de créer facilement des visuels uniques.",
+      "features": "Styles d'image multiples, options d'intégration, interface conviviale.",
+      "badge": "7 offres vérifiées",
+      "pricing": "Valide en septembre 2026"
+    },
+    "de": {
+      "description": "ImagesAI bietet verschiedene Werkzeuge zur Erstellung und Manipulation von Bildern mit fortschrittlichen KI-Technologien, die es Nutzern ermöglichen, mühelos einzigartige visuelle Inhalte zu erstellen.",
+      "features": "Mehrere Bildstile, Integrationsoptionen, benutzerfreundliche Schnittstelle.",
+      "badge": "7 geprüfte Angebote",
+      "pricing": "Gültig im September 2026"
+    },
+    "zh": {
+      "description": "ImagesAI提供各种工具，通过先进的AI技术生成和操纵图像，使用户能够轻松创建独特的视觉效果。",
+      "features": "多种图像样式、集成选项、用户友好的界面。",
+      "badge": "7个经过验证的优惠",
+      "pricing": "有效期至2026年9月"
+    },
+    "it": {
+      "description": "ImagesAI offre vari strumenti per generare e manipolare immagini utilizzando tecnologie avanzate di IA, consentendo agli utenti di creare visivi unici senza sforzo.",
+      "features": "Molti stili di immagine, opzioni di integrazione, interfaccia intuitiva.",
+      "badge": "7 offerte verificate",
+      "pricing": "Valido a settembre 2026"
+    }
+  },
+  "HeyGen Creator Plan": {
+    "en": {
+      "description": "The HeyGen Creator Plan allows users to generate video content that includes voice cloning and looks, all at an affordable price. It offers powerful tools for creators looking to enhance their video projects.",
+      "features": "Voice Cloning Support for 175+ languages and dialects.",
+      "badge": "22%",
+      "pricing": "$29/month"
+    },
+    "uk": {
+      "description": "План творця HeyGen дозволяє користувачам генерувати відео контент, який включає клонування голосу та вигляд, все за доступною ціною. Це потужні інструменти для творчих особистостей, які прагнуть покращити свої відео проекти.",
+      "features": "Підтримка клонування голосу для понад 175 мов та діалектів.",
+      "badge": "22%",
+      "pricing": "$29/місяць"
+    },
+    "ja": {
+      "description": "HeyGenクリエイタープランでは、ユーザーがボイスクローンとルックスを含む動画コンテンツを生成でき、手頃な価格で提供されます。動画プロジェクトを強化したいクリエイター向けの強力なツールを提供します。",
+      "features": "175以上の言語と方言のためのボイスクローンサポート。",
+      "badge": "22%",
+      "pricing": "$29/月"
+    },
+    "es": {
+      "description": "El Plan Creador de HeyGen permite a los usuarios generar contenido de video que incluye clonación de voz y apariencia, todo a un precio asequible. Ofrece herramientas poderosas para creadores que buscan mejorar sus proyectos de video.",
+      "features": "Soporte de clonación de voz para más de 175 idiomas y dialectos.",
+      "badge": "22%",
+      "pricing": "$29/mes"
+    },
+    "pt": {
+      "description": "O Plano Criador do HeyGen permite que os usuários gerem conteúdo em vídeo que inclui clonagem de voz e aparência, tudo a um preço acessível. Oferece ferramentas poderosas para criadores que procuram aprimorar seus projetos de vídeo.",
+      "features": "Suporte de clonagem de voz para mais de 175 idiomas e dialetos.",
+      "badge": "22%",
+      "pricing": "$29/mês"
+    },
+    "fr": {
+      "description": "Le Plan Créateur HeyGen permet aux utilisateurs de générer du contenu vidéo incluant le clonage vocal et l'apparence, le tout à un prix abordable. Il offre des outils puissants pour les créateurs souhaitant améliorer leurs projets vidéo.",
+      "features": "Support de clonage vocal pour plus de 175 langues et dialectes.",
+      "badge": "22%",
+      "pricing": "$29/mois"
+    },
+    "de": {
+      "description": "Der HeyGen Creator Plan ermöglicht es Benutzern, Videoinhalte zu erstellen, die Sprachklonierung und Aussehen umfassen, alles zu einem erschwinglichen Preis. Er bietet leistungsstarke Werkzeuge für Kreative, die ihre Video-Projekte verbessern möchten.",
+      "features": "Unterstützung für Sprachklonierung in über 175 Sprachen und Dialekten.",
+      "badge": "22%",
+      "pricing": "$29/Monat"
+    },
+    "zh": {
+      "description": "HeyGen创作者计划允许用户生成包括语音克隆和外观的 视频内容，所有这一切都以实惠的价格提供。它为寻求增强视频项目的创作者提供强大的工具。",
+      "features": "支持175种以上语言和方言的语音克隆。",
+      "badge": "22%",
+      "pricing": "$29/月"
+    },
+    "it": {
+      "description": "Il Piano Creatore di HeyGen consente agli utenti di generare contenuti video che includono clonazione della voce e aspetto, tutto a un prezzo accessibile. Offre strumenti potenti per i creatori che desiderano migliorare i propri progetti video.",
+      "features": "Supporto per la clonazione della voce in oltre 175 lingue e dialetti.",
+      "badge": "22%",
+      "pricing": "$29/mese"
+    }
+  },
+  "ChatGPT Savings Intelligence": {
+    "en": {
+      "description": "ChatGPT Savings Intelligence provides insights into available promo codes and savings opportunities related to ChatGPT services.",
+      "features": "Active promo codes and potential savings overview.",
+      "badge": "$25k Credits",
+      "pricing": "Credits are available as part of promo offerings."
+    },
+    "uk": {
+      "description": "ChatGPT Savings Intelligence надає інформацію про доступні промо-коди та можливості економії, пов'язані з послугами ChatGPT.",
+      "features": "Огляд активних промо-кодів та потенційних економій.",
+      "badge": "$25 тисяч кредитів",
+      "pricing": "Кредити доступні в рамках акційних пропозицій."
+    },
+    "ja": {
+      "description": "ChatGPT Savings Intelligenceは、ChatGPTサービスに関連する利用可能なプロモーションコードと節約の機会に関する洞察を提供します。",
+      "features": "アクティブなプロモーションコードと潜在的な節約の概要。",
+      "badge": "$25,000クレジット",
+      "pricing": "クレジットはプロモーションオファーの一部として利用可能です。"
+    },
+    "es": {
+      "description": "ChatGPT Savings Intelligence proporciona información sobre los códigos promocionales disponibles y las oportunidades de ahorro relacionadas con los servicios de ChatGPT.",
+      "features": "Resumen de códigos promocionales activos y ahorros potenciales.",
+      "badge": "$25,000 en créditos",
+      "pricing": "Los créditos están disponibles como parte de las ofertas promocionales."
+    },
+    "pt": {
+      "description": "ChatGPT Savings Intelligence fornece informações sobre códigos promocionais disponíveis e oportunidades de economia relacionadas aos serviços do ChatGPT.",
+      "features": "Visão geral de códigos promocionais ativos e economia potencial.",
+      "badge": "$25.000 em créditos",
+      "pricing": "Os créditos estão disponíveis como parte das ofertas promocionais."
+    },
+    "fr": {
+      "description": "ChatGPT Savings Intelligence fournit des informations sur les codes promo disponibles et les opportunités d'économies liées aux services ChatGPT.",
+      "features": "Aperçu des codes promo actifs et des économies potentielles.",
+      "badge": "$25 000 de crédits",
+      "pricing": "Les crédits sont disponibles dans le cadre des offres promotionnelles."
+    },
+    "de": {
+      "description": "ChatGPT Savings Intelligence bietet Einblicke in verfügbare Promo-Codes und Einsparmöglichkeiten im Zusammenhang mit ChatGPT-Diensten.",
+      "features": "Überblick über aktive Promo-Codes und potenzielle Einsparungen.",
+      "badge": "$25.000 in Credits",
+      "pricing": "Credits sind im Rahmen von Promo-Angeboten verfügbar."
+    },
+    "zh": {
+      "description": "ChatGPT Savings Intelligence提供有关与ChatGPT服务相关的可用促销代码和节省机会的见解。",
+      "features": "活跃的促销代码和潜在节省的概述。",
+      "badge": "$25,000积分",
+      "pricing": "积分作为促销优惠的一部分提供。"
+    },
+    "it": {
+      "description": "ChatGPT Savings Intelligence fornisce informazioni sui codici promozionali disponibili e sulle opportunità di risparmio relative ai servizi ChatGPT.",
+      "features": "Panoramica dei codici promozionali attivi e dei risparmi potenziali.",
+      "badge": "$25.000 in crediti",
+      "pricing": "I crediti sono disponibili come parte delle offerte promozionali."
+    }
+  },
+  "ChatGPT Discount Code Finder": {
+    "en": {
+      "description": "The ChatGPT Discount Code Finder aggregates discount codes from various sources, giving users an organized list of valid codes to use.",
+      "features": "Searches multiple coupon sites and official pages.",
+      "badge": "N/A",
+      "pricing": "Facilitates the search for available discount codes."
+    },
+    "uk": {
+      "description": "Знаряддя пошуку знижок ChatGPT агрегає коди знижок з різних джерел, надаючи користувачам організований список дійсних кодів для використання.",
+      "features": "Шукає на декількох сайтах купонів та офіційних сторінках.",
+      "badge": "Н/Д",
+      "pricing": "Сприяє пошуку доступних кодів знижок."
+    },
+    "ja": {
+      "description": "ChatGPTディスカウントコードファインダーは、さまざまなソースからディスカウントコードを集約し、ユーザーに使用可能な有効なコードの整理されたリストを提供します。",
+      "features": "複数のクーポンサイトと公式ページを検索します。",
+      "badge": "該当なし",
+      "pricing": "利用可能なディスカウントコードの検索を容易にします。"
+    },
+    "es": {
+      "description": "El buscador de códigos de descuento de ChatGPT agrega códigos de descuento de varias fuentes, ofreciendo a los usuarios una lista organizada de códigos válidos para usar.",
+      "features": "Busca en múltiples sitios de cupones y páginas oficiales.",
+      "badge": "N/A",
+      "pricing": "Facilita la búsqueda de códigos de descuento disponibles."
+    },
+    "pt": {
+      "description": "O Finder de Código de Desconto do ChatGPT agrega códigos de desconto de várias fontes, fornecendo aos usuários uma lista organizada de códigos válidos para usar.",
+      "features": "Pesquisa em vários sites de cupons e páginas oficiais.",
+      "badge": "N/A",
+      "pricing": "Facilita a busca de códigos de desconto disponíveis."
+    },
+    "fr": {
+      "description": "Le chercheur de codes de réduction ChatGPT regroupe des codes de réduction de diverses sources, offrant aux utilisateurs une liste organisée de codes valides à utiliser.",
+      "features": "Recherche sur plusieurs sites de coupons et pages officielles.",
+      "badge": "N/A",
+      "pricing": "Facilite la recherche de codes de réduction disponibles."
+    },
+    "de": {
+      "description": "Der ChatGPT Rabattsuchfinder aggregiert Rabattcodes aus verschiedenen Quellen und bietet den Nutzern eine organisierte Liste gültiger Codes zur Verwendung.",
+      "features": "Durchsucht mehrere Gutscheinseiten und offizielle Seiten.",
+      "badge": "N/A",
+      "pricing": "Erleichtert die Suche nach verfügbaren Rabattcodes."
+    },
+    "zh": {
+      "description": "ChatGPT折扣代码查找器从各种来源汇总折扣代码，为用户提供可用有效代码的组织列表。",
+      "features": "搜索多个优惠券网站和官方页面。",
+      "badge": "不适用",
+      "pricing": "便于查找可用的折扣代码。"
+    },
+    "it": {
+      "description": "Il Finder di Codici Sconto di ChatGPT aggrega codici sconto da varie fonti, fornendo agli utenti un elenco organizzato di codici validi da utilizzare.",
+      "features": "Cerca in più siti di coupon e pagine ufficiali.",
+      "badge": "N/D",
+      "pricing": "Facilita la ricerca di codici sconto disponibili."
+    }
+  },
+  "OpusClip": {
+    "en": {
+      "description": "OpusClip is a leading AI video repurposing tool designed to help users maximize video content effectively by transforming existing videos into new formats.",
+      "features": "#1 AI video repurposing tool.",
+      "badge": "Up to 65% OFF",
+      "pricing": "Get 50% off your first month or 65% off annual plans."
+    },
+    "uk": {
+      "description": "OpusClip — це провідний інструмент повторного використання відео на основі ШІ, розроблений для допомоги користувачам максимально ефективно використовувати відео-контент, перетворюючи існуючі відео в нові формати.",
+      "features": "#1 інструмент повторного використання відео на основі ШІ.",
+      "badge": "Знижка до 65%",
+      "pricing": "Отримайте 50% знижки на свій перший місяць або 65% знижки на річні плани."
+    },
+    "ja": {
+      "description": "OpusClipは、既存の動画を新しいフォーマットに変換することで、ユーザーが動画コンテンツを効果的に最大化できるように設計された最先端のAI動画再利用ツールです。",
+      "features": "最高のAI動画再利用ツール。",
+      "badge": "最大65%オフ",
+      "pricing": "初月は50%オフ、年額プランは65%オフを手に入れましょう。"
+    },
+    "es": {
+      "description": "OpusClip es una herramienta líder en reutilización de videos con IA, diseñada para ayudar a los usuarios a maximizar el contenido de video de manera efectiva al transformar videos existentes en nuevos formatos.",
+      "features": "Herramienta de reutilización de videos con IA número 1.",
+      "badge": "Hasta un 65% de descuento",
+      "pricing": "Consigue un 50% de descuento en tu primer mes o un 65% de descuento en planes anuales."
+    },
+    "pt": {
+      "description": "OpusClip é uma ferramenta líder de reutilização de vídeos com IA, projetada para ajudar os usuários a maximizar efetivamente o conteúdo de vídeo, transformando vídeos existentes em novos formatos.",
+      "features": "Ferramenta de reutilização de vídeos com IA nº 1.",
+      "badge": "Até 65% de desconto",
+      "pricing": "Obtenha 50% de desconto no seu primeiro mês ou 65% de desconto em planos anuais."
+    },
+    "fr": {
+      "description": "OpusClip est un outil leader de réutilisation de vidéos par IA conçu pour aider les utilisateurs à maximiser efficacement le contenu vidéo en transformant des vidéos existantes en nouveaux formats.",
+      "features": "Outil de réutilisation de vidéos par IA n° 1.",
+      "badge": "Jusqu'à 65% de réduction",
+      "pricing": "Obtenez 50 % de réduction sur votre premier mois ou 65 % de réduction sur les forfaits annuels."
+    },
+    "de": {
+      "description": "OpusClip ist ein führendes KI-Tool zur Wiederverwendung von Videos, das darauf abzielt, Benutzern zu helfen, Videoinhalte effektiv zu maximieren, indem bestehende Videos in neue Formate umgewandelt werden.",
+      "features": "#1 KI-Tool zur Wiederverwendung von Videos.",
+      "badge": "Bis zu 65% Rabatt",
+      "pricing": "Sichern Sie sich 50% Rabatt im ersten Monat oder 65% Rabatt auf Jahrespläne."
+    },
+    "zh": {
+      "description": "OpusClip 是一款领先的 AI 视频再利用工具，旨在通过将现有视频转换为新格式来帮助用户有效地最大化视频内容。",
+      "features": "排名第一的 AI 视频再利用工具。",
+      "badge": "最高可享65%折扣",
+      "pricing": "首次购买享受50%折扣或年度计划享受65%折扣。"
+    },
+    "it": {
+      "description": "OpusClip è uno strumento leader nella riutilizzazione di video basato su IA, progettato per aiutare gli utenti a massimizzare efficacemente i contenuti video trasformando i video esistenti in nuovi formati.",
+      "features": "Strumento di riutilizzo video basato su IA numero 1.",
+      "badge": "Fino al 65% di sconto",
+      "pricing": "Ottieni il 50% di sconto sul tuo primo mese o il 65% di sconto sui piani annuali."
+    }
+  },
+  "SEO Writing AI": {
+    "en": {
+      "description": "SEO Writing AI is a platform that leverages artificial intelligence to aid in crafting SEO-optimized content tailored for various marketing needs.",
+      "features": "AI-powered content creation and copywriting platform geared towards affiliate marketing.",
+      "badge": "25%",
+      "pricing": "25% discount on SEO Writing AI services."
+    },
+    "uk": {
+      "description": "SEO Writing AI - це платформа, яка використовує штучний інтелект для створення SEO-оптимізованого контенту, адаптованого до різних маркетингових потреб.",
+      "features": "Платформа для створення контенту і копірайтингу на основі ШІ, орієнтована на афілійований маркетинг.",
+      "badge": "25% ",
+      "pricing": "25% знижка на послуги SEO Writing AI."
+    },
+    "ja": {
+      "description": "SEO Writing AIは、さまざまなマーケティングニーズに合わせたSEO最適化コンテンツの作成を支援するために人工知能を活用したプラットフォームです。",
+      "features": "アフィリエイトマーケティング向けに調整されたAI駆動のコンテンツ作成およびコピーライティングプラットフォームです。",
+      "badge": "25%",
+      "pricing": "SEO Writing AIサービスの25%割引。"
+    },
+    "es": {
+      "description": "SEO Writing AI es una plataforma que aprovecha la inteligencia artificial para ayudar a crear contenido optimizado para SEO adaptado a diversas necesidades de marketing.",
+      "features": "Plataforma de creación de contenido y redacción impulsada por IA orientada al marketing de afiliación.",
+      "badge": "25%",
+      "pricing": "25% de descuento en los servicios de SEO Writing AI."
+    },
+    "pt": {
+      "description": "SEO Writing AI é uma plataforma que utiliza inteligência artificial para ajudar na criação de conteúdo otimizado para SEO, adaptado a várias necessidades de marketing.",
+      "features": "Plataforma de criação de conteúdo e redação impulsionada por IA voltada para marketing de afiliados.",
+      "badge": "25%",
+      "pricing": "25% de desconto nos serviços do SEO Writing AI."
+    },
+    "fr": {
+      "description": "SEO Writing AI est une plateforme qui utilise l'intelligence artificielle pour aider à la création de contenu optimisé pour le référencement adapté à divers besoins marketing.",
+      "features": "Plateforme de création de contenu et de rédaction alimentée par l'IA, axée sur le marketing d'affiliation.",
+      "badge": "25%",
+      "pricing": "25% de réduction sur les services d'SEO Writing AI."
+    },
+    "de": {
+      "description": "SEO Writing AI ist eine Plattform, die künstliche Intelligenz nutzt, um bei der Erstellung von für SEO optimierten Inhalten zu helfen, die auf verschiedene Marketingbedürfnisse zugeschnitten sind.",
+      "features": "KI-gesteuerte Inhalts creation und Texterstellungsplattform, die auf Affiliate-Marketing ausgerichtet ist.",
+      "badge": "25%",
+      "pricing": "25% Rabatt auf die Dienstleistungen von SEO Writing AI."
+    },
+    "zh": {
+      "description": "SEO Writing AI是一个利用人工智能帮助创建针对各种营销需求的SEO优化内容的平台。",
+      "features": "针对联盟营销的AI驱动内容创建和文案撰写平台。",
+      "badge": "25%",
+      "pricing": "SEO Writing AI服务享受25%的折扣。"
+    },
+    "it": {
+      "description": "SEO Writing AI è una piattaforma che sfrutta l'intelligenza artificiale per aiutare a creare contenuti ottimizzati per i motori di ricerca, adattati a varie esigenze di marketing.",
+      "features": "Piattaforma di creazione di contenuti e copywriting alimentata da IA, rivolta al marketing di affiliazione.",
+      "badge": "25%",
+      "pricing": "25% di sconto sui servizi di SEO Writing AI."
+    }
+  },
+  "API Credits for Perplexity": {
+    "en": {
+      "description": "Perplexity's API Credits allow users to integrate and utilize powerful AI models in their own applications, with options for enhanced discounts on subscriptions.",
+      "features": "Ideal for developers looking to enhance their API projects with advanced capabilities.",
+      "badge": "20%",
+      "pricing": "20% off GPT-4o access when purchased with API Credits."
+    },
+    "uk": {
+      "description": "API-кредити Perplexity дозволяють користувачам інтегрувати та використовувати потужні моделі ШІ у своїх застосунках, з можливістю отримання підвищених знижок на підписки.",
+      "features": "Ідеально підходить для розробників, які прагнуть покращити свої API-проєкти за допомогою розширених можливостей.",
+      "badge": "20%",
+      "pricing": "Знижка 20% на доступ до GPT-4o під час придбання з API-кредитами."
+    },
+    "ja": {
+      "description": "PerplexityのAPIクレジットを使用すると、ユーザーは強力なAIモデルを自分のアプリケーションに統合して活用でき、サブスクリプションの割引オプションも利用可能です。",
+      "features": "高度な機能を使用してAPIプロジェクトを強化しようとしている開発者に最適です。",
+      "badge": "20%",
+      "pricing": "APIクレジットで購入した場合、GPT-4oアクセスが20%オフになります。"
+    },
+    "es": {
+      "description": "Los créditos API de Perplexity permiten a los usuarios integrar y utilizar potentes modelos de IA en sus propias aplicaciones, con opciones para descuentos mejorados en suscripciones.",
+      "features": "Ideal para desarrolladores que buscan mejorar sus proyectos de API con capacidades avanzadas.",
+      "badge": "20%",
+      "pricing": "20% de descuento en el acceso a GPT-4o cuando se compra con créditos API."
+    },
+    "pt": {
+      "description": "Os Créditos de API da Perplexity permitem que os usuários integrem e utilizem poderosos modelos de IA em suas próprias aplicações, com opções de descontos aprimorados em assinaturas.",
+      "features": "Ideal para desenvolvedores que desejam aprimorar seus projetos de API com recursos avançados.",
+      "badge": "20%",
+      "pricing": "20% de desconto no acesso ao GPT-4o quando adquirido com Créditos de API."
+    },
+    "fr": {
+      "description": "Les crédits API de Perplexity permettent aux utilisateurs d'intégrer et d'utiliser des modèles puissants de Sch dans leurs propres applications, avec des options de remises améliorées sur les abonnements.",
+      "features": "Idéal pour les développeurs cherchant à améliorer leurs projets API avec des capacités avancées.",
+      "badge": "20%",
+      "pricing": "20 % de réduction sur l'accès à GPT-4o lorsque acheté avec des crédits API."
+    },
+    "de": {
+      "description": "Die API-Credits von Perplexity ermöglichen es den Nutzern, leistungsstarke Sch-Modelle in ihren eigenen Anwendungen zu integrieren und zu nutzen, mit Optionen für verbesserte Rabatte auf Abonnements.",
+      "features": "Ideal für Entwickler, die ihre API-Projekte mit fortschrittlichen Funktionen verbessern möchten.",
+      "badge": "20%",
+      "pricing": "20 % Rabatt auf den Zugriff auf GPT-4o, wenn es mit API-Credits gekauft wird."
+    },
+    "zh": {
+      "description": "Perplexity的API积分允许用户在自己的应用程序中集成和利用强大的人工智能模型，并提供增强的订阅折扣选项。",
+      "features": "非常适合那些希望用高级功能增强其API项目的开发者。",
+      "badge": "20%",
+      "pricing": "购买API积分可享受20%优惠，获取GPT-4o访问权限。"
+    },
+    "it": {
+      "description": "I crediti API di Perplexity consentono agli utenti di integrare e utilizzare potenti modelli di IA nelle proprie applicazioni, con opzioni per sconti migliorati sugli abbonamenti.",
+      "features": "Ideale per gli sviluppatori che desiderano migliorare i loro progetti API con funzionalità avanzate.",
+      "badge": "20%",
+      "pricing": "20% di sconto sull'accesso a GPT-4o quando acquistato con crediti API."
+    }
+  },
+  "Claude AI Startup Program": {
+    "en": {
+      "description": "The Startup Program provides developers with substantial API credits to explore and implement Claude's AI functionalities in their projects.",
+      "features": "Offers significant API credits for developers to utilize Claude's capabilities.",
+      "badge": "$25,000 API credits",
+      "pricing": "Deepest discount available for developers"
+    },
+    "uk": {
+      "description": "Програма для стартапів надає розробникам істотні кредитні кошти API для дослідження та впровадження функціональності ШІ Клод у своїх проєктах.",
+      "features": "Пропонує значні кредитні кошти API для розробників з метою використання можливостей ШІ Клод.",
+      "badge": "$25,000 кредитів API",
+      "pricing": "Найглибша знижка, доступна для розробників"
+    },
+    "ja": {
+      "description": "スタートアッププログラムは、開発者にプロジェクトでクロードのAI機能を調査し実装するための substantial APIクレジットを提供します。",
+      "features": "開発者がクロードの機能を活用するための重要なAPIクレジットを提供します。",
+      "badge": "$25,000のAPIクレジット",
+      "pricing": "開発者向けに利用可能な最も深い割引"
+    },
+    "es": {
+      "description": "El Programa para Startups proporciona a los desarrolladores créditos API sustanciales para explorar e implementar las funcionalidades de IA de Claude en sus proyectos.",
+      "features": "Ofrece créditos API significativos para que los desarrolladores utilicen las capacidades de Claude.",
+      "badge": "$25,000 en créditos API",
+      "pricing": "El mayor descuento disponible para los desarrolladores"
+    },
+    "pt": {
+      "description": "O Programa de Startup fornece aos desenvolvedores créditos de API substanciais para explorar e implementar as funcionalidades da IA do Claude em seus projetos.",
+      "features": "Oferece créditos API significativos para os desenvolvedores utilizarem as capacidades do Claude.",
+      "badge": "$25.000 em créditos de API",
+      "pricing": "O maior desconto disponível para os desenvolvedores"
+    },
+    "fr": {
+      "description": "Le Programme Startup fournit aux développeurs des crédits API substantiels pour explorer et mettre en œuvre les fonctionnalités d'IA de Claude dans leurs projets.",
+      "features": "Offre des crédits API significatifs aux développeurs pour utiliser les capacités de Claude.",
+      "badge": "$25,000 en crédits API",
+      "pricing": "La plus grande remise disponible pour les développeurs"
+    },
+    "de": {
+      "description": "Das Startup-Programm bietet Entwicklern erhebliche API-Gutschriften, um die KI-Funktionen von Claude in ihren Projekten zu erkunden und umzusetzen.",
+      "features": "Bietet signifikante API-Gutschriften für Entwickler zur Nutzung der Fähigkeiten von Claude.",
+      "badge": "$25.000 API-Gutschriften",
+      "pricing": "Der tiefste Rabatt, der für Entwickler verfügbar ist"
+    },
+    "zh": {
+      "description": "初创企业计划为开发者提供可观的API积分，以探索和实施Claude的AI功能在他们的项目中。",
+      "features": "为开发者提供重要的API积分，以利用Claude的能力。",
+      "badge": "$25,000的API积分",
+      "pricing": "为开发者提供的最大折扣"
+    },
+    "it": {
+      "description": "Il Programma Startup fornisce agli sviluppatori crediti API sostanziali per esplorare e implementare le funzionalità di IA di Claude nei loro progetti.",
+      "features": "Offre crediti API significativi per consentire agli sviluppatori di utilizzare le capacità di Claude.",
+      "badge": "$25.000 in crediti API",
+      "pricing": "Il massimo sconto disponibile per gli sviluppatori"
+    }
+  },
+  "Claude AI Education Program": {
+    "en": {
+      "description": "The Education Program allows students and educators to access Claude AI's Pro features at no cost, supporting their learning and research endeavors.",
+      "features": "Provides free access to Claude's Pro features for educational purposes.",
+      "badge": "Free Pro access",
+      "pricing": "Available for students and educators"
+    },
+    "uk": {
+      "description": "Освітня програма дозволяє студентам та викладачам безкоштовно отримувати доступ до Pro-функцій Claude AI, підтримуючи їх навчальні та дослідницькі зусилля.",
+      "features": "Надає безкоштовний доступ до Pro-функцій Claude з освітньою метою.",
+      "badge": "Безкоштовний доступ до Pro",
+      "pricing": "Доступно для студентів та викладачів"
+    },
+    "ja": {
+      "description": "教育プログラムでは、学生や教育者がClaude AIのPro機能に無料でアクセスできるようになっており、学習や研究を支援します。",
+      "features": "教育目的でClaudeのPro機能に無料でアクセスできます。",
+      "badge": "無料のProアクセス",
+      "pricing": "学生と教育者向けに利用可能"
+    },
+    "es": {
+      "description": "El Programa Educativo permite a estudiantes y educadores acceder a las funciones Pro de Claude AI sin costo alguno, apoyando sus esfuerzos de aprendizaje e investigación.",
+      "features": "Proporciona acceso gratuito a las funciones Pro de Claude con fines educativos.",
+      "badge": "Acceso Pro gratuito",
+      "pricing": "Disponible para estudiantes y educadores"
+    },
+    "pt": {
+      "description": "O Programa Educacional permite que estudantes e educadores acessem os recursos Pro do Claude AI sem custo, apoiando seus esforços de aprendizado e pesquisa.",
+      "features": "Oferece acesso gratuito às funcionalidades Pro do Claude para fins educacionais.",
+      "badge": "Acesso Pro gratuito",
+      "pricing": "Disponível para estudantes e educadores"
+    },
+    "fr": {
+      "description": "Le programme éducatif permet aux étudiants et aux éducateurs d'accéder gratuitement aux fonctionnalités Pro de Claude AI, soutenant ainsi leurs efforts d'apprentissage et de recherche.",
+      "features": "Fournit un accès gratuit aux fonctionnalités Pro de Claude à des fins éducatives.",
+      "badge": "Accès Pro gratuit",
+      "pricing": "Disponible pour les étudiants et les éducateurs"
+    },
+    "de": {
+      "description": "Das Bildungsprogramm ermöglicht es Studierenden und Lehrkräften, kostenlos auf die Pro-Funktionen von Claude AI zuzugreifen und unterstützt damit ihre Lern- und Forschungsbemühungen.",
+      "features": "Bietet kostenlosen Zugang zu Claudes Pro-Funktionen für Bildungszwecke.",
+      "badge": "Kostenloser Pro-Zugang",
+      "pricing": "Verfügbar für Studenten und Educatoren"
+    },
+    "zh": {
+      "description": "教育项目允许学生和教育工作者免费访问Claude AI的Pro功能，支持他们的学习和研究工作。",
+      "features": "为教育目的提供免费访问Claude的Pro功能。",
+      "badge": "免费Pro访问",
+      "pricing": "适用于学生和教育者"
+    },
+    "it": {
+      "description": "Il programma educativo consente a studenti ed educatori di accedere gratuitamente alle funzionalità Pro di Claude AI, sostenendo i loro sforzi di apprendimento e ricerca.",
+      "features": "Fornisce accesso gratuito alle funzionalità Pro di Claude per scopi educativi.",
+      "badge": "Accesso Pro gratuito",
+      "pricing": "Disponibile per studenti ed educatori"
+    }
+  },
+  "Claude API Developer Partner Program": {
+    "en": {
+      "description": "The Developer Partner Program offers developers a 30% discount on usage of the Claude API, enabling more affordable access to advanced AI tools.",
+      "features": "Provides cost savings for developers using the Claude API.",
+      "badge": "30% OFF",
+      "pricing": "Discount on Claude API usage"
+    },
+    "uk": {
+      "description": "Програма партнерства для розробників пропонує розробникам знижку 30% на використання API Claude, що забезпечує більш доступний доступ до просунутих ШІ-інструментів.",
+      "features": "Забезпечує економію витрат для розробників, які використовують API Claude.",
+      "badge": "30% ЗНИЖКИ",
+      "pricing": "Знижка на використання API Claude"
+    },
+    "ja": {
+      "description": "開発者パートナープログラムは、開発者にClaude APIの使用に30％の割引を提供し、高度なAIツールへのより手頃なアクセスを可能にします。",
+      "features": "Claude APIを使用する開発者にコスト削減を提供します。",
+      "badge": "30%割引",
+      "pricing": "Claude APIの使用に対する割引"
+    },
+    "es": {
+      "description": "El Programa de Socios Desarrolladores ofrece a los desarrolladores un 30% de descuento en el uso de la API de Claude, lo que permite un acceso más asequible a herramientas avanzadas de IA.",
+      "features": "Proporciona ahorros en costos para desarrolladores que utilizan la API de Claude.",
+      "badge": "30% DE DESCUENTO",
+      "pricing": "Descuento en el uso de la API de Claude"
+    },
+    "pt": {
+      "description": "O Programa de Parceiros Desenvolvedores oferece aos desenvolvedores um desconto de 30% no uso da API do Claude, permitindo um acesso mais acessível a ferramentas avançadas de IA.",
+      "features": "Oferece economia de custos para desenvolvedores que usam a API do Claude.",
+      "badge": "30% DE DESCONTO",
+      "pricing": "Desconto no uso da API do Claude"
+    },
+    "fr": {
+      "description": "Le programme Partenaire Développeur offre aux développeurs une réduction de 30 % sur l'utilisation de l'API Claude, permettant un accès plus abordable à des outils d'IA avancés.",
+      "features": "Offre des économies aux développeurs utilisant l'API Claude.",
+      "badge": "30 % DE REMISE",
+      "pricing": "Réduction sur l'utilisation de l'API Claude"
+    },
+    "de": {
+      "description": "Das Entwickler-Partnerprogramm bietet Entwicklern einen Rabatt von 30 % auf die Nutzung der Claude-API und ermöglicht so einen erschwinglicheren Zugang zu fortschrittlichen KI-Tools.",
+      "features": "Bietet Kosteneinsparungen für Entwickler, die die Claude-API nutzen.",
+      "badge": "30 % RABATT",
+      "pricing": "Rabatt auf die Nutzung der Claude-API"
+    },
+    "zh": {
+      "description": "开发者合作伙伴计划为开发者提供对Claude API使用的30%折扣，使高端人工智能工具的访问变得更加经济实惠。",
+      "features": "为使用Claude API的开发者提供成本节省。",
+      "badge": "30%折扣",
+      "pricing": "Claude API使用的折扣"
+    },
+    "it": {
+      "description": "Il Programma Partner per Sviluppatori offre agli sviluppatori uno sconto del 30% sull'utilizzo dell'API di Claude, consentendo un accesso più economico a strumenti avanzati di intelligenza artificiale.",
+      "features": "Fornisce risparmi sui costi per gli sviluppatori che utilizzano l'API di Claude.",
+      "badge": "30% DI SCONTO",
+      "pricing": "Sconto sull'utilizzo dell'API di Claude"
+    }
+  },
+  "Claude 3 Months Deal": {
+    "en": {
+      "description": "This deal provides a 50% discount on the subscription fee for users who opt for a 3-month plan, making it an attractive option for those looking to try Claude's capabilities.",
+      "features": "Substantial discount for new users subscribing for 3 months.",
+      "badge": "50% OFF",
+      "pricing": "Discount on 3-month subscription"
+    },
+    "uk": {
+      "description": "Ця угода передбачає 50% знижку на вартість підписки для користувачів, які обирають план на 3 місяці, що робить її привабливим варіантом для тих, хто хоче спробувати можливості Claude.",
+      "features": "Суттєва знижка для нових користувачів, які підписуються на 3 місяці.",
+      "badge": "50% ЗНИЖКА",
+      "pricing": "Знижка на 3-місячну підписку"
+    },
+    "ja": {
+      "description": "この取引では、3か月プランを選択したユーザーに20%の割引が提供され、Claudeの機能を試してみたい人にとって魅力的なオプションとなります。",
+      "features": "3か月間のサブスクリプションを契約する新規ユーザー向けの大幅な割引。",
+      "badge": "50%オフ",
+      "pricing": "3か月間のサブスクリプションの割引"
+    },
+    "es": {
+      "description": "Este acuerdo ofrece un 50% de descuento en la tarifa de suscripción para los usuarios que optan por un plan de 3 meses, lo que lo convierte en una opción atractiva para aquellos que desean probar las capacidades de Claude.",
+      "features": "Descuento sustancial para nuevos usuarios que se suscriben durante 3 meses.",
+      "badge": "50% DE DESCUENTO",
+      "pricing": "Descuento en la suscripción de 3 meses"
+    },
+    "pt": {
+      "description": "Este acordo oferece um desconto de 50% na taxa de assinatura para usuários que optam por um plano de 3 meses, tornando-o uma opção atraente para quem deseja experimentar as capacidades do Claude.",
+      "features": "Desconto substancial para novos usuários que assinam por 3 meses.",
+      "badge": "50% DE DESCONTO",
+      "pricing": "Desconto na assinatura de 3 meses"
+    },
+    "fr": {
+      "description": "Cette offre propose une réduction de 50 % sur les frais d'abonnement pour les utilisateurs qui choisissent un plan de 3 mois, ce qui en fait une option attrayante pour ceux qui souhaitent essayer les capacités de Claude.",
+      "features": "Réduction substantielle pour les nouveaux utilisateurs s'abonnant pendant 3 mois.",
+      "badge": "50% DE REMISE",
+      "pricing": "Remise sur l'abonnement de 3 mois"
+    },
+    "de": {
+      "description": "Dieses Angebot bietet einen Rabatt von 50 % auf die Abonnementgebühr für Benutzer, die sich für einen 3-Monats-Plan entscheiden, was es zu einer attraktiven Option für diejenigen macht, die Claudes Fähigkeiten ausprobieren möchten.",
+      "features": "Erheblicher Rabatt für neue Benutzer, die sich für 3 Monate anmelden.",
+      "badge": "50% RABATT",
+      "pricing": "Rabatt auf das 3-Monats-Abonnement"
+    },
+    "zh": {
+      "description": "此优惠为选择三个月计划的用户提供50%的订阅费用折扣，使其成为那些希望尝试Claude能力的用户的吸引力选择。",
+      "features": "为新用户提供的三个月订阅的可观折扣。",
+      "badge": "50%优惠",
+      "pricing": "三个月订阅的折扣"
+    },
+    "it": {
+      "description": "Questa offerta prevede uno sconto del 50% sulla quota di abbonamento per gli utenti che scelgono un piano di 3 mesi, rendendolo un'opzione attraente per coloro che desiderano provare le capacità di Claude.",
+      "features": "Sconto sostanziale per i nuovi utenti che si abbonano per 3 mesi.",
+      "badge": "50% DI SCONTO",
+      "pricing": "Sconto sull'abbonamento di 3 mesi"
     }
   }
 }
