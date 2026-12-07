@@ -16282,5 +16282,603 @@
             "zh": "三个月订阅的折扣",
             "it": "Sconto sull'abbonamento di 3 mesi"
         }
+    },
+    "letsenhance.io": {
+        "description": {
+            "en": "LetsEnhance.io provides tools to improve image quality using machine learning and artificial intelligence, making images clearer and more vibrant.",
+            "uk": "LetsEnhance.io пропонує інструменти для покращення якості зображень за допомогою машинного навчання та штучного інтелекту, роблячи зображення яснішими та яскравішими.",
+            "ja": "LetsEnhance.ioは、機械学習と人工知能を使用して画像品質を向上させるツールを提供し、画像をより明確で鮮やかにします。",
+            "es": "LetsEnhance.io proporciona herramientas para mejorar la calidad de las imágenes utilizando aprendizaje automático e inteligencia artificial, haciendo que las imágenes sean más claras y vibrantes.",
+            "pt": "LetsEnhance.io fornece ferramentas para melhorar a qualidade da imagem usando aprendizado de máquina e inteligência artificial, tornando as imagens mais claras e vibrantes.",
+            "fr": "LetsEnhance.io fournit des outils pour améliorer la qualité des images en utilisant l'apprentissage automatique et l'intelligence artificielle, rendant les images plus claires et plus vibrantes.",
+            "de": "LetsEnhance.io bietet Werkzeuge zur Verbesserung der Bildqualität mithilfe von maschinellem Lernen und künstlicher Intelligenz, um Bilder klarer und lebendiger zu machen.",
+            "zh": "LetsEnhance.io 提供利用机器学习和人工智能来改善图像质量的工具，使图像更加清晰和生动。",
+            "it": "LetsEnhance.io fornisce strumenti per migliorare la qualità delle immagini utilizzando l'apprendimento automatico e l'intelligenza artificiale, rendendo le immagini più chiare e vibranti."
+        },
+        "features": {
+            "en": "AI image quality enhancement.",
+            "uk": "Покращення якості зображень за допомогою ШІ.",
+            "ja": "AIによる画像品質の向上。",
+            "es": "Mejora de la calidad de imagen con IA.",
+            "pt": "Melhoria da qualidade da imagem com IA.",
+            "fr": "Amélioration de la qualité des images par IA.",
+            "de": "Verbesserung der Bildqualität durch KI.",
+            "zh": "通过人工智能增强图像质量。",
+            "it": "Miglioramento della qualità dell'immagine con l'IA."
+        },
+        "discount": {
+            "en": "60%",
+            "uk": "60%",
+            "ja": "60%",
+            "es": "60%",
+            "pt": "60%",
+            "fr": "60%",
+            "de": "60%",
+            "zh": "60%",
+            "it": "60%"
+        },
+        "pricing": {
+            "en": "Best Discount Offer 2026",
+            "uk": "Найкраща пропозиція зі знижкою 2026",
+            "ja": "最高のディスカウントオファー 2026",
+            "es": "Mejor oferta de descuento 2026",
+            "pt": "Melhor oferta de desconto 2026",
+            "fr": "Meilleure offre de réduction 2026",
+            "de": "Bester Rabattangebot 2026",
+            "zh": "最佳折扣优惠 2026",
+            "it": "Migliore offerta sconto 2026"
+        }
+    },
+    "Perplexity Promo Codes": {
+        "description": {
+            "en": "Perplexity promotes various discount codes to facilitate savings on its services, particularly for developers using its API.",
+            "uk": "Perplexity пропонує різні промо-коди для спрощення заощаджень на своїх послугах, особливо для розробників, які використовують його API.",
+            "ja": "Perplexityは、特にAPIを使用する開発者向けに、サービスの節約を容易にするためにさまざまな割引コードを提供しています。",
+            "es": "Perplexity promueve varios códigos de descuento para facilitar el ahorro en sus servicios, especialmente para desarrolladores que utilizan su API.",
+            "pt": "A Perplexity promove vários códigos de desconto para facilitar as economias em seus serviços, particularmente para desenvolvedores que utilizam sua API.",
+            "fr": "Perplexity propose divers codes de réduction pour faciliter les économies sur ses services, en particulier pour les développeurs utilisant son API.",
+            "de": "Perplexity fördert verschiedene Rabattcodes, um Einsparungen bei seinen Dienstleistungen zu erleichtern, insbesondere für Entwickler, die seine API nutzen.",
+            "zh": "Perplexity推广各种折扣代码，以便为使用其API的开发者提供服务节省。",
+            "it": "Perplexity promuove vari codici sconto per facilitare i risparmi sui propri servizi, in particolare per gli sviluppatori che utilizzano la sua API."
+        },
+        "features": {
+            "en": "Discount for API project enhancements.",
+            "uk": "Знижка на поліпшення проектів API.",
+            "ja": "APIプロジェクトの強化のための割引。",
+            "es": "Descuento para mejoras en proyectos de API.",
+            "pt": "Desconto para melhorias em projetos de API.",
+            "fr": "Réduction pour les améliorations de projets API.",
+            "de": "Rabatt für API-Projektverbesserungen.",
+            "zh": "API项目增强的折扣。",
+            "it": "Sconto per miglioramenti dei progetti API."
+        },
+        "discount": {
+            "en": "20%",
+            "uk": "20%",
+            "ja": "20%",
+            "es": "20%",
+            "pt": "20%",
+            "fr": "20%",
+            "de": "20%",
+            "zh": "20%",
+            "it": "20%"
+        },
+        "pricing": {
+            "en": "20% off GPT-4o access when purchased with API Credits.",
+            "uk": "Знижка 20% на доступ до GPT-4o при покупці з кредитами API.",
+            "ja": "APIクレジット購入時にGPT-4oアクセスが20%オフになります。",
+            "es": "20% de descuento en el acceso a GPT-4o cuando se compra con créditos de API.",
+            "pt": "20% de desconto no acesso ao GPT-4o quando comprado com Créditos de API.",
+            "fr": "20% de réduction sur l'accès à GPT-4o lors de l'achat avec des crédits API.",
+            "de": "20% Rabatt auf den Zugang zu GPT-4o beim Kauf mit API-Credits.",
+            "zh": "使用API积分购买时，GPT-4o访问可享受20%折扣。",
+            "it": "20% di sconto sull'accesso a GPT-4o quando acquistato con Crediti API."
+        }
+    },
+    "Earn With AI": {
+        "description": {
+            "en": "Earn With AI specializes in discounts and promotions for AI content generation tools, providing unique offers to enhance digital marketing strategies.",
+            "uk": "Earn With AI спеціалізується на знижках і акціях для інструментів генерації контенту на базі ШІ, пропонуючи унікальні пропозиції для покращення стратегій цифрового маркетингу.",
+            "ja": "Earn With AI は、AIコンテンツ生成ツールの割引とプロモーションを専門としており、デジタルマーケティング戦略を強化するためのユニークなオファーを提供しています。",
+            "es": "Earn With AI se especializa en descuentos y promociones para herramientas de generación de contenido de IA, proporcionando ofertas únicas para mejorar las estrategias de marketing digital.",
+            "pt": "Earn With AI se especializa em descontos e promoções para ferramentas de geração de conteúdo com ШІ, oferecendo ofertas exclusivas para aprimorar estratégias de marketing digital.",
+            "fr": "Earn With AI se spécialise dans les réductions et promotions pour les outils de génération de contenu par ШІ, offrant des offres uniques pour améliorer les stratégies de marketing numérique.",
+            "de": "Earn With AI spezialisiert sich auf Rabatte und Aktionen für ШІ-Inhaltsgenerierungstools und bietet einzigartige Angebote zur Verbesserung von digitalen Marketingstrategien.",
+            "zh": "Earn With AI 专注于 AI 内容生成工具的折扣和促销，提供独特的优惠以提升数字营销策略。",
+            "it": "Earn With AI si specializza in sconti e promozioni per strumenti di generazione di contenuti con ШІ, fornendo offerte uniche per migliorare le strategie di marketing digitale."
+        },
+        "features": {
+            "en": "Limited-time bundle deals and significant discounts on AI content generation tools.",
+            "uk": "Пропозиції пакетів з обмеженим часом і значні знижки на інструменти генерації контенту на базі ШІ.",
+            "ja": "期間限定のバンドルディールと、AIコンテンツ生成ツールの大幅な割引。",
+            "es": "Ofertas de paquetes por tiempo limitado y descuentos significativos en herramientas de generación de contenido de IA.",
+            "pt": "Ofertas de pacotes por tempo limitado e descontos significativos em ferramentas de geração de conteúdo com ШІ.",
+            "fr": "Offres de bundles à durée limitée et réductions significatives sur les outils de génération de contenu par ШІ.",
+            "de": "Zeitlich begrenzte Bundle-Angebote und erhebliche Rabatte auf ШІ-Inhaltsgenerierungstools.",
+            "zh": "限时套餐优惠和 AI 内容生成工具的重大折扣。",
+            "it": "Offerte bundle a tempo limitato e sconti significativi sugli strumenti di generazione di contenuti con ШІ."
+        },
+        "discount": {
+            "en": "40%",
+            "uk": "40%",
+            "ja": "40%",
+            "es": "40%",
+            "pt": "40%",
+            "fr": "40%",
+            "de": "40%",
+            "zh": "40%",
+            "it": "40%"
+        },
+        "pricing": {
+            "en": "29 Verified Offers | November 2026",
+            "uk": "29 перевірених пропозицій | Листопад 2026 року",
+            "ja": "29件の確認済みオファー | 2026年11月",
+            "es": "29 ofertas verificadas | Noviembre 2026",
+            "pt": "29 ofertas verificadas | Novembro de 2026",
+            "fr": "29 offres vérifiées | Novembre 2026",
+            "de": "29 bestätigte Angebote | November 2026",
+            "zh": "29个经过验证的优惠 | 2026年11月",
+            "it": "29 offerte verificate | Novembre 2026"
+        }
+    },
+    "Claude AI Pro": {
+        "description": {
+            "en": "Claude AI Pro is designed for individuals and teams looking for powerful AI solutions to enhance productivity and creativity.",
+            "uk": "Claude AI Pro розроблений для людей та команд, які шукають потужні рішення ШІ для підвищення продуктивності та креативності.",
+            "ja": "Claude AI Proは、生産性と創造性を向上させるための強力なAIソリューションを求めている個人およびチームのために設計されています。",
+            "es": "Claude AI Pro está diseñado para individuos y equipos que buscan soluciones de IA potentes para mejorar la productividad y la creatividad.",
+            "pt": "Claude AI Pro é projetado para indivíduos e equipes que procuram soluções de IA poderosas para aumentar a produtividade e a criatividade.",
+            "fr": "Claude AI Pro est conçu pour les individus et les équipes à la recherche de solutions d'IA puissantes pour améliorer la productivité et la créativité.",
+            "de": "Claude AI Pro wurde für Einzelpersonen und Teams entwickelt, die leistungsstarke KI-Lösungen suchen, um die Produktivität und Kreativität zu steigern.",
+            "zh": "Claude AI Pro旨在为寻求强大AI解决方案以提高生产力和创造力的个人和团队设计。",
+            "it": "Claude AI Pro è progettato per individui e team alla ricerca di potenti soluzioni di IA per migliorare la produttività e la creatività."
+        },
+        "features": {
+            "en": "Access to advanced AI capabilities for professional and team use.",
+            "uk": "Доступ до розвинутих можливостей ШІ для професійного та командного використання.",
+            "ja": "プロフェッショナルおよびチーム用の高度なAI機能へのアクセス。",
+            "es": "Acceso a capacidades avanzadas de IA para uso profesional y en equipo.",
+            "pt": "Acesso a capacidades avançadas de IA para uso profissional e em equipe.",
+            "fr": "Accès à des capacités avancées d'IA pour un usage professionnel et en équipe.",
+            "de": "Zugang zu fortschrittlichen KI-Funktionen für professionelle und Teamnutzung.",
+            "zh": "访问用于专业和团队使用的高级AI功能。",
+            "it": "Accesso a capacità avanzate di IA per uso professionale e di squadra."
+        },
+        "discount": {
+            "en": "$0",
+            "uk": "$0",
+            "ja": "$0",
+            "es": "$0",
+            "pt": "$0",
+            "fr": "$0",
+            "de": "$0",
+            "zh": "$0",
+            "it": "$0"
+        },
+        "pricing": {
+            "en": "Checkout has no coupon field",
+            "uk": "На касі немає поля для купонів.",
+            "ja": "チェックアウトにはクーポンフィールドがありません。",
+            "es": "El proceso de pago no tiene campo para cupones.",
+            "pt": "O checkout não possui campo para cupons.",
+            "fr": "Le processus de paiement ne comporte pas de champ pour les coupons.",
+            "de": "An der Kasse gibt es kein Feld für Gutscheine.",
+            "zh": "结账时没有优惠券字段。",
+            "it": "Il checkout non ha campo per i coupon."
+        }
+    },
+    "Claude AI Developer Partner Program": {
+        "description": {
+            "en": "The Claude AI Developer Partner Program offers developers access to discounted API services along with resources to integrate AI into their applications.",
+            "uk": "Програма партнерства для розробників Claude AI надає розробникам доступ до знижок на API-сервіси разом з ресурсами для інтеграції ШІ у їхні додатки.",
+            "ja": "Claude AI開発者パートナープログラムでは、開発者に対してAPIサービスの割引とアプリケーションへのAI統合のためのリソースを提供します。",
+            "es": "El Programa de Socios para Desarrolladores de Claude AI ofrece a los desarrolladores acceso a servicios API con descuento, junto con recursos para integrar IA en sus aplicaciones.",
+            "pt": "O Programa de Parceiros de Desenvolvedores do Claude AI oferece aos desenvolvedores acesso a serviços de API com desconto, juntamente com recursos para integrar a IA em suas aplicações.",
+            "fr": "Le programme de partenariat pour développeurs Claude AI offre aux développeurs un accès à des services d'API à prix réduit, ainsi que des ressources pour intégrer l'IA dans leurs applications.",
+            "de": "Das Claude AI Entwicklerpartnerprogramm bietet Entwicklern Zugang zu ermäßigten API-Diensten sowie Ressourcen, um KI in ihre Anwendungen zu integrieren.",
+            "zh": "Claude AI开发者合作伙伴计划为开发者提供折扣API服务的访问权限，以及将AI集成到应用程序中的资源。",
+            "it": "Il Programma Partner per Sviluppatori di Claude AI offre agli sviluppatori l'accesso a servizi API scontati insieme a risorse per integrare l'IA nelle loro applicazioni."
+        },
+        "features": {
+            "en": "Discounts on API usage for developers and partners.",
+            "uk": "Знижки на використання API для розробників та партнерів.",
+            "ja": "開発者とパートナーのためのAPI使用料の割引。",
+            "es": "Descuentos en el uso de API para desarrolladores y socios.",
+            "pt": "Descontos no uso de API para desenvolvedores e parceiros.",
+            "fr": "Remises sur l'utilisation des API pour les développeurs et partenaires.",
+            "de": "Rabatte auf die API-Nutzung für Entwickler und Partner.",
+            "zh": "为开发者和合作伙伴提供API使用折扣。",
+            "it": "Sconti sull'uso delle API per sviluppatori e partner."
+        },
+        "discount": {
+            "en": "30%",
+            "uk": "30%",
+            "ja": "30%",
+            "es": "30%",
+            "pt": "30%",
+            "fr": "30%",
+            "de": "30%",
+            "zh": "30%",
+            "it": "30%"
+        },
+        "pricing": {
+            "en": "Applicable for API usage when joining the program.",
+            "uk": "Застосовується до використання API при вступі в програму.",
+            "ja": "プログラムに参加する際にAPI使用に適用されます。",
+            "es": "Aplicable al uso de API al unirse al programa.",
+            "pt": "Aplicável ao uso de API ao ingressar no programa.",
+            "fr": "Applicable à l'utilisation des API lors de l'adhésion au programme.",
+            "de": "Für die API-Nutzung bei Anmeldung zum Programm anwendbar.",
+            "zh": "加入程序时适用于API使用。",
+            "it": "Applicabile all'uso delle API al momento dell'adesione al programma."
+        }
+    },
+    "Claude AI 3 Months Deal": {
+        "description": {
+            "en": "Claude AI provides various models and capabilities suited for different tasks, optimizing performance based on user needs.",
+            "uk": "Claude ШІ пропонує різні моделі та можливості, пристосовані для виконання різних завдань, оптимізуючи продуктивність на основі потреб користувачів.",
+            "ja": "Claude AIは、さまざまなタスクに適したさまざまなモデルと機能を提供し、ユーザーのニーズに基づいてパフォーマンスを最適化します。",
+            "es": "Claude AI ofrece varios modelos y capacidades adecuados para diferentes tareas, optimizando el rendimiento según las necesidades del usuario.",
+            "pt": "Claude AI fornece vários modelos e capacidades adequados para diferentes tarefas, otimizando o desempenho com base nas necessidades do usuário.",
+            "fr": "Claude AI propose divers modèles et capacités adaptés à différentes tâches, optimisant les performances en fonction des besoins des utilisateurs.",
+            "de": "Claude AI bietet verschiedene Modelle und Funktionen, die für verschiedene Aufgaben geeignet sind, und optimiert die Leistung basierend auf den Benutzerbedürfnissen.",
+            "zh": "Claude AI提供各种适合不同任务的模型和功能，根据用户需求优化性能。",
+            "it": "Claude AI offre diversi modelli e capacità adatti per diverse attività, ottimizzando le prestazioni in base alle esigenze degli utenti."
+        },
+        "features": {
+            "en": "Access to mid-tier models and full suite features.",
+            "uk": "Доступ до моделей середнього рівня та повного набору функцій.",
+            "ja": "中堅モデルへのアクセスとフルスイート機能。",
+            "es": "Acceso a modelos de nivel medio y características de suite completa.",
+            "pt": "Acesso a modelos de nível médio e recursos completos.",
+            "fr": "Accès à des modèles de niveau intermédiaire et à l'ensemble complet des fonctionnalités.",
+            "de": "Zugang zu Modellen der Mittelklasse und zur vollständigen Suite von Funktionen.",
+            "zh": "可以访问中层模型和完整功能套件。",
+            "it": "Accesso a modelli di livello intermedio e a tutte le funzionalità complete."
+        },
+        "discount": {
+            "en": "50%",
+            "uk": "50%",
+            "ja": "50%",
+            "es": "50%",
+            "pt": "50%",
+            "fr": "50%",
+            "de": "50%",
+            "zh": "50%",
+            "it": "50%"
+        },
+        "pricing": {
+            "en": "Discount applies when subscribing for 3 months.",
+            "uk": "Знижка застосовується при підписці на 3 місяці.",
+            "ja": "3ヶ月間のサブスクリプションで割引が適用されます。",
+            "es": "El descuento se aplica al suscribirse durante 3 meses.",
+            "pt": "O desconto se aplica ao assinar por 3 meses.",
+            "fr": "La réduction s'applique lors de l'abonnement pour 3 mois.",
+            "de": "Der Rabatt gilt bei einer 3-monatigen Abonnement.",
+            "zh": "订阅3个月时适用折扣。",
+            "it": "Lo sconto si applica quando ci si abboni per 3 mesi."
+        }
+    },
+    "Voices AI": {
+        "description": {
+            "en": "Voices AI offers a range of promotional codes for discounts on their services, with current deals allowing customers to save up to 22%.",
+            "uk": "Voices AI пропонує ряд промокодів для знижок на свої послуги, з поточними угодами, які дозволяють клієнтам заощаджувати до 22%.",
+            "ja": "Voices AIは、サービスの割引のためのさまざまなプロモーションコードを提供しており、現在のオファーでは顧客が最大22%を節約できます。",
+            "es": "Voices AI ofrece una variedad de códigos promocionales para descuentos en sus servicios, con ofertas actuales que permiten a los clientes ahorrar hasta un 22%.",
+            "pt": "Voices AI oferece uma variedade de códigos promocionais para descontos em seus serviços, com ofertas atuais que permitem aos clientes economizar até 22%.",
+            "fr": "Voices AI propose une gamme de codes promotionnels pour des réductions sur ses services, avec des offres actuelles permettant aux clients d'économiser jusqu'à 22%.",
+            "de": "Voices AI bietet eine Reihe von Aktionscodes für Rabatte auf ihre Dienstleistungen an, wobei aktuelle Angebote es Kunden ermöglichen, bis zu 22 % zu sparen.",
+            "zh": "Voices AI 提供一系列用于服务折扣的促销代码，目前的优惠可让客户节省高达 22%。",
+            "it": "Voices AI offre una serie di codici promozionali per sconti sui loro servizi, con offerte attuali che consentono ai clienti di risparmiare fino al 22%."
+        },
+        "features": {
+            "en": "Various coupon offers available.",
+            "uk": "Доступні різні пропозиції купонів.",
+            "ja": "さまざまなクーポンオファーが利用可能です。",
+            "es": "Ofertas de cupón variadas disponibles.",
+            "pt": "Diversas ofertas de cupons disponíveis.",
+            "fr": "Différentes offres de coupons disponibles.",
+            "de": "Verschiedene Gutscheinangebote verfügbar.",
+            "zh": "可用的各种优惠券。",
+            "it": "Varie offerte di coupon disponibili."
+        },
+        "discount": {
+            "en": "22%",
+            "uk": "22%",
+            "ja": "22%",
+            "es": "22%",
+            "pt": "22%",
+            "fr": "22%",
+            "de": "22%",
+            "zh": "22%",
+            "it": "22%"
+        },
+        "pricing": {
+            "en": "N/A",
+            "uk": "Н/Д",
+            "ja": "該当なし",
+            "es": "N/D",
+            "pt": "N/D",
+            "fr": "N/A",
+            "de": "k.A.",
+            "zh": "不适用",
+            "it": "N/D"
+        }
+    },
+    "Taskade": {
+        "description": {
+            "en": "Taskade is an all-in-one productivity tool that combines project management and AI capabilities to enhance team collaboration and efficiency.",
+            "uk": "Taskade – це універсальний інструмент продуктивності, який поєднує в собі управління проєктами та можливості ШІ для підвищення співпраці команди та ефективності.",
+            "ja": "Taskadeは、プロジェクト管理とШІ機能を組み合わせたオールインワンの生産性ツールで、チームのコラボレーションと効率を向上させます。",
+            "es": "Taskade es una herramienta de productividad todo en uno que combina la gestión de proyectos y capacidades de ШІ para mejorar la colaboración y eficiencia del equipo.",
+            "pt": "Taskade é uma ferramenta de produtividade tudo-em-um que combina gerenciamento de projetos e capacidade de ШІ para melhorar a colaboração e eficiência da equipe.",
+            "fr": "Taskade est un outil de productivité tout-en-un qui combine la gestion de projet et des capacités de ШІ pour améliorer la collaboration et l'efficacité de l'équipe.",
+            "de": "Taskade ist ein All-in-One-Produktivitätswerkzeug, das Projektmanagement und ШІ-Funktionen kombiniert, um die Teamzusammenarbeit und Effizienz zu erhöhen.",
+            "zh": "Taskade是一个一体化的生产力工具，结合了项目管理和ШІ功能，以增强团队协作和效率。",
+            "it": "Taskade è uno strumento di produttività tutto-in-uno che combina gestione dei progetti e capacità di ШІ per migliorare la collaborazione e l'efficienza del team."
+        },
+        "features": {
+            "en": "AI agents + project management in one tool.",
+            "uk": "Агенти ШІ + управління проєктами в одному інструменті.",
+            "ja": "ШІエージェント + プロジェクト管理が1つのツールに統合されています。",
+            "es": "Agentes de ШІ + gestión de proyectos en una herramienta.",
+            "pt": "Agentes de ШІ + gerenciamento de projetos em uma única ferramenta.",
+            "fr": "Agents de ШІ + gestion de projet dans un seul outil.",
+            "de": "ШІ-Agenten + Projektmanagement in einem Tool.",
+            "zh": "ШІ代理 + 项目管理于一体的工具。",
+            "it": "Agenti di ШІ + gestione dei progetti in un unico strumento."
+        },
+        "discount": {
+            "en": "30% OFF",
+            "uk": "30% ЗНИЖКА",
+            "ja": "30%オフ",
+            "es": "30% de DESCUENTO",
+            "pt": "30% de DESCONTO",
+            "fr": "30% de RÉDUCTION",
+            "de": "30% RABATT",
+            "zh": "30% 折扣",
+            "it": "30% di SCONTO"
+        },
+        "pricing": {
+            "en": "Not specified",
+            "uk": "Не вказано",
+            "ja": "未定",
+            "es": "No especificado",
+            "pt": "Não especificado",
+            "fr": "Non spécifié",
+            "de": "Nicht spezifiziert",
+            "zh": "未指定",
+            "it": "Non specificato"
+        }
+    },
+    "Consensus": {
+        "description": {
+            "en": "Consensus is an AI-driven search engine designed to help users find academic papers quickly and efficiently, leveraging machine learning technology.",
+            "uk": "Consensus — це пошукова система на основі ШІ, призначена для того, щоб допомогти користувачам швидко та ефективно знаходити академічні праці, використовуючи технології машинного навчання.",
+            "ja": "Consensusは、機械学習技術を活用して、ユーザーが学術論文を迅速かつ効率的に見つけるのを支援するために設計されたAI駆動の検索エンジンです。",
+            "es": "Consensus es un motor de búsqueda impulsado por IA diseñado para ayudar a los usuarios a encontrar trabajos académicos de manera rápida y eficiente, aprovechando la tecnología de aprendizaje automático.",
+            "pt": "Consensus é um motor de busca impulsionado por IA projetado para ajudar os usuários a encontrar trabalhos acadêmicos de forma rápida e eficiente, aproveitando a tecnologia de aprendizado de máquina.",
+            "fr": "Consensus est un moteur de recherche alimenté par l'IA conçu pour aider les utilisateurs à trouver rapidement et efficacement des travaux académiques, en tirant parti de la technologie d'apprentissage automatique.",
+            "de": "Consensus ist eine KI-gesteuerte Suchmaschine, die entwickelt wurde, um Benutzern zu helfen, akademische Arbeiten schnell und effizient zu finden, indem sie maschinelles Lernen nutzt.",
+            "zh": "Consensus是一个由人工智能驱动的搜索引擎，旨在帮助用户快速有效地找到学术论文，利用机器学习技术。",
+            "it": "Consensus è un motore di ricerca alimentato da IA progettato per aiutare gli utenti a trovare rapidamente ed efficientemente articoli accademici, sfruttando la tecnologia di apprendimento automatico."
+        },
+        "features": {
+            "en": "AI-powered academic paper search engine.",
+            "uk": "Пошукова система академічних праць на основі ШІ.",
+            "ja": "AI駆動の学術論文検索エンジン。",
+            "es": "Motor de búsqueda de trabajos académicos impulsado por IA.",
+            "pt": "Motor de busca acadêmico impulsionado por IA.",
+            "fr": "Moteur de recherche académique alimenté par l'IA.",
+            "de": "KI-gesteuerte Suchmaschine für akademische Arbeiten.",
+            "zh": "基于人工智能的学术论文搜索引擎。",
+            "it": "Motore di ricerca accademico alimentato da IA."
+        },
+        "discount": {
+            "en": "20% OFF",
+            "uk": "Знижка 20%",
+            "ja": "20％割引",
+            "es": "20% de descuento",
+            "pt": "20% de desconto",
+            "fr": "20% de réduction",
+            "de": "20% Rabatt",
+            "zh": "折扣20%",
+            "it": "20% di sconto"
+        },
+        "pricing": {
+            "en": "Not specified",
+            "uk": "Не вказано",
+            "ja": "指定されていません",
+            "es": "No especificado",
+            "pt": "Não especificado",
+            "fr": "Non spécifié",
+            "de": "Nicht spezifiziert",
+            "zh": "未指定",
+            "it": "Non specificato"
+        }
+    },
+    "Elicit": {
+        "description": {
+            "en": "Elicit is an AI research tool that assists users in conducting systematic reviews, enhancing the research process through automation and data management.",
+            "uk": "Elicit - це інструмент дослідження ШІ, який допомагає користувачам проводити систематичні огляди, покращуючи процес дослідження за рахунок автоматизації та управління даними.",
+            "ja": "Elicitは、ユーザーが体系的レビューを実施するのを支援するAI研究ツールであり、自動化とデータ管理を通じて研究プロセスを向上させます。",
+            "es": "Elicit es una herramienta de investigación de IA que ayuda a los usuarios a llevar a cabo revisiones sistemáticas, mejorando el proceso de investigación a través de la automatización y la gestión de datos.",
+            "pt": "Elicit é uma ferramenta de pesquisa de IA que ajuda os usuários a realizar revisões sistemáticas, aprimorando o processo de pesquisa por meio da automação e gerenciamento de dados.",
+            "fr": "Elicit est un outil de recherche en IA qui aide les utilisateurs à réaliser des revues systématiques, améliorant le processus de recherche grâce à l'automatisation et à la gestion des données.",
+            "de": "Elicit ist ein KI-Forschungstool, das Benutzern bei der Durchführung systematischer Überprüfungen hilft und den Forschungsprozess durch Automatisierung und Datenmanagement verbessert.",
+            "zh": "Elicit是一款人工智能研究工具，帮助用户进行系统评审，通过自动化和数据管理增强研究过程。",
+            "it": "Elicit è uno strumento di ricerca AI che assiste gli utenti nella conduzione di revisioni sistematiche, migliorando il processo di ricerca attraverso l'automazione e la gestione dei dati."
+        },
+        "features": {
+            "en": "AI research tool.",
+            "uk": "Інструмент дослідження ШІ.",
+            "ja": "AI研究ツール。",
+            "es": "Herramienta de investigación de IA.",
+            "pt": "Ferramenta de pesquisa de IA.",
+            "fr": "Outil de recherche IA.",
+            "de": "KI-Forschungstool.",
+            "zh": "人工智能研究工具。",
+            "it": "Strumento di ricerca AI."
+        },
+        "discount": {
+            "en": "15% OFF",
+            "uk": "Знижка 15%",
+            "ja": "15%オフ",
+            "es": "15% de descuento",
+            "pt": "15% de desconto",
+            "fr": "15% de réduction",
+            "de": "15% Rabatt",
+            "zh": "15%折扣",
+            "it": "15% di sconto"
+        },
+        "pricing": {
+            "en": "Not specified",
+            "uk": "Не вказано",
+            "ja": "指定なし",
+            "es": "No especificado",
+            "pt": "Não especificado",
+            "fr": "Non spécifié",
+            "de": "Nicht angegeben",
+            "zh": "未指定",
+            "it": "Non specificato"
+        }
+    },
+    "Group Buy Tools Comparison": {
+        "description": {
+            "en": "This resource compares various Group Buy Tools focused on SEO, artificial intelligence, design, and video tools, providing options for shared or personal accounts.",
+            "uk": "Цей ресурс порівнює різні інструменти групового купівлі, зосереджені на SEO, штучному інтелекті, дизайні та відеоінструментах, надаючи можливості для спільних або особистих акаунтів.",
+            "ja": "このリソースは、SEO、人工知能、デザイン、およびビデオツールに焦点を当てたさまざまなグループバイツールを比較し、共有アカウントまたは個人アカウントのオプションを提供します。",
+            "es": "Este recurso compara varias herramientas de compra en grupo centradas en SEO, inteligencia artificial, diseño y herramientas de video, proporcionando opciones para cuentas compartidas o personales.",
+            "pt": "Este recurso compara várias ferramentas de compra em grupo focadas em SEO, inteligência artificial, design e ferramentas de vídeo, oferecendo opções para contas compartilhadas ou pessoais.",
+            "fr": "Cette ressource compare divers outils d'achat groupé axés sur le SEO, l'intelligence artificielle, le design et les outils vidéo, offrant des options pour des comptes partagés ou personnels.",
+            "de": "Dieses Ressourcen vergleicht verschiedene Group-Buy-Tools, die sich auf SEO, künstliche Intelligenz, Design und Video-Tools konzentrieren, und bietet Optionen für gemeinsame oder persönliche Konten.",
+            "zh": "该资源比较了各种专注于SEO、人工智能、设计和视频工具的团购工具，提供共享账户或个人账户的选项。",
+            "it": "Questa risorsa confronta diversi strumenti di acquisto di gruppo focalizzati su SEO, intelligenza artificiale, design e strumenti video, offrendo opzioni per conti condivisi o personali."
+        },
+        "features": {
+            "en": "Comparison of SEO, AI, design, and video tools.",
+            "uk": "Порівняння інструментів SEO, ШІ, дизайну та відео.",
+            "ja": "SEO、人工知能、デザイン、およびビデオツールの比較。",
+            "es": "Comparación de herramientas de SEO, inteligencia artificial, diseño y video.",
+            "pt": "Comparação de ferramentas de SEO, IA, design e vídeo.",
+            "fr": "Comparaison des outils SEO, IA, design et vidéo.",
+            "de": "Vergleich von SEO-, KI-, Design- und Video-Tools.",
+            "zh": "SEO、人工智能、设计和视频工具的比较。",
+            "it": "Confronto tra strumenti SEO, IA, design e video."
+        },
+        "discount": {
+            "en": "N/A",
+            "uk": "Немає",
+            "ja": "該当なし",
+            "es": "N/D",
+            "pt": "N/A",
+            "fr": "N/A",
+            "de": "Nicht zutreffend",
+            "zh": "无",
+            "it": "N/D"
+        },
+        "pricing": {
+            "en": "Shared seats or personal accounts available for various tools.",
+            "uk": "Доступні спільні місця або особисті акаунти для різних інструментів.",
+            "ja": "さまざまなツールのために共有シートまたは個人アカウントが利用可能です。",
+            "es": "Cupos compartidos o cuentas personales disponibles para varias herramientas.",
+            "pt": "Assentos compartilhados ou contas pessoais disponíveis para várias ferramentas.",
+            "fr": "Places partagées ou comptes personnels disponibles pour divers outils.",
+            "de": "Geteilte Plätze oder persönliche Konten für verschiedene Tools verfügbar.",
+            "zh": "各种工具可用的共享席位或个人账户。",
+            "it": "Posti condivisi o conti personali disponibili per vari strumenti."
+        }
+    },
+    "Rytr": {
+        "description": {
+            "en": "Rytr is an AI writing assistant that offers an affordable alternative for creating various types of content. It supports multiple languages and can generate social media posts, blog articles, and more.",
+            "uk": "Rytr - це ШІ асистент для написання, який пропонує доступну альтернативу для створення різних видів контенту. Він підтримує кілька мов і може генерувати дописи у соціальних мережах, блогові статті тощо.",
+            "ja": "Rytrは、さまざまな種類のコンテンツを作成するための手頃な代替手段を提供するAIライティングアシスタントです。複数の言語をサポートし、ソーシャルメディアの投稿やブログ記事などを生成できます。",
+            "es": "Rytr es un asistente de escritura con IA que ofrece una alternativa asequible para crear diversos tipos de contenido. Soporta múltiples idiomas y puede generar publicaciones en redes sociales, artículos de blog y más.",
+            "pt": "Rytr é um assistente de escrita com IA que oferece uma alternativa acessível para criar vários tipos de conteúdo. Suporta vários idiomas e pode gerar postagens em redes sociais, artigos de blog e muito mais.",
+            "fr": "Rytr est un assistant d'écriture AI qui propose une alternative abordable pour créer divers types de contenu. Il prend en charge plusieurs langues et peut générer des publications sur les réseaux sociaux, des articles de blog, et plus encore.",
+            "de": "Rytr ist ein KI-Schreibassistent, der eine kostengünstige Alternative zur Erstellung verschiedener Arten von Inhalten bietet. Er unterstützt mehrere Sprachen und kann Beiträge für soziale Medien, Blogartikel und mehr generieren.",
+            "zh": "Rytr 是一个人工智能写作助手，提供经济实惠的替代方案来创建各种类型的内容。它支持多种语言，并可以生成社交媒体帖子、博客文章等。",
+            "it": "Rytr è un assistente di scrittura AI che offre un'alternativa conveniente per creare vari tipi di contenuti. Supporta più lingue e può generare post sui social media, articoli di blog e altro ancora."
+        },
+        "features": {
+            "en": "Budget-friendly AI writing tool with diverse language capabilities.",
+            "uk": "Доступний інструмент для написання з ШІ з різноманітними мовними можливостями.",
+            "ja": "予算に優しいAIライティングツールで、多様な言語に対応しています。",
+            "es": "Herramienta de escritura con IA asequible y con capacidades lingüísticas diversas.",
+            "pt": "Ferramenta de escrita com IA acessível, com diversas capacidades linguísticas.",
+            "fr": "Outil d'écriture AI économique avec des capacités linguistiques variées.",
+            "de": "Kostengünstiges KI-Schreibwerkzeug mit vielfältigen Sprachfähigkeiten.",
+            "zh": "经济实惠的人工智能写作工具，具有多种语言能力。",
+            "it": "Strumento di scrittura AI economico con capacità linguistiche varie."
+        },
+        "discount": {
+            "en": "N/A",
+            "uk": "Немає",
+            "ja": "該当なし",
+            "es": "N/A",
+            "pt": "N/A",
+            "fr": "N/A",
+            "de": "N/A",
+            "zh": "无",
+            "it": "N/A"
+        },
+        "pricing": {
+            "en": "Available via subscription",
+            "uk": "Доступно за підпискою",
+            "ja": "サブスクリプションで利用可能",
+            "es": "Disponibile a través de suscripción",
+            "pt": "Disponível por assinatura",
+            "fr": "Disponible sur abonnement",
+            "de": "Über ein Abonnement erhältlich",
+            "zh": "通过订阅获取",
+            "it": "Disponibile tramite abbonamento"
+        }
+    },
+    "AI Top Tools": {
+        "description": {
+            "en": "AI Top Tools is a directory of various artificial intelligence applications that provide a wide range of functionalities for businesses and individuals.",
+            "uk": "AI Top Tools - це каталог різних застосунків штучного інтелекту, які надають широкий спектр функціональностей для бізнесу та приватних осіб.",
+            "ja": "AI Top Toolsは、ビジネスや個人向けにさまざまな機能を提供する人工知能アプリケーションのディレクトリです。",
+            "es": "AI Top Tools es un directorio de diversas aplicaciones de inteligencia artificial que ofrecen una amplia gama de funcionalidades para empresas e individuos.",
+            "pt": "AI Top Tools é um diretório de várias aplicações de inteligência artificial que oferecem uma ampla gama de funcionalidades para empresas e indivíduos.",
+            "fr": "AI Top Tools est un annuaire de diverses applications d'intelligence artificielle qui offrent une large gamme de fonctionnalités pour les entreprises et les particuliers.",
+            "de": "AI Top Tools ist ein Verzeichnis verschiedener Anwendungen der künstlichen Intelligenz, die eine breite Palette von Funktionalitäten für Unternehmen und Einzelpersonen bieten.",
+            "zh": "AI Top Tools是一个各种人工智能应用的目录，为企业和个人提供广泛的功能。",
+            "it": "AI Top Tools è un elenco di varie applicazioni di intelligenza artificiale che offrono un'ampia gamma di funzionalità per aziende e privati."
+        },
+        "features": {
+            "en": "Directory of AI tools with promotional offers.",
+            "uk": "Каталог інструментів ШІ з промоційними пропозиціями.",
+            "ja": "プロモーションオファーのあるAIツールのディレクトリ。",
+            "es": "Directorio de herramientas de IA con ofertas promocionales.",
+            "pt": "Diretório de ferramentas de IA com ofertas promocionais.",
+            "fr": "Annuaire d'outils d'IA avec des offres promotionnelles.",
+            "de": "Verzeichnis von KI-Tools mit Aktionsangeboten.",
+            "zh": "提供促销优惠的人工智能工具目录。",
+            "it": "Elenco di strumenti di intelligenza artificiale con offerte promozionali."
+        },
+        "discount": {
+            "en": "10-20% welcome discounts for newsletter sign-ups.",
+            "uk": "Знижки 10-20% на привітання для підписки на розсилку.",
+            "ja": "ニュースレター登録で10-20%のウェルカム割引。",
+            "es": "Descuentos de bienvenida del 10-20% por la suscripción al boletín.",
+            "pt": "Descontos de boas-vindas de 10-20% para inscrições em newsletters.",
+            "fr": "Remises de bienvenue de 10 à 20 % pour les inscriptions à la newsletter.",
+            "de": "10-20% Willkommensrabatte für Newsletter-Anmeldungen.",
+            "zh": "注册新闻通讯可享受10-20%的欢迎折扣。",
+            "it": "Sconti di benvenuto del 10-20% per le iscrizioni alla newsletter."
+        },
+        "pricing": {
+            "en": "Discounts based on individual tools.",
+            "uk": "Знижки залежно від окремих інструментів.",
+            "ja": "個別ツールに基づく割引。",
+            "es": "Descuentos basados en herramientas individuales.",
+            "pt": "Descontos baseados em ferramentas individuais.",
+            "fr": "Réductions basées sur des outils individuels.",
+            "de": "Rabatte basierend auf einzelnen Tools.",
+            "zh": "基于单个工具的折扣。",
+            "it": "Sconti basati su strumenti individuali."
+        }
     }
 }
