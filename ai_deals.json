@@ -2,9 +2,9 @@
     {
         "tool_name": "Midjourney",
         "tool_url": "https://www.midjourney.com",
-        "code": "MIDJOURNEY10",
+        "code": "JAMESBEATTIE35",
         "discount_amount": "10% OFF",
-        "pricing_info": "Applicable on all subscription plans.",
+        "pricing_info": "Various subscription plans with GPU time and simultaneous job limits.",
         "key_features": "Pro Image Generation, High Res",
         "description": "The world's leading AI image generation tool.",
         "last_verified": "2026-05-05",
@@ -15,7 +15,7 @@
         "tool_url": "https://elevenlabs.io",
         "code": "hackathon",
         "discount_amount": "50%",
-        "pricing_info": "3 months free on Creator Plan for verified students and educators.",
+        "pricing_info": "Creator offer with 50% off on annual subscriptions.",
         "key_features": "Realistic Voice Cloning, Text-to-Speech",
         "description": "The most realistic AI voice generator available.",
         "last_verified": "2026-05-05",
@@ -25,8 +25,8 @@
         "tool_name": "HeyGen",
         "tool_url": "https://www.heygen.com",
         "code": "22% Off - 2026",
-        "discount_amount": "30% OFF",
-        "pricing_info": "Discount on annual plans",
+        "discount_amount": "20% off for the first 3 months",
+        "pricing_info": "Creator plan is $29 a month.",
         "key_features": "AI Avatars, Video Translation",
         "description": "Create professional AI videos with digital avatars.",
         "last_verified": "2026-05-05",
@@ -80,8 +80,8 @@
         "tool_name": "Synthesia",
         "tool_url": "https://www.synthesia.io",
         "code": "SYNTH123",
-        "discount_amount": "30% OFF",
-        "pricing_info": "Starter for $9, then $19 per month; Pro starts at $49, then $89 per month.",
+        "discount_amount": "35%",
+        "pricing_info": "Annual plan savings",
         "key_features": "AI-generated videos, multilingual support, user-friendly interface, customizable avatars",
         "description": "Synthesia is a leading platform for creating AI-generated videos. It allows users to produce high-quality video content with synthetic actors speaking in various languages without needing a camera crew. The platform is widely used for corporate training, marketing, and educational purposes.",
         "category": "Video AI"
@@ -650,8 +650,8 @@
         "tool_name": "Claude AI",
         "tool_url": "https://www.anthropic.com/claude",
         "code": "CLAUDE123",
-        "discount_amount": "0%",
-        "pricing_info": "Checkout has no coupon field",
+        "discount_amount": "50%",
+        "pricing_info": "3 Months Deal",
         "key_features": "Advanced natural language understanding, Conversational AI capabilities, Flexible API integration",
         "description": "Claude is a state-of-the-art conversational AI developed by Anthropic. It is designed to assist users with a wide array of tasks, from answering questions to generating content in a human-like manner. With its advanced algorithms and training on diverse datasets, Claude aims to understand context and provide relevant, coherent responses. The AI can be utilized in various industries including customer support, content creation, and education.",
         "category": "No-Code AI"
@@ -820,8 +820,8 @@
         "tool_name": "Perplexity AI",
         "tool_url": "https://perplexity.ai",
         "code": "3MonthsFree",
-        "discount_amount": "75%",
-        "pricing_info": "Perplexity AI offers a free year of Perplexity Pro for eligible Uber One subscribers in the US and Canada.",
+        "discount_amount": "$40 OFF",
+        "pricing_info": "Get Max Subscription Plan Starting At $200",
         "key_features": "AI-powered search, real-time answers, integrated sources",
         "description": "Perplexity AI is an advanced search engine that utilizes artificial intelligence to provide users with instant answers to their queries. It integrates various sources to compile concise and informative responses, aiming to improve the search experience by minimizing irrelevant information.",
         "category": "Search AI"
@@ -879,9 +879,9 @@
     {
         "tool_name": "Pictory",
         "tool_url": "https://pictory.ai",
-        "code": "PIC10",
-        "discount_amount": "10%",
-        "pricing_info": "Monthly plans starting at $19",
+        "code": "AFFTWEAKS",
+        "discount_amount": "20%",
+        "pricing_info": "Discount available with promo code.",
         "key_features": "Text to video, video editing features, stock library access",
         "description": "Pictory is a video creation platform that converts scripts or blog posts into engaging videos. It offers users easy-to-use editing tools, access to a vast library of stock footage, and automatic caption generation, making video content creation quick and efficient.",
         "category": "Video AI"
@@ -1625,8 +1625,8 @@
         "tool_name": "Jasper AI",
         "tool_url": "https://aitoolclaw.com/deals",
         "code": "N/A",
-        "discount_amount": "Up to 20%",
-        "pricing_info": "Discount available through the student program.",
+        "discount_amount": "20%",
+        "pricing_info": "Annual plan",
         "key_features": "Best AI writing tool for marketing teams.",
         "description": "Jasper AI is a leading AI writing assistant designed to help marketing teams create high-quality content efficiently. It can generate articles, blog posts, and marketing copies, saving time and enhancing productivity.",
         "category": "Writing AI"
@@ -1996,7 +1996,7 @@
         "tool_url": "https://doclegal.ai/blog/post/best-value-legal-tools-for-2026",
         "code": "N/A",
         "discount_amount": "N/A",
-        "pricing_info": "Free Trial",
+        "pricing_info": "Most affordable high-quality legal AI platform for 2026",
         "key_features": "Best Value legal tools for 2026.",
         "description": "DocLegal.Ai offers legal document assistance powered by artificial intelligence, providing efficient solutions for legal practitioners to enhance their workflow.",
         "category": "Legal AI"
@@ -3405,8 +3405,8 @@
         "tool_name": "Voice.ai",
         "tool_url": "https://www.couponswift.com/voice/coupons",
         "code": "N/A",
-        "discount_amount": "20%",
-        "pricing_info": "Free plan includes 5,000 credits each month; Starter is $5 per month.",
+        "discount_amount": "50%",
+        "pricing_info": "Check website for details.",
         "key_features": "Offers AI voice tools for various applications.",
         "description": "Voice.ai provides innovative tools that utilize artificial intelligence to enhance voice capabilities, catering to both individual users and businesses looking to streamline voice-related tasks.",
         "category": "Voice AI"
@@ -3476,7 +3476,7 @@
         "tool_url": "https://www.youtube.com/watch?v=fO5ffJYIlu4",
         "code": "N/A",
         "discount_amount": "25%",
-        "pricing_info": "25% discount on SEO Writing AI services.",
+        "pricing_info": "Details on pricing not specified.",
         "key_features": "AI-powered content creation and copywriting platform geared towards affiliate marketing.",
         "description": "SEO Writing AI is a platform that leverages artificial intelligence to aid in crafting SEO-optimized content tailored for various marketing needs.",
         "category": "SEO AI"
@@ -3660,5 +3660,125 @@
         "key_features": "Directory of AI tools with promotional offers.",
         "description": "AI Top Tools is a directory of various artificial intelligence applications that provide a wide range of functionalities for businesses and individuals.",
         "category": "Search AI"
+    },
+    {
+        "tool_name": "LetsEnhance.io",
+        "tool_url": "https://www.youtube.com/watch?v=RJwxbhmxa54",
+        "code": "AMAR10",
+        "discount_amount": "N/A",
+        "pricing_info": "Best Discount Offer 2026",
+        "key_features": "AI Image Quality Enhancer",
+        "description": "LetsEnhance.io specializes in improving image quality and resolution through advanced AI algorithms, catering to photographers and designers who need high-quality visuals.",
+        "category": "Image AI"
+    },
+    {
+        "tool_name": "FlexClip",
+        "tool_url": "https://aitoolsdirectory.com/deals",
+        "code": "FCHW30",
+        "discount_amount": "N/A",
+        "pricing_info": "Up to 12 months free",
+        "key_features": "Easy video editing, Templates, Cloud storage",
+        "description": "FlexClip is an online video maker that allows users to create professional videos quickly and easily with a variety of templates and editing tools.",
+        "category": "Video AI"
+    },
+    {
+        "tool_name": "TypingMind Lifetime Premium",
+        "tool_url": "https://docs.typingmind.com/resources/ai-black-friday-deals",
+        "code": "N/A",
+        "discount_amount": "60%",
+        "pricing_info": "Check website for latest pricing details.",
+        "key_features": "Natural language processing, AI chat capabilities, User-friendly interface",
+        "description": "TypingMind is an AI-powered chat tool that utilizes natural language processing to facilitate engaging conversations and improve user experience.",
+        "category": "Writing AI"
+    },
+    {
+        "tool_name": "Kveeky",
+        "tool_url": "https://aideals.app/categories/audio",
+        "code": "N/A",
+        "discount_amount": "35%",
+        "pricing_info": "Paid plans available with over 700 voices.",
+        "key_features": "Generates AI voiceovers for videos, ads, courses, and podcasts with voice cloning.",
+        "description": "Kveeky is a platform that facilitates the creation of AI-generated voiceovers, designed for content creators looking to enhance their audio output.",
+        "category": "Voice AI"
+    },
+    {
+        "tool_name": "AI Marketing Tools",
+        "tool_url": "https://startupworld.com/artificial-intelligence/ai-marketing-tools?d=20117913",
+        "code": "N/A",
+        "discount_amount": "10%",
+        "pricing_info": "Applicable to subscriptions.",
+        "key_features": "Offers various marketing automation tools powered by AI.",
+        "description": "AI Marketing Tools encompasses a collection of software solutions designed to enhance marketing strategies through artificial intelligence technologies, enabling businesses to analyze market trends and optimize campaigns effectively.",
+        "category": "Marketing AI"
+    },
+    {
+        "tool_name": "Medreception AI",
+        "tool_url": "https://www.couponswift.com/medreception-ai/coupons",
+        "code": "N/A",
+        "discount_amount": "15%",
+        "pricing_info": "N/A",
+        "key_features": "Coupon codes for Medreception AI services.",
+        "description": "Medreception AI focuses on utilizing artificial intelligence to enhance reception and administrative tasks within healthcare settings.",
+        "category": "Medical AI"
+    },
+    {
+        "tool_name": "Murf.AI",
+        "tool_url": "https://www.bitdegree.org/ai/deals",
+        "code": "N/A",
+        "discount_amount": "33%",
+        "pricing_info": "Annual subscription",
+        "key_features": "Voice generation, Various accents and languages",
+        "description": "Murf.AI is a text-to-speech tool that provides lifelike voiceovers for various content types. It is designed for professionals looking to enhance their audio content with AI-generated voices.",
+        "category": "All-in-One AI"
+    },
+    {
+        "tool_name": "MusicAPI",
+        "tool_url": "https://www.youtube.com/watch?v=nF1gpwovJG8",
+        "code": "KANNY",
+        "discount_amount": "10%",
+        "pricing_info": "N/A",
+        "key_features": "AI music generation and developer API.",
+        "description": "MusicAPI is a platform that enables users to generate music using artificial intelligence, allowing creators to transform text or lyrics into musical compositions. It serves as a powerful tool for musicians and developers looking to innovate in music production.",
+        "category": "Music AI"
+    },
+    {
+        "tool_name": "Flow XO",
+        "tool_url": "https://flowxo.com",
+        "code": "N/A",
+        "discount_amount": "50% Off",
+        "pricing_info": "Storewide discount",
+        "key_features": "Chatbot creation, integration with various platforms, automation tools.",
+        "description": "Flow XO is a platform that allows users to build chatbots and automate workflows across multiple messaging platforms and websites.",
+        "category": "No-Code AI"
+    },
+    {
+        "tool_name": "AI Tools Directory",
+        "tool_url": "https://aitoolsdirectory.com/deals",
+        "code": "N/A",
+        "discount_amount": "40% off annual Pro, 50% off annual Ultra",
+        "pricing_info": "New subscribers get up to 12 months free.",
+        "key_features": "Promotions on subscription services, no-credit generations on selected models.",
+        "description": "AI Tools Directory aggregates various AI tools and provides current deals, helping users find optimal subscriptions and offers across the AI landscape.",
+        "category": "All-in-One AI"
+    },
+    {
+        "tool_name": "VEED.io",
+        "tool_url": "https://saastweaks.com/category/ai-video",
+        "code": "N/A",
+        "discount_amount": "Up to 51%",
+        "pricing_info": "Annual billing offers significant savings.",
+        "key_features": "Online video editing, subtitles, and collaborative tools.",
+        "description": "VEED.io is a web-based video editing platform that allows users to create and edit videos easily, offering features like subtitles, screen recording, and various editing tools.",
+        "category": "Video AI"
+    },
+    {
+        "tool_name": "Kling",
+        "tool_url": "https://www.inreels.ai/blog/best-ai-black-friday-deals-2026",
+        "code": "N/A",
+        "discount_amount": "50%",
+        "pricing_info": "First-year discount.",
+        "key_features": "Transforms images into videos with realistic motion.",
+        "description": "Kling is an innovative AI video tool that converts static images into dynamic videos while maintaining realistic motion attributes, ideal for creative content production.",
+        "category": "Video AI"
     }
 ]

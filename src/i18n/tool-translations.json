@@ -1,5 +1,5 @@
 {
-  "Applicable on all subscription plans.": {
+  "Various subscription plans with GPU time and simultaneous job limits.": {
     "en": "Starts at $10/mo",
     "uk": "Від $10/міс",
     "ja": "月額10ドルから",
@@ -21,7 +21,7 @@
     "zh": "20%折扣",
     "it": "20% di sconto"
   },
-  "3 months free on Creator Plan for verified students and educators.": {
+  "Creator offer with 50% off on annual subscriptions.": {
     "en": "Starts at $5/mo",
     "uk": "Від $5/міс",
     "ja": "月額5ドルから",
@@ -43,7 +43,7 @@
     "zh": "10%折扣",
     "it": "10% di sconto"
   },
-  "Discount on annual plans": {
+  "Creator plan is $29 a month.": {
     "en": "Starts at $24/mo",
     "uk": "Від $24/міс",
     "ja": "月額24ドルから",
@@ -54,7 +54,7 @@
     "zh": "起价$24/月",
     "it": "Da $24/mese"
   },
-  "30% OFF": {
+  "20% off for the first 3 months": {
     "en": "25% OFF",
     "uk": "ЗНИЖКА 25%",
     "ja": "25% オフ",
@@ -153,7 +153,7 @@
     "zh": "免费额度",
     "it": "Crediti gratuiti"
   },
-  "Starter for $9, then $19 per month; Pro starts at $49, then $89 per month.": {
+  "Annual plan savings": {
     "en": "$22/mo (Annual)",
     "uk": "$22/міс (Річна)",
     "ja": "月額22ドル（年払い）",
@@ -163,6 +163,17 @@
     "de": "22 $/Monat (Jährlich)",
     "zh": "$22/月（年付）",
     "it": "$22/mese (Annuale)"
+  },
+  "35%": {
+    "en": "35% OFF",
+    "uk": "ЗНИЖКА 35%",
+    "ja": "35% オフ",
+    "es": "35% DTO",
+    "pt": "35% DTO",
+    "fr": "35% DE RABAIS",
+    "de": "35% RABATT",
+    "zh": "35% 折扣",
+    "it": "35% DI SCONTO"
   },
   "From $0.14/SEC": {
     "en": "Contact for pricing",
@@ -967,7 +978,7 @@
     "zh": "免费访问",
     "it": "Accesso gratuito"
   },
-  "Checkout has no coupon field": {
+  "3 Months Deal": {
     "en": "Free Tier Available",
     "uk": "Доступний безкоштовний рівень",
     "ja": "無料枠あり",
@@ -977,17 +988,6 @@
     "de": "Kostenlose Stufe verfügbar",
     "zh": "提供免费档位",
     "it": "Livello gratuito disponibile"
-  },
-  "0%": {
-    "en": "AI Assistant",
-    "uk": "ШІ-асистент",
-    "ja": "AIアシスタント",
-    "es": "Asistente de IA",
-    "pt": "Assistente de IA",
-    "fr": "Assistant IA",
-    "de": "KI-Assistent",
-    "zh": "AI 助手",
-    "it": "Assistente IA"
   },
   "$20/month": {
     "en": "$20/month",
@@ -1209,7 +1209,7 @@
     "zh": "60 美元/月",
     "it": "60 $/mese"
   },
-  "Perplexity AI offers a free year of Perplexity Pro for eligible Uber One subscribers in the US and Canada.": {
+  "Get Max Subscription Plan Starting At $200": {
     "en": "Free or $20/mo Pro",
     "uk": "Безкоштовно або $20/міс Pro",
     "ja": "無料または月額20ドルのPro",
@@ -1220,7 +1220,7 @@
     "zh": "免费或 $20/月 Pro",
     "it": "Gratis o $20/mese Pro"
   },
-  "75%": {
+  "$40 OFF": {
     "en": "Search Deal",
     "uk": "Пошукова угода",
     "ja": "サーチセール",
@@ -1297,7 +1297,7 @@
     "zh": "提供免费档位",
     "it": "Livello gratuito disponibile"
   },
-  "Monthly plans starting at $19": {
+  "Discount available with promo code.": {
     "en": "Starts at $19/mo",
     "uk": "Від $19/міс",
     "ja": "月額19ドルから",
@@ -1571,17 +1571,6 @@
     "de": "Ab 5 $/Monat",
     "zh": "5 美元/月起",
     "it": "A partire da $5/mese"
-  },
-  "35%": {
-    "en": "20% OFF",
-    "uk": "20% знижки",
-    "ja": "20% OFF",
-    "es": "20% de descuento",
-    "pt": "20% de desconto",
-    "fr": "20 % de réduction",
-    "de": "20 % Rabatt",
-    "zh": "20% 折扣",
-    "it": "20% di sconto"
   },
   "$29/month": {
     "en": "$29/month",
@@ -2177,7 +2166,7 @@
     "zh": "顶级验证的流行AI工具折扣代码。",
     "it": "I migliori codici sconto verificati per strumenti di IA popolari."
   },
-  "Discount available through the student program.": {
+  "Annual plan": {
     "en": "Various pricing plans available.",
     "uk": "Доступні різні цінові плани.",
     "ja": "さまざまな価格プランがあります。",
@@ -2187,17 +2176,6 @@
     "de": "Verschiedene Preismodelle verfügbar.",
     "zh": "提供多种定价计划。",
     "it": "Sono disponibili vari piani tariffari."
-  },
-  "Up to 20%": {
-    "en": "Up to 20%",
-    "uk": "До 20%",
-    "ja": "最大20%",
-    "es": "Hasta un 20%",
-    "pt": "Até 20%",
-    "fr": "Jusqu'à 20%",
-    "de": "Bis zu 20%",
-    "zh": "最高可达20%",
-    "it": "Fino al 20%"
   },
   "61 active providers and coupon codes available": {
     "en": "Comparative deals from 61 active AI tool providers.",
@@ -2738,7 +2716,7 @@
     "zh": "浏览161个经过验证的AI视频编辑工具优惠券代码，适用于2026年6月。",
     "it": "Sfoglia 161 codici coupon verificati per strumenti di editing video basati su IA per giugno 2026."
   },
-  "Free Trial": {
+  "Most affordable high-quality legal AI platform for 2026": {
     "en": "Free Trial",
     "uk": "Безкоштовний пробний період",
     "ja": "無料トライアル",
@@ -3320,6 +3298,17 @@
     "de": "Abonnement mit verschiedenen Stufen.",
     "zh": "具有不同层级的订阅。",
     "it": "Abbonamento con vari livelli."
+  },
+  "30% OFF": {
+    "en": "30% OFF",
+    "uk": "Знижка 30%",
+    "ja": "30%割引",
+    "es": "30% de descuento",
+    "pt": "30% de desconto",
+    "fr": "30% de réduction",
+    "de": "30% Rabatt",
+    "zh": "优惠30%",
+    "it": "30% di sconto"
   },
   "$20/mo": {
     "en": "$20/mo",
@@ -4146,7 +4135,7 @@
     "zh": "首月五折优惠",
     "it": "50% di sconto sul primo mese"
   },
-  "Free plan includes 5,000 credits each month; Starter is $5 per month.": {
+  "Check website for details.": {
     "en": "Free plan includes 5,000 credits each month; Starter is $5 per month.",
     "uk": "Безкоштовний план включає 5000 кредитів щомісяця; Початковий план - 5 доларів на місяць.",
     "ja": "無料プランには毎月5,000クレジットが含まれています。スタートプランは月$5です。",
@@ -4234,7 +4223,7 @@
     "zh": "最高可享65%折扣",
     "it": "Fino al 65% di sconto"
   },
-  "25% discount on SEO Writing AI services.": {
+  "Details on pricing not specified.": {
     "en": "25% discount on SEO Writing AI services.",
     "uk": "25% знижка на послуги SEO Writing AI.",
     "ja": "SEO Writing AIサービスの25%割引。",
@@ -4344,6 +4333,17 @@
     "zh": "29个经过验证的优惠 | 2026年11月",
     "it": "29 offerte verificate | Novembre 2026"
   },
+  "Checkout has no coupon field": {
+    "en": "Checkout has no coupon field",
+    "uk": "На касі немає поля для купонів.",
+    "ja": "チェックアウトにはクーポンフィールドがありません。",
+    "es": "El proceso de pago no tiene campo para cupones.",
+    "pt": "O checkout não possui campo para cupons.",
+    "fr": "Le processus de paiement ne comporte pas de champ pour les coupons.",
+    "de": "An der Kasse gibt es kein Feld für Gutscheine.",
+    "zh": "结账时没有优惠券字段。",
+    "it": "Il checkout non ha campo per i coupon."
+  },
   "$0": {
     "en": "$0",
     "uk": "$0",
@@ -4420,6 +4420,127 @@
     "de": "10-20% Willkommensrabatte für Newsletter-Anmeldungen.",
     "zh": "注册新闻通讯可享受10-20%的欢迎折扣。",
     "it": "Sconti di benvenuto del 10-20% per le iscrizioni alla newsletter."
+  },
+  "Up to 12 months free": {
+    "en": "Up to 12 months free",
+    "uk": "До 12 місяців безкоштовно",
+    "ja": "最大12か月間無料",
+    "es": "Hasta 12 meses gratis",
+    "pt": "Até 12 meses grátis",
+    "fr": "Jusqu'à 12 mois gratuits",
+    "de": "Bis zu 12 Monate kostenlos",
+    "zh": "最长可享受12个月免费",
+    "it": "Fino a 12 mesi gratuiti"
+  },
+  "Check website for latest pricing details.": {
+    "en": "Check website for latest pricing details.",
+    "uk": "Перевірте веб-сайт для отримання останньої інформації про ціни.",
+    "ja": "最新の価格情報はウェブサイトを確認してください。",
+    "es": "Consulte el sitio web para obtener detalles de precios más recientes.",
+    "pt": "Confira o site para os últimos detalhes de preços.",
+    "fr": "Consultez le site Web pour les derniers détails sur les prix.",
+    "de": "Überprüfen Sie die Website für die neuesten Preisinformationen.",
+    "zh": "请查看网站以获取最新的定价详情。",
+    "it": "Controlla il sito web per le ultime informazioni sui prezzi."
+  },
+  "Paid plans available with over 700 voices.": {
+    "en": "Paid plans available with over 700 voices.",
+    "uk": "Доступні платні плани з понад 700 голосами.",
+    "ja": "700以上の声を持つ有料プランがあります。",
+    "es": "Planes de pago disponibles con más de 700 voces.",
+    "pt": "Planos pagos disponíveis com mais de 700 vozes.",
+    "fr": "Plans payants disponibles avec plus de 700 voix.",
+    "de": "Bezahlte Pläne mit über 700 Stimmen verfügbar.",
+    "zh": "提供超过700种声音的付费计划。",
+    "it": "Piani a pagamento disponibili con oltre 700 voci."
+  },
+  "Applicable to subscriptions.": {
+    "en": "Applicable to subscriptions.",
+    "uk": "Застосовується до підписок.",
+    "ja": "サブスクリプションに適用されます。",
+    "es": "Aplicable a suscripciones.",
+    "pt": "Aplicável a assinaturas.",
+    "fr": "Applicable aux abonnements.",
+    "de": "Gilt für Abonnements.",
+    "zh": "适用于订阅。",
+    "it": "Applicabile agli abbonamenti."
+  },
+  "Annual subscription": {
+    "en": "Annual subscription",
+    "uk": "Річна підписка",
+    "ja": "年額サブスクリプション",
+    "es": "Suscripción anual",
+    "pt": "Assinatura anual",
+    "fr": "Abonnement annuel",
+    "de": "Jahresabonnement",
+    "zh": "年度订阅",
+    "it": "Abbonamento annuale"
+  },
+  "Storewide discount": {
+    "en": "Storewide discount",
+    "uk": "Знижка на всі товари",
+    "ja": "全品割引",
+    "es": "Descuento en toda la tienda",
+    "pt": "Desconto em toda a loja",
+    "fr": "Réduction dans tout le magasin",
+    "de": "Ladenweite Ermäßigung",
+    "zh": "全场折扣",
+    "it": "Sconto su tutto il negozio"
+  },
+  "New subscribers get up to 12 months free.": {
+    "en": "New subscribers get up to 12 months free.",
+    "uk": "Нові підписники отримують до 12 місяців безкоштовно.",
+    "ja": "新規加入者は最大12ヶ月間無料で利用できます。",
+    "es": "Los nuevos suscriptores obtienen hasta 12 meses gratis.",
+    "pt": "Novos assinantes recebem até 12 meses grátis.",
+    "fr": "Les nouveaux abonnés bénéficient de jusqu'à 12 mois gratuits.",
+    "de": "Neue Abonnenten erhalten bis zu 12 Monate kostenlos.",
+    "zh": "新用户可享受最多12个月的免费使用。",
+    "it": "I nuovi abbonati possono ottenere fino a 12 mesi gratuiti."
+  },
+  "40% off annual Pro, 50% off annual Ultra": {
+    "en": "40% off annual Pro, 50% off annual Ultra",
+    "uk": "40% знижки на річну підписку Pro, 50% знижки на річну підписку Ultra",
+    "ja": "年間プロプラン40％オフ、年間ウルトラプラン50％オフ",
+    "es": "40% de descuento en la suscripción anual Pro, 50% de descuento en la suscripción anual Ultra",
+    "pt": "40% de desconto na assinatura anual Pro, 50% de desconto na assinatura anual Ultra",
+    "fr": "40% de réduction sur l'abonnement annuel Pro, 50% de réduction sur l'abonnement annuel Ultra",
+    "de": "40 % Rabatt auf das jährliche Pro-Abonnement, 50 % Rabatt auf das jährliche Ultra-Abonnement",
+    "zh": "年度专业版享受40%折扣，年度超版享受50%折扣",
+    "it": "40% di sconto sul piano annuale Pro, 50% di sconto sul piano annuale Ultra"
+  },
+  "Annual billing offers significant savings.": {
+    "en": "Annual billing offers significant savings.",
+    "uk": "Річна оплата пропонує значну економію.",
+    "ja": "年次請求は大幅な節約を提供します。",
+    "es": "La facturación anual ofrece ahorros significativos.",
+    "pt": "A faturação anual oferece economias significativas.",
+    "fr": "La facturation annuelle offre des économies significatives.",
+    "de": "Die jährliche Abrechnung bietet erhebliche Einsparungen.",
+    "zh": "年度计费提供显著的节省。",
+    "it": "La fatturazione annuale offre risparmi significativi."
+  },
+  "Up to 51%": {
+    "en": "Up to 51%",
+    "uk": "До 51%",
+    "ja": "最大51%",
+    "es": "Hasta el 51%",
+    "pt": "Até 51%",
+    "fr": "Jusqu'à 51%",
+    "de": "Bis zu 51%",
+    "zh": "最高51%",
+    "it": "Fino al 51%"
+  },
+  "First-year discount.": {
+    "en": "First-year discount.",
+    "uk": "Знижка на перший рік.",
+    "ja": "初年度割引。",
+    "es": "Descuento del primer año.",
+    "pt": "Desconto do primeiro ano.",
+    "fr": "Remise de la première année.",
+    "de": "Rabatt für das erste Jahr.",
+    "zh": "首年折扣。",
+    "it": "Sconto per il primo anno."
   },
   "Midjourney": {
     "en": {
@@ -24971,6 +25092,678 @@
       "features": "Elenco di strumenti di intelligenza artificiale con offerte promozionali.",
       "badge": "Sconti di benvenuto del 10-20% per le iscrizioni alla newsletter.",
       "pricing": "Sconti basati su strumenti individuali."
+    }
+  },
+  "LetsEnhance.io": {
+    "en": {
+      "description": "LetsEnhance.io specializes in improving image quality and resolution through advanced AI algorithms, catering to photographers and designers who need high-quality visuals.",
+      "features": "AI Image Quality Enhancer",
+      "badge": "N/A",
+      "pricing": "Best Discount Offer 2026"
+    },
+    "uk": {
+      "description": "LetsEnhance.io спеціалізується на покращенні якості зображень та роздільної здатності за допомогою передових алгоритмів ШІ, задовольняючи потреби фотографів і дизайнерів, які потребують якісних візуалів.",
+      "features": "Покращувач якості зображень на базі ШІ",
+      "badge": "Немає",
+      "pricing": "Найкраща пропозиція знижки 2026"
+    },
+    "ja": {
+      "description": "LetsEnhance.ioは、先進的なAIアルゴリズムを使用して画像の品質と解像度を向上させることを専門としており、高品質なビジュアルを必要とする写真家やデザイナーに対応しています。",
+      "features": "AI画像品質向上ツール",
+      "badge": "該当なし",
+      "pricing": "2026年の最良割引オファー"
+    },
+    "es": {
+      "description": "LetsEnhance.io se especializa en mejorar la calidad y la resolución de las imágenes a través de algoritmos avanzados de IA, atendiendo a fotógrafos y diseñadores que necesitan visuales de alta calidad.",
+      "features": "Mejorador de calidad de imagen con IA",
+      "badge": "N/A",
+      "pricing": "Mejor oferta de descuento 2026"
+    },
+    "pt": {
+      "description": "LetsEnhance.io se especializa em melhorar a qualidade e a resolução de imagens por meio de algoritmos avançados de IA, atendendo a fotógrafos e designers que precisam de visuais de alta qualidade.",
+      "features": "Aprimorador de qualidade de imagem com IA",
+      "badge": "N/A",
+      "pricing": "Melhor oferta de desconto 2026"
+    },
+    "fr": {
+      "description": "LetsEnhance.io se spécialise dans l'amélioration de la qualité et de la résolution des images grâce à des algorithmes avancés d'IA, s'adressant aux photographes et aux designers qui ont besoin de visuels de haute qualité.",
+      "features": "Améliorateur de qualité d'image par IA",
+      "badge": "N/A",
+      "pricing": "Meilleure offre de réduction 2026"
+    },
+    "de": {
+      "description": "LetsEnhance.io spezialisiert sich auf die Verbesserung der Bildqualität und -auflösung durch fortschrittliche AI-Algorithmen und richtet sich an Fotografen und Designer, die hochwertige visuelle Inhalte benötigen.",
+      "features": "AI-Bildqualitätsverbesserer",
+      "badge": "Keine",
+      "pricing": "Bester Rabattangebot 2026"
+    },
+    "zh": {
+      "description": "LetsEnhance.io专注于通过先进的AI算法提高图像质量和分辨率，满足需要高质量视觉内容的摄影师和设计师的需求。",
+      "features": "AI图像质量增强器",
+      "badge": "无",
+      "pricing": "2026年最佳折扣优惠"
+    },
+    "it": {
+      "description": "LetsEnhance.io è specializzata nel miglioramento della qualità e della risoluzione delle immagini attraverso avanzati algoritmi di IA, rivolgendosi a fotografi e designer che necessitano di visual di alta qualità.",
+      "features": "Miglioratore di qualità delle immagini con IA",
+      "badge": "N/D",
+      "pricing": "Migliore offerta di sconto 2026"
+    }
+  },
+  "FlexClip": {
+    "en": {
+      "description": "FlexClip is an online video maker that allows users to create professional videos quickly and easily with a variety of templates and editing tools.",
+      "features": "Easy video editing, Templates, Cloud storage",
+      "badge": "N/A",
+      "pricing": "Up to 12 months free"
+    },
+    "uk": {
+      "description": "FlexClip – це онлайн-інструмент для створення відео, який дозволяє користувачам швидко та легко створювати професійні відео за допомогою різноманітних шаблонів та інструментів редагування.",
+      "features": "Легке редагування відео, Шаблони, Хмарне сховище",
+      "badge": "Н/Д",
+      "pricing": "До 12 місяців безкоштовно"
+    },
+    "ja": {
+      "description": "FlexClipは、さまざまなテンプレートと編集ツールを使用して、ユーザーが迅速かつ簡単にプロフェッショナルなビデオを作成できるオンラインビデオメーカーです。",
+      "features": "簡単なビデオ編集、テンプレート、クラウドストレージ",
+      "badge": "該当なし",
+      "pricing": "最大12か月間無料"
+    },
+    "es": {
+      "description": "FlexClip es un creador de videos en línea que permite a los usuarios crear videos profesionales de manera rápida y fácil con una variedad de plantillas y herramientas de edición.",
+      "features": "Edición de videos fácil, Plantillas, Almacenamiento en la nube",
+      "badge": "N/A",
+      "pricing": "Hasta 12 meses gratis"
+    },
+    "pt": {
+      "description": "FlexClip é uma ferramenta online de criação de vídeos que permite aos usuários criar vídeos profissionais de forma rápida e fácil com uma variedade de modelos e ferramentas de edição.",
+      "features": "Edição de vídeo fácil, Modelos, Armazenamento em nuvem",
+      "badge": "N/A",
+      "pricing": "Até 12 meses grátis"
+    },
+    "fr": {
+      "description": "FlexClip est un créateur de vidéos en ligne qui permet aux utilisateurs de créer des vidéos professionnelles rapidement et facilement grâce à une variété de modèles et d'outils d'édition.",
+      "features": "Édition vidéo facile, Modèles, Stockage en nuage",
+      "badge": "N/A",
+      "pricing": "Jusqu'à 12 mois gratuits"
+    },
+    "de": {
+      "description": "FlexClip ist ein Online-Video-Maker, der es Benutzern ermöglicht, mit einer Vielzahl von Vorlagen und Bearbeitungstools schnell und einfach professionelle Videos zu erstellen.",
+      "features": "Einfache Video-Bearbeitung, Vorlagen, Cloud-Speicher",
+      "badge": "N/V",
+      "pricing": "Bis zu 12 Monate kostenlos"
+    },
+    "zh": {
+      "description": "FlexClip是一个在线视频制作工具，允许用户快速轻松地使用各种模板和编辑工具创建专业视频。",
+      "features": "简单的视频编辑、模板、云存储",
+      "badge": "不可用",
+      "pricing": "最长可享受12个月免费"
+    },
+    "it": {
+      "description": "FlexClip è un creatore di video online che consente agli utenti di creare video professionali in modo rapido e semplice, utilizzando una varietà di modelli e strumenti di editing.",
+      "features": "Editing video facile, Modelli, Archiviazione cloud",
+      "badge": "N/D",
+      "pricing": "Fino a 12 mesi gratuiti"
+    }
+  },
+  "TypingMind Lifetime Premium": {
+    "en": {
+      "description": "TypingMind is an AI-powered chat tool that utilizes natural language processing to facilitate engaging conversations and improve user experience.",
+      "features": "Natural language processing, AI chat capabilities, User-friendly interface",
+      "badge": "60%",
+      "pricing": "Check website for latest pricing details."
+    },
+    "uk": {
+      "description": "TypingMind – це чат-інструмент, що використовує ШІ та обробку природної мови для сприяння захопливим розмовам і покращення користувацького досвіду.",
+      "features": "Обробка природної мови, можливості чату на базі ШІ, зручний інтерфейс",
+      "badge": "60%",
+      "pricing": "Перевірте веб-сайт для отримання останньої інформації про ціни."
+    },
+    "ja": {
+      "description": "TypingMindは、自然言語処理を利用して魅力的な会話を促進し、ユーザーエクスペリエンスを向上させるAI駆動のチャットツールです。",
+      "features": "自然言語処理、AIチャット機能、ユーザーフレンドリーなインターフェース",
+      "badge": "60%",
+      "pricing": "最新の価格情報はウェブサイトを確認してください。"
+    },
+    "es": {
+      "description": "TypingMind es una herramienta de chat potenciada por IA que utiliza procesamiento de lenguaje natural para facilitar conversaciones atractivas y mejorar la experiencia del usuario.",
+      "features": "Procesamiento de lenguaje natural, capacidades de chat de IA, interfaz fácil de usar",
+      "badge": "60%",
+      "pricing": "Consulte el sitio web para obtener detalles de precios más recientes."
+    },
+    "pt": {
+      "description": "TypingMind é uma ferramenta de chat com tecnologia de IA que utiliza processamento de linguagem natural para facilitar conversas envolventes e melhorar a experiência do usuário.",
+      "features": "Processamento de linguagem natural, capacidades de chat com IA, interface amigável",
+      "badge": "60%",
+      "pricing": "Confira o site para os últimos detalhes de preços."
+    },
+    "fr": {
+      "description": "TypingMind est un outil de chat alimenté par IA qui utilise le traitement du langage naturel pour faciliter des conversations engageantes et améliorer l'expérience utilisateur.",
+      "features": "Traitement du langage naturel, capacités de chat IA, interface conviviale",
+      "badge": "60%",
+      "pricing": "Consultez le site Web pour les derniers détails sur les prix."
+    },
+    "de": {
+      "description": "TypingMind ist ein KI-gestutztes Chat-Tool, das natürliche Sprachverarbeitung nutzt, um ansprechende Gespräche zu ermöglichen und das Benutzererlebnis zu verbessern.",
+      "features": "Verarbeitung natürlicher Sprache, KI-Chat-Funktionen, benutzerfreundliche Oberfläche",
+      "badge": "60%",
+      "pricing": "Überprüfen Sie die Website für die neuesten Preisinformationen."
+    },
+    "zh": {
+      "description": "TypingMind是一款由人工智能驱动的聊天工具，利用自然语言处理促进引人入胜的对话并改善用户体验。",
+      "features": "自然语言处理、人工智能聊天功能、用户友好界面",
+      "badge": "60%",
+      "pricing": "请查看网站以获取最新的定价详情。"
+    },
+    "it": {
+      "description": "TypingMind è uno strumento di chat alimentato da IA che utilizza l'elaborazione del linguaggio naturale per facilitare conversazioni coinvolgenti e migliorare l'esperienza dell'utente.",
+      "features": "Elaborazione del linguaggio naturale, capacità di chat con IA, interfaccia user-friendly",
+      "badge": "60%",
+      "pricing": "Controlla il sito web per le ultime informazioni sui prezzi."
+    }
+  },
+  "Kveeky": {
+    "en": {
+      "description": "Kveeky is a platform that facilitates the creation of AI-generated voiceovers, designed for content creators looking to enhance their audio output.",
+      "features": "Generates AI voiceovers for videos, ads, courses, and podcasts with voice cloning.",
+      "badge": "35%",
+      "pricing": "Paid plans available with over 700 voices."
+    },
+    "uk": {
+      "description": "Kveeky - це платформа, яка полегшує створення голосового озвучення на основі ШІ, розроблена для творців контенту, які прагнуть покращити свій аудіовивід.",
+      "features": "Генерує голосове озвучення на основі ШІ для відео, реклами, курсів та подкастів з клонуванням голосу.",
+      "badge": "35%",
+      "pricing": "Доступні платні плани з понад 700 голосами."
+    },
+    "ja": {
+      "description": "Kveekyは、コンテンツクリエイターがオーディオ出力を強化するために設計された、AI生成のボイスオーバー作成を促進するプラットフォームです。",
+      "features": "動画、広告、コース、ポッドキャスト用のAI音声オーバーを音声クローンで生成します。",
+      "badge": "35%",
+      "pricing": "700以上の声を持つ有料プランがあります。"
+    },
+    "es": {
+      "description": "Kveeky es una plataforma que facilita la creación de voces en off generadas por IA, diseñada para creadores de contenido que buscan mejorar su producción de audio.",
+      "features": "Genera voces en off de IA para videos, anuncios, cursos y pódcast con clonación de voces.",
+      "badge": "35%",
+      "pricing": "Planes de pago disponibles con más de 700 voces."
+    },
+    "pt": {
+      "description": "Kveeky é uma plataforma que facilita a criação de voiceovers gerados por IA, projetada para criadores de conteúdo que desejam aprimorar sua produção de áudio.",
+      "features": "Gera voiceovers de IA para vídeos, anúncios, cursos e podcasts com clonagem de voz.",
+      "badge": "35%",
+      "pricing": "Planos pagos disponíveis com mais de 700 vozes."
+    },
+    "fr": {
+      "description": "Kveeky est une plateforme qui facilite la création de voix off générées par IA, conçue pour les créateurs de contenu souhaitant améliorer leur sortie audio.",
+      "features": "Génère des voix off IA pour des vidéos, des publicités, des cours et des podcasts avec clonage vocal.",
+      "badge": "35%",
+      "pricing": "Plans payants disponibles avec plus de 700 voix."
+    },
+    "de": {
+      "description": "Kveeky ist eine Plattform, die die Erstellung von KI-generierten Sprachübertragungen erleichtert und für Inhaltsproduzenten konzipiert ist, die ihre audioausgabe verbessern möchten.",
+      "features": "Generiert KI-Sprachübertragungen für Videos, Werbung, Kurse und Podcasts mit Sprachklonung.",
+      "badge": "35%",
+      "pricing": "Bezahlte Pläne mit über 700 Stimmen verfügbar."
+    },
+    "zh": {
+      "description": "Kveeky是一个促进生成AI语音的语音配音的平台，旨在为希望增强音频输出的内容创作者提供服务。",
+      "features": "为视频、广告、课程和播客生成AI语音配音，并具备语音克隆功能。",
+      "badge": "35%",
+      "pricing": "提供超过700种声音的付费计划。"
+    },
+    "it": {
+      "description": "Kveeky è una piattaforma che facilita la creazione di voiceover generati da IA, progettata per i creatori di contenuti che desiderano migliorare la loro produzione audio.",
+      "features": "Genera voiceover IA per video, annunci, corsi e podcast con clonazione vocale.",
+      "badge": "35%",
+      "pricing": "Piani a pagamento disponibili con oltre 700 voci."
+    }
+  },
+  "AI Marketing Tools": {
+    "en": {
+      "description": "AI Marketing Tools encompasses a collection of software solutions designed to enhance marketing strategies through artificial intelligence technologies, enabling businesses to analyze market trends and optimize campaigns effectively.",
+      "features": "Offers various marketing automation tools powered by AI.",
+      "badge": "10%",
+      "pricing": "Applicable to subscriptions."
+    },
+    "uk": {
+      "description": "Інструменти маркетингу на базі ШІ охоплюють колекцію програмних рішень, які призначені для покращення маркетингових стратегій за допомогою технологій штучного інтелекту, що дозволяє компаніям аналізувати ринкові тенденції та ефективно оптимізувати кампанії.",
+      "features": "Пропонує різноманітні інструменти автоматизації маркетингу на базі ШІ.",
+      "badge": "10%",
+      "pricing": "Застосовується до підписок."
+    },
+    "ja": {
+      "description": "AIマーケティングツールは、人工知能技術を通じてマーケティング戦略を強化するために設計されたソフトウェアソリューションのコレクションを包含しており、企業が市場の動向を分析し、キャンペーンを効果的に最適化できるようにします。",
+      "features": "AI搭載のさまざまなマーケティング自動化ツールを提供しています。",
+      "badge": "10%",
+      "pricing": "サブスクリプションに適用されます。"
+    },
+    "es": {
+      "description": "Las herramientas de marketing por IA abarcan una colección de soluciones de software diseñadas para mejorar las estrategias de marketing a través de tecnologías de inteligencia artificial, permitiendo a las empresas analizar tendencias del mercado y optimizar campañas de manera efectiva.",
+      "features": "Ofrece diversas herramientas de automatización de marketing impulsadas por IA.",
+      "badge": "10%",
+      "pricing": "Aplicable a suscripciones."
+    },
+    "pt": {
+      "description": "As Ferramentas de Marketing de IA abrangem uma coleção de soluções de software projetadas para aprimorar estratégias de marketing por meio de tecnologias de inteligência artificial, permitindo que as empresas analisem tendências de mercado e otimizem campanhas de maneira eficaz.",
+      "features": "Oferece várias ferramentas de automação de marketing alimentadas por IA.",
+      "badge": "10%",
+      "pricing": "Aplicável a assinaturas."
+    },
+    "fr": {
+      "description": "Les outils de marketing IA englobent une collection de solutions logicielles conçues pour améliorer les stratégies marketing grâce aux technologies d'intelligence artificielle, permettant aux entreprises d'analyser les tendances du marché et d'optimiser efficacement les campagnes.",
+      "features": "Propose divers outils d'automatisation du marketing alimentés par l'IA.",
+      "badge": "10%",
+      "pricing": "Applicable aux abonnements."
+    },
+    "de": {
+      "description": "KI-Marketing-Tools umfassen eine Sammlung von Softwarelösungen, die entwickelt wurden, um Marketingstrategien durch Technologien der künstlichen Intelligenz zu verbessern, wodurch Unternehmen in der Lage sind, Markttrends zu analysieren und Kampagnen effektiv zu optimieren.",
+      "features": "Bietet verschiedene von KI unterstützte Marketingautomatisierungstools an.",
+      "badge": "10%",
+      "pricing": "Gilt für Abonnements."
+    },
+    "zh": {
+      "description": "AI营销工具包括一系列设计用于通过人工智能技术增强营销策略的软件解决方案，使企业能够有效分析市场趋势并优化活动。",
+      "features": "提供各种由AI驱动的营销自动化工具。",
+      "badge": "10%",
+      "pricing": "适用于订阅。"
+    },
+    "it": {
+      "description": "Gli Strumenti di Marketing AI comprendono una collezione di soluzioni software progettate per migliorare le strategie di marketing attraverso tecnologie di intelligenza artificiale, consentendo alle aziende di analizzare le tendenze di mercato e ottimizzare efficacemente le campagne.",
+      "features": "Offre diversi strumenti di automazione del marketing alimentati da AI.",
+      "badge": "10%",
+      "pricing": "Applicabile agli abbonamenti."
+    }
+  },
+  "Medreception AI": {
+    "en": {
+      "description": "Medreception AI focuses on utilizing artificial intelligence to enhance reception and administrative tasks within healthcare settings.",
+      "features": "Coupon codes for Medreception AI services.",
+      "badge": "15%",
+      "pricing": "N/A"
+    },
+    "uk": {
+      "description": "Medreception ШІ спрямований на використання штучного інтелекту для покращення рецепційних та адміністративних завдань в медичних закладах.",
+      "features": "Купони на послуги Medreception ШІ.",
+      "badge": "15%",
+      "pricing": "Немає даних"
+    },
+    "ja": {
+      "description": "Medreception AIは、医療環境における受付および管理業務を強化するために人工知能を利用することに焦点を当てています。",
+      "features": "Medreception AIサービスのクーポンコード。",
+      "badge": "15%",
+      "pricing": "該当なし"
+    },
+    "es": {
+      "description": "Medreception AI se centra en utilizar inteligencia artificial para mejorar las tareas de recepción y administrativas en entornos de atención médica.",
+      "features": "Códigos de cupón para los servicios de Medreception AI.",
+      "badge": "15%",
+      "pricing": "N/A"
+    },
+    "pt": {
+      "description": "O Medreception AI foca na utilização de inteligência artificial para melhorar as tarefas de recepção e administrativas em ambientes de saúde.",
+      "features": "Códigos de desconto para os serviços do Medreception AI.",
+      "badge": "15%",
+      "pricing": "N/A"
+    },
+    "fr": {
+      "description": "Medreception AI se concentre sur l'utilisation de l'intelligence artificielle pour améliorer les tâches de réception et administratives dans les établissements de santé.",
+      "features": "Codes de coupon pour les services de Medreception AI.",
+      "badge": "15%",
+      "pricing": "N/A"
+    },
+    "de": {
+      "description": "Medreception AI konzentriert sich darauf, künstliche Intelligenz zu nutzen, um Empfangs- und Verwaltungsaufgaben im Gesundheitswesen zu verbessern.",
+      "features": "Gutscheincodes für die Medreception AI-Dienste.",
+      "badge": "15%",
+      "pricing": "N/A"
+    },
+    "zh": {
+      "description": "Medreception AI专注于利用人工智能来增强医疗环境中的接待和行政任务。",
+      "features": "Medreception AI服务的优惠券代码。",
+      "badge": "15%",
+      "pricing": "不适用"
+    },
+    "it": {
+      "description": "Medreception AI si concentra sull'utilizzo dell'intelligenza artificiale per migliorare i compiti di ricezione e amministrativi negli ambienti sanitari.",
+      "features": "Codici coupon per i servizi di Medreception AI.",
+      "badge": "15%",
+      "pricing": "N/A"
+    }
+  },
+  "Murf.AI": {
+    "en": {
+      "description": "Murf.AI is a text-to-speech tool that provides lifelike voiceovers for various content types. It is designed for professionals looking to enhance their audio content with AI-generated voices.",
+      "features": "Voice generation, Various accents and languages",
+      "badge": "33%",
+      "pricing": "Annual subscription"
+    },
+    "uk": {
+      "description": "Murf.AI – це інструмент перетворення тексту в мову, який забезпечує реалістичні озвучення для різних типів контенту. Його створено для професіоналів, які прагнуть покращити свій аудіоконтент за допомогою голосів, створених ШІ.",
+      "features": "Генерація голосу, Різноманітні акценти та мови",
+      "badge": "33%",
+      "pricing": "Річна підписка"
+    },
+    "ja": {
+      "description": "Murf.AIは、さまざまなコンテンツタイプのためのリアルな音声を提供するテキスト音声変換ツールです。これは、AI生成の声でオーディオコンテンツを強化したい専門家向けに設計されています。",
+      "features": "音声生成、さまざまなアクセントと言語",
+      "badge": "33%",
+      "pricing": "年額サブスクリプション"
+    },
+    "es": {
+      "description": "Murf.AI es una herramienta de texto a voz que proporciona voces realistas para varios tipos de contenido. Está diseñada para profesionales que buscan mejorar su contenido de audio con voces generadas por IA.",
+      "features": "Generación de voz, varios acentos e idiomas",
+      "badge": "33%",
+      "pricing": "Suscripción anual"
+    },
+    "pt": {
+      "description": "Murf.AI é uma ferramenta de texto para fala que fornece narrações realistas para vários tipos de conteúdo. É projetada para profissionais que buscam melhorar seu conteúdo de áudio com vozes geradas por SH.",
+      "features": "Geração de voz, vários sotaques e idiomas",
+      "badge": "33%",
+      "pricing": "Assinatura anual"
+    },
+    "fr": {
+      "description": "Murf.AI est un outil de synthèse vocale qui fournit des voix réalistes pour divers types de contenu. Il est conçu pour les professionnels souhaitant améliorer leur contenu audio avec des voix générées par l'IA.",
+      "features": "Génération de voix, divers accents et langues",
+      "badge": "33%",
+      "pricing": "Abonnement annuel"
+    },
+    "de": {
+      "description": "Murf.AI ist ein Text-zu-Sprache-Tool, das lebensechte Sprachübertragungen für verschiedene Inhaltstypen bereitstellt. Es wurde für Fachleute entwickelt, die ihre Audioinhalte mit von der ШІ generierten Stimmen verbessern möchten.",
+      "features": "Sprachsynthese, verschiedene Akzente und Sprachen",
+      "badge": "33%",
+      "pricing": "Jahresabonnement"
+    },
+    "zh": {
+      "description": "Murf.AI是一个文本转语音工具，能够为各种内容类型提供栩栩如生的配音。它旨在为希望通过人工智能生成的声音增强其音频内容的专业人士提供服务。",
+      "features": "语音生成，各种口音和语言",
+      "badge": "33%",
+      "pricing": "年度订阅"
+    },
+    "it": {
+      "description": "Murf.AI è uno strumento di sintesi vocale che fornisce voci realistiche per vari tipi di contenuti. È progettato per professionisti che desiderano migliorare i loro contenuti audio con voci generate dall'SH.",
+      "features": "Generazione vocale, vari accenti e lingue",
+      "badge": "33%",
+      "pricing": "Abbonamento annuale"
+    }
+  },
+  "MusicAPI": {
+    "en": {
+      "description": "MusicAPI is a platform that enables users to generate music using artificial intelligence, allowing creators to transform text or lyrics into musical compositions. It serves as a powerful tool for musicians and developers looking to innovate in music production.",
+      "features": "AI music generation and developer API.",
+      "badge": "10%",
+      "pricing": "N/A"
+    },
+    "uk": {
+      "description": "MusicAPI - це платформа, яка дозволяє користувачам створювати музику за допомогою штучного інтелекту, дозволяючи творцям перетворювати текст або лірику на музичні композиції. Це потужний інструмент для музикантів і розробників, які прагнуть інновацій у музичному виробництві.",
+      "features": "Генерація музики за допомогою ШІ та API для розробників.",
+      "badge": "10%",
+      "pricing": "Н/Д"
+    },
+    "ja": {
+      "description": "MusicAPIは、ユーザーが人工知能を使用して音楽を生成できるプラットフォームで、クリエイターがテキストや歌詞を音楽作品に変換できます。音楽制作で革新を目指すミュージシャンや開発者にとって強力なツールです。",
+      "features": "AI音楽生成と開発者API。",
+      "badge": "10%",
+      "pricing": "該当なし"
+    },
+    "es": {
+      "description": "MusicAPI es una plataforma que permite a los usuarios generar música utilizando inteligencia artificial, lo que permite a los creadores transformar texto o letras en composiciones musicales. Sirve como una herramienta poderosa para músicos y desarrolladores que buscan innovar en la producción musical.",
+      "features": "Generación de música por IA y API para desarrolladores.",
+      "badge": "10%",
+      "pricing": "N/D"
+    },
+    "pt": {
+      "description": "MusicAPI é uma plataforma que permite aos usuários gerar música usando inteligência artificial, permitindo que os criadores transformem texto ou letras em composições musicais. É uma ferramenta poderosa para músicos e desenvolvedores que procuram inovar na produção musical.",
+      "features": "Geração de música por IA e API para desenvolvedores.",
+      "badge": "10%",
+      "pricing": "N/A"
+    },
+    "fr": {
+      "description": "MusicAPI est une plateforme qui permet aux utilisateurs de générer de la musique en utilisant l'intelligence artificielle, permettant aux créateurs de transformer du texte ou des paroles en compositions musicales. C'est un outil puissant pour les musiciens et les développeurs cherchant à innover dans la production musicale.",
+      "features": "Génération de musique par IA et API pour développeurs.",
+      "badge": "10%",
+      "pricing": "N/A"
+    },
+    "de": {
+      "description": "MusicAPI ist eine Plattform, die es Benutzern ermöglicht, Musik mithilfe von künstlicher Intelligenz zu generieren, wodurch Kreative Text oder Songtexte in musikalische Kompositionen umwandeln können. Es dient als leistungsstarkes Werkzeug für Musiker und Entwickler, die in der Musikproduktion innovativ sein möchten.",
+      "features": "KI-Musikgenerierung und Entwickler-API.",
+      "badge": "10%",
+      "pricing": "N/A"
+    },
+    "zh": {
+      "description": "MusicAPI是一个平台，使用户能够使用人工智能生成音乐，允许创作者将文本或歌词转换为音乐作品。它是一个强大的工具，适合那些希望在音乐制作中进行创新的音乐家和开发者。",
+      "features": "AI音乐生成和开发者API。",
+      "badge": "10%",
+      "pricing": "无"
+    },
+    "it": {
+      "description": "MusicAPI è una piattaforma che consente agli utenti di generare musica utilizzando l'intelligenza artificiale, permettendo ai creatori di trasformare testi o liriche in composizioni musicali. È uno strumento potente per musicisti e sviluppatori che cercano di innovare nella produzione musicale.",
+      "features": "Generazione di musica con IA e API per sviluppatori.",
+      "badge": "10%",
+      "pricing": "N/D"
+    }
+  },
+  "Flow XO": {
+    "en": {
+      "description": "Flow XO is a platform that allows users to build chatbots and automate workflows across multiple messaging platforms and websites.",
+      "features": "Chatbot creation, integration with various platforms, automation tools.",
+      "badge": "50% Off",
+      "pricing": "Storewide discount"
+    },
+    "uk": {
+      "description": "Flow XO – це платформа, яка дозволяє користувачам створювати чат-ботів і автоматизувати робочі процеси на кількох платформах повідомлень та веб-сайтах.",
+      "features": "Створення чат-ботів, інтеграція з різними платформами, інструменти автоматизації.",
+      "badge": "50% знижки",
+      "pricing": "Знижка на всі товари"
+    },
+    "ja": {
+      "description": "Flow XOは、ユーザーが複数のメッセージングプラットフォームやウェブサイトでチャットボットを構築し、ワークフローを自動化することを可能にするプラットフォームです。",
+      "features": "チャットボットの作成、さまざまなプラットフォームとの統合、自動化ツール。",
+      "badge": "50％オフ",
+      "pricing": "全品割引"
+    },
+    "es": {
+      "description": "Flow XO es una plataforma que permite a los usuarios crear chatbots y automatizar flujos de trabajo en múltiples plataformas de mensajería y sitios web.",
+      "features": "Creación de chatbots, integración con varias plataformas, herramientas de automatización.",
+      "badge": "50% de descuento",
+      "pricing": "Descuento en toda la tienda"
+    },
+    "pt": {
+      "description": "Flow XO é uma plataforma que permite aos usuários criar chatbots e automatizar fluxos de trabalho em várias plataformas de mensagens e sites.",
+      "features": "Criação de chatbots, integração com várias plataformas, ferramentas de automação.",
+      "badge": "50% de desconto",
+      "pricing": "Desconto em toda a loja"
+    },
+    "fr": {
+      "description": "Flow XO est une plateforme qui permet aux utilisateurs de créer des chatbots et d'automatiser des flux de travail sur plusieurs plateformes de messagerie et sites Web.",
+      "features": "Création de chatbots, intégration avec diverses plateformes, outils d'automatisation.",
+      "badge": "50% de réduction",
+      "pricing": "Réduction dans tout le magasin"
+    },
+    "de": {
+      "description": "Flow XO ist eine Plattform, die es Benutzern ermöglicht, Chatbots zu erstellen und Arbeitsabläufe über mehrere Messaging-Plattformen und Websites zu automatisieren.",
+      "features": "Chatbot-Erstellung, Integration mit verschiedenen Plattformen, Automatisierungstools.",
+      "badge": "50 % Rabatt",
+      "pricing": "Ladenweite Ermäßigung"
+    },
+    "zh": {
+      "description": "Flow XO 是一个平台，允许用户在多个消息平台和网站上构建聊天机器人并自动化工作流程。",
+      "features": "聊天机器人创建、与各种平台的集成、自动化工具。",
+      "badge": "打五折",
+      "pricing": "全场折扣"
+    },
+    "it": {
+      "description": "Flow XO è una piattaforma che consente agli utenti di costruire chatbot e automatizzare flussi di lavoro su più piattaforme di messaggistica e siti web.",
+      "features": "Creazione di chatbot, integrazione con varie piattaforme, strumenti di automazione.",
+      "badge": "50% di sconto",
+      "pricing": "Sconto su tutto il negozio"
+    }
+  },
+  "AI Tools Directory": {
+    "en": {
+      "description": "AI Tools Directory aggregates various AI tools and provides current deals, helping users find optimal subscriptions and offers across the AI landscape.",
+      "features": "Promotions on subscription services, no-credit generations on selected models.",
+      "badge": "40% off annual Pro, 50% off annual Ultra",
+      "pricing": "New subscribers get up to 12 months free."
+    },
+    "uk": {
+      "description": "Довідник інструментів ШІ агрегує різні інструменти ШІ та пропонує актуальні угоди, допомагаючи користувачам знаходити оптимальні підписки та пропозиції у сфері ШІ.",
+      "features": "Промоакції на підпискові послуги, генерація без кредитів на вибрані моделі.",
+      "badge": "40% знижки на річну підписку Pro, 50% знижки на річну підписку Ultra",
+      "pricing": "Нові підписники отримують до 12 місяців безкоштовно."
+    },
+    "ja": {
+      "description": "AIツールディレクトリは、さまざまなAIツールを集約し、現在のディールを提供し、ユーザーがAIの分野で最適なサブスクリプションとオファーを見つけるのを助けます。",
+      "features": "サブスクリプションサービスのプロモーション、選択されたモデルでの非クレジット生成。",
+      "badge": "年間プロプラン40％オフ、年間ウルトラプラン50％オフ",
+      "pricing": "新規加入者は最大12ヶ月間無料で利用できます。"
+    },
+    "es": {
+      "description": "El Directorio de Herramientas de IA agrega varias herramientas de IA y proporciona ofertas actuales, ayudando a los usuarios a encontrar suscripciones y ofertas óptimas en el panorama de la IA.",
+      "features": "Promociones en servicios de suscripción, generación sin crédito en modelos seleccionados.",
+      "badge": "40% de descuento en la suscripción anual Pro, 50% de descuento en la suscripción anual Ultra",
+      "pricing": "Los nuevos suscriptores obtienen hasta 12 meses gratis."
+    },
+    "pt": {
+      "description": "O Diretório de Ferramentas de IA agrega várias ferramentas de IA e fornece ofertas atuais, ajudando os usuários a encontrar assinaturas e ofertas ótimas no cenário de IA.",
+      "features": "Promoções em serviços de assinatura, gerações sem crédito em modelos selecionados.",
+      "badge": "40% de desconto na assinatura anual Pro, 50% de desconto na assinatura anual Ultra",
+      "pricing": "Novos assinantes recebem até 12 meses grátis."
+    },
+    "fr": {
+      "description": "Le Répertoire des Outils IA agrège divers outils IA et offre des offres actuelles, aidant les utilisateurs à trouver des abonnements et des offres optimales dans le domaine de l'IA.",
+      "features": "Promotions sur les services d'abonnement, générer sans crédit sur des modèles sélectionnés.",
+      "badge": "40% de réduction sur l'abonnement annuel Pro, 50% de réduction sur l'abonnement annuel Ultra",
+      "pricing": "Les nouveaux abonnés bénéficient de jusqu'à 12 mois gratuits."
+    },
+    "de": {
+      "description": "Das Verzeichnis der KI-Tools aggregiert verschiedene KI-Tools und bietet aktuelle Angebote, die den Nutzern helfen, optimale Abonnements und Angebote im Bereich der KI zu finden.",
+      "features": "Aktionsangebote für Abonnementdienste, kreditfreie Generierung bei ausgewählten Modellen.",
+      "badge": "40 % Rabatt auf das jährliche Pro-Abonnement, 50 % Rabatt auf das jährliche Ultra-Abonnement",
+      "pricing": "Neue Abonnenten erhalten bis zu 12 Monate kostenlos."
+    },
+    "zh": {
+      "description": "人工智能工具目录汇集了各种人工智能工具，并提供当前的优惠，帮助用户在人工智能领域找到最佳的订阅和优惠。",
+      "features": "订阅服务的优惠，选定模型上的无信用生成。",
+      "badge": "年度专业版享受40%折扣，年度超版享受50%折扣",
+      "pricing": "新用户可享受最多12个月的免费使用。"
+    },
+    "it": {
+      "description": "Il Catalogo degli Strumenti di IA aggrega vari strumenti di IA e fornisce offerte attuali, aiutando gli utenti a trovare abbonamenti e offerte ottimali nel panorama dell'IA.",
+      "features": "Promozioni sui servizi di abbonamento, generazioni senza credito su modelli selezionati.",
+      "badge": "40% di sconto sul piano annuale Pro, 50% di sconto sul piano annuale Ultra",
+      "pricing": "I nuovi abbonati possono ottenere fino a 12 mesi gratuiti."
+    }
+  },
+  "VEED.io": {
+    "en": {
+      "description": "VEED.io is a web-based video editing platform that allows users to create and edit videos easily, offering features like subtitles, screen recording, and various editing tools.",
+      "features": "Online video editing, subtitles, and collaborative tools.",
+      "badge": "Up to 51%",
+      "pricing": "Annual billing offers significant savings."
+    },
+    "uk": {
+      "description": "VEED.io - це веб-платформа для редагування відео, яка дозволяє користувачам легко створювати та редагувати відео, пропонуючи такі функції, як субтитри, запис екрану та різноманітні інструменти редагування.",
+      "features": "Онлайн-редагування відео, субтитри та інструменти для спільної роботи.",
+      "badge": "До 51%",
+      "pricing": "Річна оплата пропонує значну економію."
+    },
+    "ja": {
+      "description": "VEED.ioは、ユーザーが簡単にビデオを作成および編集できるウェブベースのビデオ編集プラットフォームで、字幕、画面録画、さまざまな編集ツールなどの機能を提供します。",
+      "features": "オンラインビデオ編集、字幕、共同作業ツール。",
+      "badge": "最大51%",
+      "pricing": "年次請求は大幅な節約を提供します。"
+    },
+    "es": {
+      "description": "VEED.io es una plataforma de edición de video basada en la web que permite a los usuarios crear y editar videos fácilmente, ofreciendo funciones como subtítulos, grabación de pantalla y varias herramientas de edición.",
+      "features": "Edición de video en línea, subtítulos y herramientas de colaboración.",
+      "badge": "Hasta el 51%",
+      "pricing": "La facturación anual ofrece ahorros significativos."
+    },
+    "pt": {
+      "description": "VEED.io é uma plataforma de edição de vídeo baseada na web que permite aos usuários criar e editar vídeos facilmente, oferecendo recursos como legendas, gravação de tela e várias ferramentas de edição.",
+      "features": "Edição de vídeo online, legendas e ferramentas colaborativas.",
+      "badge": "Até 51%",
+      "pricing": "A faturação anual oferece economias significativas."
+    },
+    "fr": {
+      "description": "VEED.io est une plateforme de montage vidéo en ligne qui permet aux utilisateurs de créer et d'éditer des vidéos facilement, offrant des fonctionnalités telles que des sous-titres, l'enregistrement d'écran et divers outils d'édition.",
+      "features": "Montage vidéo en ligne, sous-titres et outils collaboratifs.",
+      "badge": "Jusqu'à 51%",
+      "pricing": "La facturation annuelle offre des économies significatives."
+    },
+    "de": {
+      "description": "VEED.io ist eine webbasierte Video-Bearbeitungsplattform, die es Benutzern ermöglicht, Videos einfach zu erstellen und zu bearbeiten. Sie bietet Funktionen wie Untertitel, Bildschirmaufnahme und verschiedene Bearbeitungswerkzeuge.",
+      "features": "Online-Video-Bearbeitung, Untertitel und kollaborative Werkzeuge.",
+      "badge": "Bis zu 51%",
+      "pricing": "Die jährliche Abrechnung bietet erhebliche Einsparungen."
+    },
+    "zh": {
+      "description": "VEED.io 是一个基于网络的视频编辑平台，允许用户轻松创建和编辑视频，提供字幕、屏幕录制和各种编辑工具等功能。",
+      "features": "在线视频编辑、字幕和协作工具。",
+      "badge": "最高51%",
+      "pricing": "年度计费提供显著的节省。"
+    },
+    "it": {
+      "description": "VEED.io è una piattaforma di editing video basata sul web che consente agli utenti di creare e modificare video facilmente, offrendo funzionalità come sottotitoli, registrazione dello schermo e vari strumenti di editing.",
+      "features": "Editing video online, sottotitoli e strumenti di collaborazione.",
+      "badge": "Fino al 51%",
+      "pricing": "La fatturazione annuale offre risparmi significativi."
+    }
+  },
+  "Kling": {
+    "en": {
+      "description": "Kling is an innovative AI video tool that converts static images into dynamic videos while maintaining realistic motion attributes, ideal for creative content production.",
+      "features": "Transforms images into videos with realistic motion.",
+      "badge": "50%",
+      "pricing": "First-year discount."
+    },
+    "uk": {
+      "description": "Kling - це інноваційний інструмент для відео на основі ШІ, який перетворює статичні зображення на динамічні відео, зберігаючи реалістичні характеристики руху, ідеально підходить для виробництва креативного контенту.",
+      "features": "Перетворює зображення на відео з реалістичним рухом.",
+      "badge": "50%",
+      "pricing": "Знижка на перший рік."
+    },
+    "ja": {
+      "description": "Klingは、静止画像を動的なビデオに変換し、リアルな動きの属性を維持する革新的なAIビデオツールで、クリエイティブコンテンツ制作に最適です。",
+      "features": "リアルな動きで画像を動画に変換します。",
+      "badge": "50%",
+      "pricing": "初年度割引。"
+    },
+    "es": {
+      "description": "Kling es una herramienta de video innovadora con IA que convierte imágenes estáticas en videos dinámicos, manteniendo atributos de movimiento realistas, ideal para la producción de contenido creativo.",
+      "features": "Transforma imágenes en videos con movimiento realista.",
+      "badge": "50%",
+      "pricing": "Descuento del primer año."
+    },
+    "pt": {
+      "description": "Kling é uma ferramenta de vídeo inovadora com IA que transforma imagens estáticas em vídeos dinâmicos, mantendo atributos de movimento realistas, ideal para a produção de conteúdo criativo.",
+      "features": "Transforma imagens em vídeos com movimento realista.",
+      "badge": "50%",
+      "pricing": "Desconto do primeiro ano."
+    },
+    "fr": {
+      "description": "Kling est un outil vidéo innovant basé sur l'IA qui transforme des images statiques en vidéos dynamiques tout en maintenant des attributs de mouvement réalistes, idéal pour la production de contenu créatif.",
+      "features": "Transforme les images en vidéos avec un mouvement réaliste.",
+      "badge": "50%",
+      "pricing": "Remise de la première année."
+    },
+    "de": {
+      "description": "Kling ist ein innovatives KI-Videotool, das statische Bilder in dynamische Videos umwandelt und dabei realistische Bewegungsattribute beibehält, ideal für die Erstellung kreativer Inhalte.",
+      "features": "Verwandelt Bilder in Videos mit realistischer Bewegung.",
+      "badge": "50%",
+      "pricing": "Rabatt für das erste Jahr."
+    },
+    "zh": {
+      "description": "Kling是一种创新的AI视频工具，可以将静态图像转换为动态视频，同时保持真实的运动属性，理想用于创意内容制作。",
+      "features": "将图像转换为具有真实运动的视频。",
+      "badge": "50%",
+      "pricing": "首年折扣。"
+    },
+    "it": {
+      "description": "Kling è uno strumento video innovativo con IA che trasforma immagini statiche in video dinamici, mantenendo caratteristiche di movimento realistiche, ideale per la produzione di contenuti creativi.",
+      "features": "Trasforma le immagini in video con movimento realistico.",
+      "badge": "50%",
+      "pricing": "Sconto per il primo anno."
     }
   }
 }
