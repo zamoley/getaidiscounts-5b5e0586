@@ -6,6 +6,23 @@ type VoteInput = {
   vote: "worked" | "broken";
 };
 
+export async function getVoteCountsForDeal(dealId: string) {
+  const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+  const { data: rows, error } = await supabaseAdmin
+    .from("deal_votes")
+    .select("vote")
+    .eq("deal_id", dealId);
+
+  if (error) {
+    throw new Error("Failed to load vote counts");
+  }
+
+  return {
+    worked: rows?.filter((r: { vote: string }) => r.vote === "worked").length ?? 0,
+    broken: rows?.filter((r: { vote: string }) => r.vote === "broken").length ?? 0,
+  };
+}
+
 export async function castVoteForDeal(data: VoteInput) {
   const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
   const ip = getRequestIP({ xForwardedFor: true }) ?? "unknown";
@@ -27,14 +44,6 @@ export async function castVoteForDeal(data: VoteInput) {
     throw new Error("Failed to record vote");
   }
 
-  const { data: rows } = await supabaseAdmin
-    .from("deal_votes")
-    .select("vote")
-    .eq("deal_id", data.dealId);
-
-  const counts = {
-    worked: rows?.filter((r: { vote: string }) => r.vote === "worked").length ?? 0,
-    broken: rows?.filter((r: { vote: string }) => r.vote === "broken").length ?? 0,
-  };
+  const counts = await getVoteCountsForDeal(data.dealId);
   return { ok: true as const, counts };
 }

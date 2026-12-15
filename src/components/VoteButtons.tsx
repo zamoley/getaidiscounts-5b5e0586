@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { ThumbsUp, ThumbsDown } from "lucide-react";
 import { createServerFn, useServerFn } from "@tanstack/react-start";
-import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 import { z } from "zod";
 import { useTranslation } from "react-i18next";
@@ -12,6 +11,13 @@ const VoteInput = z.object({
   dealId: z.string().min(1).max(120).regex(/^[a-zA-Z0-9_-]+$/),
   vote: z.enum(["worked", "broken"]),
 });
+
+const getVoteCounts = createServerFn({ method: "GET" })
+  .inputValidator((input) => z.object({ dealId: VoteInput.shape.dealId }).parse(input))
+  .handler(async ({ data }) => {
+    const { getVoteCountsForDeal } = await import("@/server/votes.server");
+    return getVoteCountsForDeal(data.dealId);
+  });
 
 const castVote = createServerFn({ method: "POST" })
   .inputValidator((input) => VoteInput.parse(input))
@@ -36,24 +42,16 @@ export function VoteButtons({ dealId }: { dealId: string }) {
   const [counts, setCounts] = useState({ worked: 0, broken: 0 });
   const [myVote, setMyVote] = useState<"worked" | "broken" | null>(null);
   const [loading, setLoading] = useState<"worked" | "broken" | null>(null);
+  const getVoteCountsFn = useServerFn(getVoteCounts);
   const castVoteFn = useServerFn(castVote);
   const { t } = useTranslation();
 
   useEffect(() => {
     setMyVote(getVoted()[dealId] ?? null);
-    (async () => {
-      const { data } = await supabase
-        .from("deal_votes")
-        .select("vote")
-        .eq("deal_id", dealId);
-      if (data) {
-        setCounts({
-          worked: data.filter((d) => d.vote === "worked").length,
-          broken: data.filter((d) => d.vote === "broken").length,
-        });
-      }
-    })();
-  }, [dealId]);
+    getVoteCountsFn({ data: { dealId } })
+      .then(setCounts)
+      .catch(() => toast.error(t("vote.vote_error")));
+  }, [dealId, getVoteCountsFn, t]);
 
   const vote = async (v: "worked" | "broken") => {
     if (myVote || loading) return;
